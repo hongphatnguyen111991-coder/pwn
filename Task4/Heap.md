@@ -42,7 +42,7 @@ Mỗi chunk có 1 vùng gọi là `metadata` nằm trước `user data` 0x10 BTY
 
 Kích thước chunk trước bằng 0x0.  Kích thước chunk hiện tại là 0x21, khác với câu lệnh yêu cầu (0x10).
 
-Điều này là do cách tính size cảu chunk dựa vào tổng của:
+Điều này là do cách tính size của chunk dựa vào tổng của:
 
 - 0x10 BYTES cho `metadata`
 - Kích thước được yêu cầu
