@@ -3,15 +3,13 @@ Heap là phân vùng trong chương trình được sử dụng cho việc cấp
 
 <img width="700" height="576" alt="1_3M10Yuk0xd6kXSm2k1W77A" src="https://github.com/user-attachments/assets/3765b988-ec25-4754-bd70-a7db9eba84d0" />
 
-<br>
+<br><br>
 
-Người viết mã nguồn có thể yêu cầu cấp phát, quản lí các vùng nhớ này thông qua lệnh `malloc` `free` `realloc`.
-
-
+Người viết mã nguồn có thể yêu cầu cấp phát, quản lí các vùng nhớ này thông qua lệnh `malloc` `calloc` `free` `realloc`,...
 
 # Chunk
 
-Khi người dùng gọi lệnh `malloch` thì chương trình tạo ra các vùng nhớ gọi là chunk. Các chunk đã được cấp phát và chưa bị `free` được gọi là Allocated chunk.
+Khi người dùng gọi lệnh `malloc` thì chương trình tạo ra các vùng nhớ gọi là chunk. Các chunk đã được cấp phát và chưa bị `free` được gọi là Allocated chunk.
 
 <img width="500" height="378" alt="chunk-allocated-simple-CS" src="https://github.com/user-attachments/assets/416deff2-2f5d-4c95-b85b-e03ccd7da597" />
 
@@ -20,7 +18,7 @@ Mỗi Allocated chunk bao gồm `metadata` và `user data`.
 - `metadata`: nơi lưu trữ kích thước của chunk
 - `user data`:  nơi lưu trữ dữ liệu mà người dùng nhập vào
 
-Mỗi khi gọi `malloch` thì lệnh sẽ trả về địa chỉ tại vùng nhớ `user data` của chunk. 
+Mỗi khi gọi `malloc` thì lệnh sẽ trả về địa chỉ tại vùng nhớ `user data` của chunk. 
 
 <br>
 
