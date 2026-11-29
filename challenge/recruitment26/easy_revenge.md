@@ -2,7 +2,9 @@
 
 <img width="877" height="402" alt="image" src="https://github.com/user-attachments/assets/6b1b6b2f-4e53-4e97-a219-463a9a331b64" />
 
-chương trình này giống bài [easy](https://github.com/hongphatnguyen111991-coder/pwn/blob/main/challenge/recruitment26/easy.md). Tuy nhiên ở hàm `input_player` có thêm lớp kiểm duyệt để chặn việc nhập số 
+chương trình này giống bài [easy](https://github.com/hongphatnguyen111991-coder/pwn/blob/main/challenge/recruitment26/easy.md). Tuy nhiên ở hàm `input_player` có thêm lớp kiểm duyệt để chặn việc nhập số lớn hơn `0x333333333333332` (bao gồm cả số âm).
+
+Tuy nhiên nếu ta nhìn xuống bên dưới thì chương trình truy cập `user` qua ID*80. 
 
 # Script python
 
