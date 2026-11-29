@@ -1,3 +1,9 @@
+# Phân tích code
+
+<img width="877" height="402" alt="image" src="https://github.com/user-attachments/assets/6b1b6b2f-4e53-4e97-a219-463a9a331b64" />
+
+chương trình này giống bài easy
+
 # Script python
 
     #!/usr/bin/env python3
