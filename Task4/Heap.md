@@ -61,6 +61,9 @@ Kích thước chunk trước bằng 0x0.  Kích thước chunk hiện tại là
       0x2:  Is MMAPPED        Cho biết khối đó được cấp phát thông qua hàm `mmap()`
       0x4:  Non Main Arena    Cho biết khối đó được lấy từ bên ngoài vùng nhớ chính (main arena)
 
+Is MMAPPED: nếu người dùng yêu cầu kích thước vượt quá bộ nhớ tối đa của Heap `0x21000` thì hàm `mmap` sẽ được gọi và tạo ra 1 vùng nhớ riêng.
+Lúc đó thì cờ này sẽ được bật
+
 Cấu trúc cụ thể của Allocated chunk:
 
 <img width="600" height="452" alt="upload_d0c3cde29e2757dbdecc2ace098a9c8d" src="https://github.com/user-attachments/assets/85a3f166-7554-4610-b4ea-bb778fb52610" />
