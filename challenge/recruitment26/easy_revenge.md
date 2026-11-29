@@ -32,5 +32,5 @@
     p.sendafter(b'name',payload)
     
     p.sendlineafter(b'Input your choice:',b'4')
-
-p.interactive()
+    
+    p.interactive()
