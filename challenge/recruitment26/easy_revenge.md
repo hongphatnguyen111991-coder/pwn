@@ -6,7 +6,7 @@ chương trình này giống bài [easy](https://github.com/hongphatnguyen111991
 
 Tuy nhiên nếu ta nhìn xuống bên dưới thì chương trình truy cập `user` qua ID*80. Tức ta vẫn tạo ra được số đủ lớn để bị *int overflow*.
 
-Nếu nhập 0x333333333333332 sau đó lấy 0x333333333333332*80 thì là được -176 (signed). Cũng gần với index mà ta dùng tỏng bài trước là users-160.
+Nếu nhập 0x333333333333332 sau đó lấy 0x333333333333332*80 thì là được -176 (signed). Cũng gần với index mà ta dùng trong bài trước là users-160.
 Tận dụng script bài trước và chèn thêm vào payload đủ dữ liệu rồi ghi đè ret2win để tạo shell.
 
 # Script python
