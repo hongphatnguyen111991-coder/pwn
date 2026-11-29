@@ -4,6 +4,8 @@
 *trhoanglan04*: [Heap Series](https://hackmd.io/@trhoanglan04/heap_introduce)
 
 [Heap Exploitation](https://guyinatuxedo.github.io/25-heap/index.html)
+
+Azeria: [Part 2: Understanding the GLIBC Heap Implementation](https://azeria-labs.com/heap-exploitation-part-2-glibc-heap-free-bins/)
 # Heap
 Heap là phân vùng trong chương trình được sử dụng cho việc cấp phát động các vùng nhớ kích thước và vòng đời không xác định. 
 
