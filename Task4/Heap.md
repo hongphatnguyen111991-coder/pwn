@@ -6,7 +6,7 @@ Khi người dùng gọi lệnh `malloch` thì chương trình tạo ra các vù
 
 Mỗi Allocated chunk bao gồm `metadata` và `user data`.
 
-- `metadata`: nơi lưu trữ kich thước của chunk
+- `metadata`: nơi lưu trữ kích thước của chunk
 - `user data`:  nơi lưu trữ dữ liệu mà người dùng nhập vào
 
 Mỗi khi gọi `malloch` thì lệnh sẽ trả về địa chỉ tại vùng nhớ `user data` của chunk. 
