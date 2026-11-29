@@ -1,3 +1,6 @@
+# Heap
+Heap là phân vùng trong chương trình được sử dụng cho việc cấp phát động các vùng nhớ kích thước và vòng đời không xác định. 
+
 
 
 # Chunk
