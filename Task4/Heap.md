@@ -1,7 +1,7 @@
 # Heap
 Heap là phân vùng trong chương trình được sử dụng cho việc cấp phát động các vùng nhớ kích thước và vòng đời không xác định. 
 
-<img width="1400" height="1152" alt="1_3M10Yuk0xd6kXSm2k1W77A" src="https://github.com/user-attachments/assets/3765b988-ec25-4754-bd70-a7db9eba84d0" />
+<img width="700" height="576" alt="1_3M10Yuk0xd6kXSm2k1W77A" src="https://github.com/user-attachments/assets/3765b988-ec25-4754-bd70-a7db9eba84d0" />
 
 Người viết mã nguồn có thể yêu cầu cấp phát, quản lí các vùng nhớ này thông qua lệnh `malloc` `free` `realloc`.
 
