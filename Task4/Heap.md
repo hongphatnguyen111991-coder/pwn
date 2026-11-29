@@ -52,4 +52,5 @@ Kích thước chunk trước bằng 0x0.  Kích thước chunk hiện tại là
       0x2:  Is MMAPPED        Specifies that the chunk was obtained with mmap()
       0x4:  Non Main Arena    Specifies that the chunk was obtained from outside of the main arena
 
+Cấu trúc cụ thể của Allocated chunk:
 <img width="600" height="452" alt="upload_d0c3cde29e2757dbdecc2ace098a9c8d" src="https://github.com/user-attachments/assets/85a3f166-7554-4610-b4ea-bb778fb52610" />
