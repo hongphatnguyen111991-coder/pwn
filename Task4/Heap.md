@@ -57,9 +57,9 @@ Kích thước chunk trước bằng 0x0.  Kích thước chunk hiện tại là
 - Kích thước được yêu cầu (căn chỉnh chia hết cho 0x10 BYTES ở x64 - 0x08 BYTES ở x86)
 - bit cờ đánh dấu
 
-      0x1: Previous in Use   Specifies that the chunk before it in memory is in use
-      0x2:  Is MMAPPED        Specifies that the chunk was obtained with mmap()
-      0x4:  Non Main Arena    Specifies that the chunk was obtained from outside of the main arena
+      0x1: Previous in Use    Cho biết khối nằm ngay trước nó trong bộ nhớ hiện đang được sử dụng
+      0x2:  Is MMAPPED        Cho biết khối đó được cấp phát thông qua hàm `mmap()`
+      0x4:  Non Main Arena    Cho biết khối đó được lấy từ bên ngoài vùng nhớ chính (main arena)
 
 Cấu trúc cụ thể của Allocated chunk:
 
