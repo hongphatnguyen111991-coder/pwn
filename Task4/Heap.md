@@ -1,5 +1,6 @@
 # Source
 *Video anh Trí*: [[Heap] Bài 1: Tổng quan về heap](https://www.youtube.com/watch?v=ZghaZXyihbM&list=PLEvZsp0uc3SFuVi6TtcahxqsEbV29lXAM&index=31)
+*trhoanglan04*: [Heap Series](https://hackmd.io/@trhoanglan04/heap_introduce)
 # Heap
 Heap là phân vùng trong chương trình được sử dụng cho việc cấp phát động các vùng nhớ kích thước và vòng đời không xác định. 
 
