@@ -1,4 +1,6 @@
-# Cấu trúc Allocated chunk
+
+
+# Chunk
 
 Khi người dùng gọi lệnh `malloch` thì chương trình tạo ra các vùng nhớ gọi là chunk. Các chunk đã được cấp phát và chưa bị `free` được gọi là Allocated chunk.
 
