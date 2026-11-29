@@ -2,9 +2,12 @@
 
 <img width="877" height="402" alt="image" src="https://github.com/user-attachments/assets/6b1b6b2f-4e53-4e97-a219-463a9a331b64" />
 
-chương trình này giống bài [easy](https://github.com/hongphatnguyen111991-coder/pwn/blob/main/challenge/recruitment26/easy.md). Tuy nhiên ở hàm `input_player` có thêm lớp kiểm duyệt để chặn việc nhập số lớn hơn `0x333333333333332` (bao gồm cả số âm).
+chương trình này giống bài [easy](https://github.com/hongphatnguyen111991-coder/pwn/blob/main/challenge/recruitment26/easy.md). Tuy nhiên ở hàm `input_player` có thêm lớp kiểm duyệt để chặn việc nhập số lớn hơn `0x333333333333332`.
 
-Tuy nhiên nếu ta nhìn xuống bên dưới thì chương trình truy cập `user` qua ID*80. 
+Tuy nhiên nếu ta nhìn xuống bên dưới thì chương trình truy cập `user` qua ID*80. Tức ta vẫn tạo ra được số đủ lớn để bị *int overflow*.
+
+Nếu nhập 0x333333333333332 sau đó lấy 0x333333333333332*80 thì là được -176 (signed). Cũng gần với index mà ta dùng tỏng bài trước là users-160.
+Tận dụng script bài trước và chèn thêm vào payload đủ dữ liệu rồi ghi đè exit ret2win để lấy shellcode.
 
 # Script python
 
