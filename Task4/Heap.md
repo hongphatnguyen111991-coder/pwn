@@ -55,7 +55,7 @@ Kích thước chunk trước bằng 0x0.  Kích thước chunk hiện tại là
 
 - 0x10 BYTES cho `metadata`
 - Kích thước được yêu cầu (căn chỉnh chia hết cho 0x10 BYTES ở x64 - 0x08 BYTES ở x86)
-- bit cờ đánh dấu xem chunk liền trước đó có đang được sử dụng hay đã được giải phóng.
+- bit cờ đánh dấu
 
       0x1: Previous in Use   Specifies that the chunk before it in memory is in use
       0x2:  Is MMAPPED        Specifies that the chunk was obtained with mmap()
