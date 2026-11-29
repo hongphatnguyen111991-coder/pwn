@@ -31,7 +31,7 @@ Mỗi chunk có 1 vùng gọi là `metadata` nằm trước `user data` 0x10 BTY
 
 <br>
 
-### VÍ DỤ: Khi chương trình gọi malloch
+### VÍ DỤ: Khi chương trình gọi malloc
 
     #include <stdio.h>
     #include <stdlib.h>
