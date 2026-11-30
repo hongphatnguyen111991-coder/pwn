@@ -2,7 +2,7 @@
 ## Tiến trình là gì?
 Để hiểu tiến trình (process) thì trước tiên ta cần biết về chương trình (program). Chương trình là khối mã máy và dữ liệu được lưu trữ sẵn trong bộ nhớ máy tính. Khái niệm này cũng thường được dùng để mô tả file thực thi. Một chương trình thì ở trạng thái tĩnh tức chỉ nằm yên trong bộ nhớ máy tính
 
-<img width="695" height="215" alt="image" src="https://github.com/user-attachments/assets/2aafd6c3-1081-43e2-bedc-08075e5b9020" />
+<img width="1042" height="322" alt="image" src="https://github.com/user-attachments/assets/2aafd6c3-1081-43e2-bedc-08075e5b9020" />
 
 Khi ta khởi chạy một chương trình thì máy tính tạo ra một thực thể động gọi là tiến trình. Tiến trình được cấp phát không gian bộ nhớ và dựa vào đoạn mã máy được lưu trữ sẵn để thực hiện các tác vụ. Cùng 1 chương trình duy nhất nhưng có thể tạo ra nhiều tiến trình là các thực thể riêng biệt.
 
