@@ -31,20 +31,41 @@ Memory Layout gồm các phân vùng:
 
 Luồng (thread) là đơn vị thực thi nhỏ hơn từ tiến trình (process). Có thể xem các luồng giống như các tiến trình nhỏ.
 
-Process là bao hàm tất cả không gian lưu trữ, tài nguyên được hệ điều hành cấp phát.
+- Process là bao hàm tất cả không gian lưu trữ, tài nguyên được hệ điều hành cấp phát.
 
-Thread gồm stack, con trỏ stack, Program Counter (PC), thanh ghi.
+- Thread gồm stack, con trỏ stack (SP), Program Counter (PC), thanh ghi (register).
 
  Mỗi tiến trình có ít nhất 1 luồng, và có thể có nhiều hơn 1 luồng. Trong khi tiến trình đơn luồng chỉ thực hiện các tác vụ theo tuần tự thì tiến trình đa luồng
- thường xử lí nhiều tác vụ 1 lúc. Ví dụ dễ hiểu thì ta thấy 1 trang web có thể vừa xử lí giao diện, nhận input từ người dùng và làm các tác vụ khác tại 1 thời điểm>
+ thường xử lí nhiều tác vụ 1 lúc. Ví dụ dễ hiểu thì ta thấy 1 trang web có thể vừa xử lí giao diện, nhận input từ người dùng và làm các tác vụ khác tại 1 thời điểm.
 
 <img width="967" height="590" alt="image" src="https://github.com/user-attachments/assets/541f6522-5865-413d-aa0e-161460d32325" />
 
 Các luồng sử dụng chung các dữ liệu trong tiến trình như Code, Data, Heap, File. Nhưng vì mỗi luồng thực hiện một tác vụ khác nhau nên chúng cũng cần lưu trạng thái
 và biến cục bộ tại thời điểm thực thi đó. Vậy nên các luồng thường có Stack và trạng thái thanh ghi riêng.
 
-## Chương trình đa luồng
-<img width="1200" height="687" alt="image" src="https://github.com/user-attachments/assets/75224453-215e-4299-868a-eaf8c567c37a" />
+## Multi-threads
+
+Một tiến trình đơn luồng ban đầu chỉ có 1 luồng cha cùng 1 Stack, con trỏ Stack và Program Counter.
+
+<img width="1210" height="767" alt="image" src="https://github.com/user-attachments/assets/6ab6576b-c8ff-478d-8945-d1b18227aed5" />
+
+Sau đó tạo thêm 1 luồng mới:
+
+<img width="1130" height="761" alt="image" src="https://github.com/user-attachments/assets/3c23db86-082e-4ef8-bbb4-22e3e91a3bfc" />
+
+Lúc này luồng sau đó được tạo là luồng con cùng Stack, SP, PC mới. Dù vậy các không gian lưu trữ chung vẫn được giữ nguyên. 
+
+Luồng con được tạo ra có thể truy cập vào không gian lưu trữ chung nằm trong process. Tuy nhiên nếu không quản lí tốt thì các luồng có thể cùng truy cập 
+1 vùng nhớ tại cùng thời điểm. Rủi ro tiềm ẩn lỗ hổng [Race Condition]()
+
+Một tiến trình đa luồng vừa có khả năng 
+
+## Multi-processes
+
+Đa tiến trình thì tạo mới toàn bộ không gian lưu trữ. Tiến trình cha độc lập với tiến trình con và không 
+
+<img width="1120" height="861" alt="image" src="https://github.com/user-attachments/assets/defe1ce6-eed7-48f0-9b0b-39aa7da5d95c" />
+
 
 
 
