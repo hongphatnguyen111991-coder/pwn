@@ -49,6 +49,8 @@ Một tiến trình đơn luồng ban đầu chỉ có 1 luồng cha cùng 1 Sta
 
 <img width="1210" height="767" alt="image" src="https://github.com/user-attachments/assets/6ab6576b-c8ff-478d-8945-d1b18227aed5" />
 
+<br><br>
+
 Sau đó tạo thêm 1 luồng mới:
 
 <img width="1130" height="761" alt="image" src="https://github.com/user-attachments/assets/3c23db86-082e-4ef8-bbb4-22e3e91a3bfc" />
