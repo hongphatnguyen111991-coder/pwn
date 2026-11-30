@@ -77,7 +77,7 @@ Luồng con được tạo ra có thể truy cập vào không gian lưu trữ c
 
 Tuy nhiên khả năng chia sẻ dữ liệu giữa các tiến trình rất hạn chế.
 
-<img width="1120" height="861" alt="image" src="https://github.com/user-attachments/assets/defe1ce6-eed7-48f0-9b0b-39aa7da5d95c" />
+<img width="816" height="549" alt="image" src="https://github.com/user-attachments/assets/defe1ce6-eed7-48f0-9b0b-39aa7da5d95c" />
 
 # Thread Control Blocks (TCB)
 
