@@ -64,7 +64,7 @@ Một tiến trình đơn luồng ban đầu chỉ có 1 luồng cha cùng 1 Sta
 
 Sau đó tạo thêm 1 luồng mới:
 
-<img width="1130" height="761" alt="image" src="https://github.com/user-attachments/assets/3c23db86-082e-4ef8-bbb4-22e3e91a3bfc" />
+<img width="816" height="549" alt="image" src="https://github.com/user-attachments/assets/3c23db86-082e-4ef8-bbb4-22e3e91a3bfc" />
 
 Lúc này luồng sau đó được tạo là luồng con cùng Stack, SP, PC mới. Dù vậy các không gian lưu trữ chung vẫn được giữ nguyên. 
 
