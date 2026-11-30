@@ -19,4 +19,4 @@ tiếp theo và chọn option 2. Kết quả là trong thoáng chốc người d
 <img width="1273" height="854" alt="image" src="https://github.com/user-attachments/assets/137d3f82-50af-4244-bf36-8c01b633823a" />
 
 Như tại câu lệnh `usleep` này thì cả 2 thread đều truy cập `is_admin` và thấy giá trị của biến này bằng 1. Lúc này chỉ cần tại thread 1 chạy option 2
-kiểm tra điều kiện thì sẽ tọa được shell.
+kiểm tra điều kiện thì sẽ tạo được shell.
