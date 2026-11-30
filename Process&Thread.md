@@ -66,7 +66,7 @@ Sau đó tạo thêm 1 luồng mới:
 
 <img width="816" height="549" alt="image" src="https://github.com/user-attachments/assets/3c23db86-082e-4ef8-bbb4-22e3e91a3bfc" />
 
-Lúc này luồng sau đó được tạo là luồng con cùng Stack, SP, PC mới. Dù vậy các không gian lưu trữ chung vẫn được giữ nguyên. 
+Lúc này luồng mới được tạo là luồng con cùng Stack, SP, PC mới. Dù vậy các không gian lưu trữ chung vẫn được giữ nguyên. 
 
 Luồng con được tạo ra có thể truy cập vào không gian lưu trữ chung nằm trong process. Tuy nhiên nếu không quản lí tốt thì các luồng có thể cùng truy cập 
 1 vùng nhớ tại cùng thời điểm. Rủi ro tiềm ẩn lỗ hổng [Race Condition](https://github.com/hongphatnguyen111991-coder/pwn/blob/main/Task3/Race-Condition.md)
