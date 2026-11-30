@@ -7,6 +7,8 @@
 
 *ByteByteGo*: [FANG Interview Question | Process vs Thread](https://www.youtube.com/watch?v=4rLW7zg21gI)
 
+*geeksforgeeks*: [Thread Control Block in Operating System](https://www.geeksforgeeks.org/operating-systems/thread-control-block-in-operating-system/)
+
 # PROCESS
 ## Tiến trình là gì?
 Để hiểu tiến trình (process) thì trước tiên ta cần biết về chương trình (program). Chương trình là khối mã máy và dữ liệu được lưu trữ sẵn trong bộ nhớ máy tính. Khái niệm này cũng thường được dùng để mô tả file thực thi. Một chương trình thì ở trạng thái tĩnh tức chỉ nằm yên trong bộ nhớ máy tính
@@ -76,6 +78,10 @@ Luồng con được tạo ra có thể truy cập vào không gian lưu trữ c
 Tuy nhiên khả năng chia sẻ dữ liệu giữa các tiến trình rất hạn chế.
 
 <img width="1120" height="861" alt="image" src="https://github.com/user-attachments/assets/defe1ce6-eed7-48f0-9b0b-39aa7da5d95c" />
+
+# Thread Control Blocks (TCB)
+
+# Thread Local Storage (TLS)
 
 
 
