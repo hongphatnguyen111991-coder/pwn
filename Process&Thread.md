@@ -10,7 +10,8 @@ Khi ta khởi chạy một chương trình thì máy tính tạo ra một thực
 
 Mỗi tiến trình có không gian bộ nhớ để lưu dữ liệu sinh ra trong quá trình chạy. 
 
-<img width="1198" height="792" alt="image" src="https://github.com/user-attachments/assets/d8e19d7e-5f6d-494a-8a42-3b36308b3a25" />
+<img width="1225" height="776" alt="eccce77d-6b51-4792-b544-a058f013b43d" src="https://github.com/user-attachments/assets/4bc278c1-87cc-4c02-95c1-d6d8af580446" />
+
 
 # THREAD
 ## Luồng là gì?
