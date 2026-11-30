@@ -80,7 +80,7 @@ Cấu trúc cụ thể của Allocated chunk:
 
 Khi các chunk được free thì chúng sẽ được quản lí để tái sử dụng lúc dùng `malloc`.
 
-Cụ thể thì sau khi free, các chunk sẽ được đưa vào các bin. Có 5 loại bin:
+Cụ thể thì sau khi free, các chunk sẽ được đưa vào các bin  (ngăn chứa các khối bộ nhớ tự do). Có 5 loại bin:
 
 - 62 small bin (bin nhỏ)
 - 63 large bin (bin lớn)
@@ -92,8 +92,8 @@ Cụ thể thì sau khi free, các chunk sẽ được đưa vào các bin. Có 
 
 ## Cơ chế tái sử dụng chunk
 
-1. Nếu chunk (khối bộ nhớ) có thiết lập bit M trong phần siêu dữ liệu (metadata), nghĩa là nó được cấp phát bên ngoài vùng heap chính và cần được giải phóng bằng hàm `munmap`.
+1. Nếu chunk có thiết lập bit M trong phần siêu dữ liệu (metadata), nghĩa là nó được cấp phát bên ngoài vùng heap chính và cần được giải phóng bằng hàm `munmap`.
 2. Ngược lại, nếu chunk nằm ngay trước chunk hiện tại đang ở trạng thái tự do (free), thì chunk hiện tại sẽ được gộp ngược về phía trước để tạo thành một chunk tự do lớn hơn.
 3. Tương tự, nếu chunk nằm ngay sau chunk hiện tại đang ở trạng thái tự do, thì chunk hiện tại sẽ được gộp xuôi về phía sau để tạo thành một chunk tự do lớn hơn.
-4. Nếu chunk (sau khi đã gộp) tiếp giáp với phần "đỉnh" (top) của heap, toàn bộ chunk đó sẽ được sáp nhập vào phần cuối của heap thay vì được lưu trữ trong một "bin" (ngăn chứa các khối bộ nhớ tự do).
+4. Nếu chunk (sau khi đã gộp) tiếp giáp với phần "đỉnh" (top) của heap, toàn bộ chunk đó sẽ được sáp nhập vào phần cuối của heap thay vì được lưu trữ trong một "bin".
 5. Trong các trường hợp còn lại, chunk sẽ được đánh dấu là tự do và đưa vào một "bin" phù hợp.
