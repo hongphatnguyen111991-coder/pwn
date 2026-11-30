@@ -30,3 +30,7 @@ Memory Layout gồm các phân vùng:
 ## Luồng là gì?
 
 Luồng (thread) là đơn vị thực thi nhỏ hơn từ tiến trình (process). Có thể xem các luồng giống như các tiến trình nhỏ. Mỗi tiến trình có ít nhất 1 luồng, và có thể có nhiều hơn 1 luồng.
+
+<img width="967" height="590" alt="image" src="https://github.com/user-attachments/assets/541f6522-5865-413d-aa0e-161460d32325" />
+
+Các luồng sử dụng chung các dữ liệu trong tiến trình như Code, Data, Heap, File. Trong khi đó các luồng vẫn có 
