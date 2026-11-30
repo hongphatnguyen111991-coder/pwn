@@ -1,5 +1,6 @@
 # Source
 *University of Washinton*: [Introduction to Concurrency](https://courses.cs.washington.edu/courses/cse333/24au/lectures/25-concurrency-intro.pdf)
+*xannon*: [Chapter 4: Threads](https://www.slideserve.com/xannon/chapter-4-threads)
 
 # PROCESS
 ## Tiến trình là gì?
