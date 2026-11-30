@@ -34,7 +34,7 @@ Memory Layout gồm các phân vùng:
 
 - Stack: Quản lý lời gọi hàm theo cơ chế LIFO (vào sau ra trước), lưu biến cục bộ, tham số hàm và địa chỉ trả về trong từng stack frame.
 
-<img width="1225" height="776" alt="eccce77d-6b51-4792-b544-a058f013b43d" src="https://github.com/user-attachments/assets/4bc278c1-87cc-4c02-95c1-d6d8af580446" />
+<img width="816" height="517" alt="eccce77d-6b51-4792-b544-a058f013b43d" src="https://github.com/user-attachments/assets/4bc278c1-87cc-4c02-95c1-d6d8af580446" />
 
 
 # THREAD
