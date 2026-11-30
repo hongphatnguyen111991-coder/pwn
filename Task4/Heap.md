@@ -90,7 +90,7 @@ Cụ thể thì sau khi free, các chunk sẽ được đưa vào các bin. Có 
 
 <img width="1012" height="202" alt="image" src="https://github.com/user-attachments/assets/019151b9-925b-4f2a-9b61-feec50a4cdfd" />
 
-Cơ chế tái sử dụng chunk
+## Cơ chế tái sử dụng chunk
 
 1. Nếu chunk (khối bộ nhớ) có thiết lập bit M trong phần siêu dữ liệu (metadata), nghĩa là nó được cấp phát bên ngoài vùng heap chính và cần được giải phóng bằng hàm `munmap`.
 2. Ngược lại, nếu chunk nằm ngay trước chunk hiện tại đang ở trạng thái tự do (free), thì chunk hiện tại sẽ được gộp ngược về phía trước để tạo thành một chunk tự do lớn hơn.
