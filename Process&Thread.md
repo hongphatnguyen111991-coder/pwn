@@ -28,4 +28,5 @@ Memory Layout gồm các phân vùng:
 
 # THREAD
 ## Luồng là gì?
-[Why Are Threads Needed On Single Core Processors](https://youtu.be/M9HHWFp84f0)
+
+Luồng (thread) là đơn vị thực thi nhỏ hơn từ tiến trình (process). Có thể xem các luồng giống như các tiến trình nhỏ. Mỗi tiến trình có ít nhất 1 luồng, và có thể có nhiều hơn 1 luồng.
