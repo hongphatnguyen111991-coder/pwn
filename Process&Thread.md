@@ -49,7 +49,7 @@ Luồng (thread) là đơn vị thực thi nhỏ hơn từ tiến trình (proces
  Mỗi tiến trình có ít nhất 1 luồng, và có thể có nhiều hơn 1 luồng. Trong khi tiến trình đơn luồng chỉ thực hiện các tác vụ theo tuần tự thì tiến trình đa luồng
  thường xử lí nhiều tác vụ 1 lúc. Ví dụ dễ hiểu thì ta thấy 1 trang web có thể vừa xử lí giao diện, nhận input từ người dùng và làm các tác vụ khác tại 1 thời điểm.
 
-<img width="644" height="393" alt="image" src="https://github.com/user-attachments/assets/541f6522-5865-413d-aa0e-161460d32325" />
+<img width="816" height="498" alt="image" src="https://github.com/user-attachments/assets/541f6522-5865-413d-aa0e-161460d32325" />
 
 Các luồng sử dụng chung các dữ liệu trong tiến trình như Code, Data, Heap, File. Nhưng vì mỗi luồng thực hiện một tác vụ khác nhau nên chúng cũng cần lưu trạng thái
 và biến cục bộ tại thời điểm thực thi đó. Vậy nên các luồng thường có Stack và trạng thái thanh ghi riêng.
