@@ -10,7 +10,8 @@ Khi ta khởi chạy một chương trình thì máy tính tạo ra một thực
 
 <br><br>
 
-Mỗi tiến trình có không gian bộ nhớ để lưu dữ liệu sinh ra trong quá trình chạy. Bố cục gồm các phần chính:
+Mỗi tiến trình có không gian bộ nhớ để lưu dữ liệu sinh ra trong quá trình chạy. Bố cục của không gian bộ nhớ này gọi là Memory Layout.
+Memory Layout gồm các phân vùng:
 
 - Text (Code Segment): Chứa mã máy đã biên dịch và thường là các hằng số.
 
