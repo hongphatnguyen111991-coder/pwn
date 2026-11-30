@@ -1,6 +1,11 @@
 # Source
 *University of Washinton*: [Introduction to Concurrency](https://courses.cs.washington.edu/courses/cse333/24au/lectures/25-concurrency-intro.pdf)
+
 *xannon*: [Chapter 4: Threads](https://www.slideserve.com/xannon/chapter-4-threads)
+
+*Core Dumped*: [Why Are Threads Needed On Single Core Processors](https://www.youtube.com/watch?v=M9HHWFp84f0)
+
+*ByteByteGo*: [FANG Interview Question | Process vs Thread](https://www.youtube.com/watch?v=4rLW7zg21gI)
 
 # PROCESS
 ## Tiến trình là gì?
