@@ -58,7 +58,7 @@ và biến cục bộ tại thời điểm thực thi đó. Vậy nên các lu�
 
 Một tiến trình đơn luồng ban đầu chỉ có 1 luồng cha cùng 1 Stack, con trỏ Stack và Program Counter.
 
-<img width="1210" height="767" alt="image" src="https://github.com/user-attachments/assets/6ab6576b-c8ff-478d-8945-d1b18227aed5" />
+<img width="816" height="517" alt="image" src="https://github.com/user-attachments/assets/6ab6576b-c8ff-478d-8945-d1b18227aed5" />
 
 <br><br>
 
