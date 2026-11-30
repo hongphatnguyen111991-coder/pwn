@@ -1,3 +1,6 @@
+# Source
+*University of Washinton*: [Introduction to Concurrency](https://courses.cs.washington.edu/courses/cse333/24au/lectures/25-concurrency-intro.pdf)
+
 # PROCESS
 ## Tiến trình là gì?
 Để hiểu tiến trình (process) thì trước tiên ta cần biết về chương trình (program). Chương trình là khối mã máy và dữ liệu được lưu trữ sẵn trong bộ nhớ máy tính. Khái niệm này cũng thường được dùng để mô tả file thực thi. Một chương trình thì ở trạng thái tĩnh tức chỉ nằm yên trong bộ nhớ máy tính
