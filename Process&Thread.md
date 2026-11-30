@@ -17,7 +17,7 @@
 
 Khi ta khởi chạy một chương trình thì máy tính tạo ra một thực thể động gọi là tiến trình. Tiến trình được cấp phát không gian bộ nhớ và dựa vào đoạn mã máy được lưu trữ sẵn để thực hiện các tác vụ. Cùng 1 chương trình duy nhất nhưng có thể tạo ra nhiều tiến trình là các thực thể riêng biệt.
 
-<img width="968" height="637" alt="image" src="https://github.com/user-attachments/assets/bdd0af10-5446-43f9-af9c-23a390d59c29" />
+<img width="645" height="424" alt="image" src="https://github.com/user-attachments/assets/bdd0af10-5446-43f9-af9c-23a390d59c29" />
 
 <br><br>
 
