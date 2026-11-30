@@ -82,10 +82,11 @@ Khi các chunk được free thì chúng sẽ được quản lí để tái s�
 
 Cụ thể thì sau khi free, các chunk sẽ được đưa vào các bin. Có 5 loại bin:
 
-- 62 "small bin" (bin nhỏ)
-- 63 "large bin" (bin lớn)
-- 1 "unsorted bin" (bin chưa phân loại)
-- 10 "fast bin" (bin nhanh)
-- 64 "tcache bin" (bin lưu trữ tạm thời - tcache)
+- 62 small bin (bin nhỏ)
+- 63 large bin (bin lớn)
+- 1 unsorted bin (bin chưa phân loại)
+- 10 fast bin (bin nhanh)
+- 64 tcache bin (bin lưu trữ tạm thời - tcache)
 
 <img width="1012" height="202" alt="image" src="https://github.com/user-attachments/assets/019151b9-925b-4f2a-9b61-feec50a4cdfd" />
+
