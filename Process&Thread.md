@@ -56,13 +56,13 @@ Sau đó tạo thêm 1 luồng mới:
 Lúc này luồng sau đó được tạo là luồng con cùng Stack, SP, PC mới. Dù vậy các không gian lưu trữ chung vẫn được giữ nguyên. 
 
 Luồng con được tạo ra có thể truy cập vào không gian lưu trữ chung nằm trong process. Tuy nhiên nếu không quản lí tốt thì các luồng có thể cùng truy cập 
-1 vùng nhớ tại cùng thời điểm. Rủi ro tiềm ẩn lỗ hổng [Race Condition]()
-
-Một tiến trình đa luồng vừa có khả năng 
+1 vùng nhớ tại cùng thời điểm. Rủi ro tiềm ẩn lỗ hổng [Race Condition](https://github.com/hongphatnguyen111991-coder/pwn/blob/main/Task3/Race-Condition.md)
 
 ## Multi-processes
 
-Đa tiến trình thì tạo mới toàn bộ không gian lưu trữ. Tiến trình cha độc lập với tiến trình con và không 
+Đa tiến trình thì tạo mới toàn bộ không gian lưu trữ. Tiến trình cha độc lập với tiến trình con và không gây ảnh hưởng lên nhau.
+
+Tuy nhiên khả năng chia sẻ dữ liệu giữa các tiến trình rất hạn chế.
 
 <img width="1120" height="861" alt="image" src="https://github.com/user-attachments/assets/defe1ce6-eed7-48f0-9b0b-39aa7da5d95c" />
 
