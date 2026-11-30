@@ -8,7 +8,7 @@ Khi ta khởi chạy một chương trình thì máy tính tạo ra một thực
 
 <img width="1453" height="956" alt="image" src="https://github.com/user-attachments/assets/bdd0af10-5446-43f9-af9c-23a390d59c29" />
 
-<br>
+<br><br>
 
 Mỗi tiến trình có không gian bộ nhớ để lưu dữ liệu sinh ra trong quá trình chạy. 
 
