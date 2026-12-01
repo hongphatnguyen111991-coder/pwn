@@ -137,9 +137,9 @@ Unsorted, Large và Small Bins cùng nằm trong cùng một mảng và chứa c
     0x02 - 0x3f:  Small Bin
     0x40 - 0x7e:  Large Bin
 
-Có 1 danh sách Unsorted Bin, 62 danh sách cho Small Bin và 63 danh sách cho Large Bin.
+Có 1 danh sách cho Unsorted Bin, 62 danh sách cho Small Bin và 63 danh sách cho Large Bin.
 
-1. Unsorted bins:
+### Unsorted bins:
 
 Các chunks không phù hợp lưu vào tcache hay fast bins thì sẽ được đưa vào Unsorted bins
 
