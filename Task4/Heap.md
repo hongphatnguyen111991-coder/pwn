@@ -128,5 +128,19 @@ Cụ thể thì sau khi free, các chunk sẽ được đưa vào các bin  (ng�
 
 Như hình trên thì sau khi tcache đủ 7 chunks, từ chunk thứ 8 trở đi sẽ bị đẩy vào fast bins.
 
+## Unsorted, Large và Small Bins
+
+Unsorted, Large và Small Bins cùng nằm trong cùng một mảng và chứa các danh sách liên kết đôi. Tức các chunks giờ đây có cả forward pointer lẫn backward pointer trỏ đến chunks nằm trước và sau trong danh sách.
+
+    0x00:         Not Used
+    0x01:         Unsorted Bin
+    0x02 - 0x3f:  Small Bin
+    0x40 - 0x7e:  Large Bin
+
+Có 1 danh sách Unsorted Bin, 62 danh sách cho Small Bin và 63 danh sách cho Large Bin.
+
+1. Unsorted bins:
+
+Các chunks không phù hợp lưu vào tcache hay fast bins thì sẽ được đưa vào Unsorted bins
 
 
