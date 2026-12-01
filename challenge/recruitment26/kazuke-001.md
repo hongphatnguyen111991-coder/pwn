@@ -12,8 +12,7 @@ Chương trình cho phép nhập vào biến name và passwd. Sau đó passwd đ
 
 - Có lỗ hổng *format string* ở lệnh `printf` nhận tham số đầu là passwd.
 
-- Bên cạnh đó còn có lệnh đưa chuỗi kí tự trong backup_passwd vào câu lệnh trong cmd. Sau đó `system` thực thi câu lệnh trong `cmd`. Nếu ghi đè dữ liệu trong backup_passwd để ngắt chuỗi echo gọi /bin/sh được thì có thể tạo shell.
-
+- Bên cạnh đó còn có lệnh đưa chuỗi kí tự trong backup_passwd vào câu lệnh trong cmd. Sau đó `system` thực thi câu lệnh trong `cmd`. Nếu ghi đè dữ liệu trong backup_passwd thành `";sh;"` thì sẽ ngắt lệnh echo và tạo shell.
 
 ## Mitigation
 
