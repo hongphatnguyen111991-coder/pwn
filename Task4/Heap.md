@@ -61,7 +61,7 @@ Kích thước chunk trước bằng 0x0.  Kích thước chunk hiện tại là
 Điều này là do cách tính size của chunk dựa vào tổng của:
 
 - 0x10 BYTES cho `metadata`
-- Kích thước được yêu cầu (căn chỉnh chia hết cho 0x10 BYTES ở x64 - 0x08 BYTES ở x86)
+- Kích thước được yêu cầu (căn chỉnh chia hết cho 0x10 BYTES -x64 hoặc 0x08 BYTES -x86)
 - bit cờ đánh dấu
 
       0x1: Previous in Use    Cho biết khối nằm ngay trước nó trong bộ nhớ hiện đang được sử dụng
