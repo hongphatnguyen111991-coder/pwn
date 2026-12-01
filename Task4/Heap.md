@@ -123,5 +123,7 @@ Cụ thể thì sau khi free, các chunk sẽ được đưa vào các bin  (ng�
 
 <img width="945" height="333" alt="image" src="https://github.com/user-attachments/assets/68a023a1-152d-4eea-b746-baf2ab93a657" />
 
+Như hình trên thì sau khi tcache đủ 7 chunks, từ chunk thứ 8 trở đi sẽ bị đẩy vào fast bins.
+
 
 
