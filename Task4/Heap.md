@@ -54,8 +54,7 @@ Mỗi chunk có 1 vùng gọi là `metadata` nằm trước `user data` 0x10 BTY
 
 ### Allocated chunk:
 
-<img width="877" height="277" alt="image" src="https://github.com/user-attachments/assets/b91ff92d-90fe-4517-87c9-e7e610eef816" />
-
+<img width="667" height="75" alt="image" src="https://github.com/user-attachments/assets/ca3778df-a52a-4d7c-9ed0-c97132f851f3" />
 
 Kích thước chunk trước bằng 0x0.  Kích thước chunk hiện tại là 0x21, khác với câu lệnh yêu cầu (0x10).
 
