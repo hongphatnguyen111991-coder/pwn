@@ -31,14 +31,14 @@ Format string lần 1 :
     exe.address=exe_leak-exe.sym['backup_passwd']
     print(hex(exe_leak))
 
-Sau khi đã kiểm tra passwd thì chương trình sẽ nảy vào hàm write_passwd.
+Sau khi đã kiểm tra passwd thì chương trình sẽ nhảy vào hàm write_passwd.
 
 ## write_passwd
 <img width="777" height="432" alt="image" src="https://github.com/user-attachments/assets/8ad2469c-c2e4-4a4a-9292-81d445da9ad0" />
 
 - Có lỗ hổng *format string* ở lệnh `printf` nhận tham số đầu là passwd.
 
-- Bên cạnh đó còn có lệnh đưa chuỗi kí tự trong backup_passwd vào câu lệnh trong cmd. Sau đó `system` thực thi câu lệnh trong `cmd`.
+- Bên cạnh đó còn có lệnh đưa chuỗi kí tự trong backup_passwd vào câu lệnh trong cmd. Sau đó `system` thực thi câu lệnh trong cmd. Có thể ngắt lệnh echo để gọi lệnh tiếp theo tạo shell.
 
 Nhập *format string* để ghi đè backup_passwd `";sh;"` thì ta sẽ được chuỗi trong cmd như sau:
 
