@@ -2,7 +2,7 @@
 
 <img width="756" height="446" alt="image" src="https://github.com/user-attachments/assets/25b51552-293d-42ed-8077-3c74183dc8f3" />
 
-Chương trình cho phép nhập vào biến `name` và `passwd`. Sau đó `passwd` được so sánh với `backup_passwd`, nếu đúng thì vào `write_passwd`.
+Chương trình cho phép nhập vào biến `name` và `passwd`. Sau đó `passwd` được so sánh với `backup_passwd`, nếu đúng thì nhảy vào `write_passwd`.
 
 Có lỗ hổng *format string* ở hàm `printf` nhận tham số đầu là `name`.
 
