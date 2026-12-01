@@ -56,7 +56,7 @@ Mỗi chunk có 1 vùng gọi là `metadata` nằm trước `user data` 0x10 BTY
 
 <img width="667" height="75" alt="image" src="https://github.com/user-attachments/assets/ca3778df-a52a-4d7c-9ed0-c97132f851f3" />
 
-Kích thước chunk trước bằng 0x0.  Kích thước chunk hiện tại là 0x21, khác với câu lệnh yêu cầu (0x10).
+Kích thước chunk trước bằng 0x0.  Kích thước chunk hiện tại là 0x31, khác với câu lệnh yêu cầu (0x20).
 
 Điều này là do cách tính size của chunk dựa vào tổng của:
 
