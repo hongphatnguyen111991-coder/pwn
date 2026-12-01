@@ -99,7 +99,7 @@ Cụ thể thì sau khi free, các chunk sẽ được đưa vào các bin  (ng�
 
 ## Fast bins
 
-Fast bin là một mảng gồm 7 danh sách liên kết đơn. Mỗi danh sách truy cập qua index từ 0->6 tương ứng với các kích thước chunk từ 0x20->0x80. 
+Fast bin là một mảng gồm 7 danh sách liên kết đơn. Mỗi danh sách truy cập qua idx từ 0->6 tương ứng với kích thước chunk từ 0x20->0x80. 
 
     Fastbins[idx=0, size=0x10]  ←  Chunk(addr=0x602010, size=0x20, flags=PREV_INUSE)  ←  Chunk(addr=0x602030, size=0x20, flags=PREV_INUSE)
     Fastbins[idx=1, size=0x20]  ←  Chunk(addr=0x602050, size=0x30, flags=PREV_INUSE)
