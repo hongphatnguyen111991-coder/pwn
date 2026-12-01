@@ -101,6 +101,11 @@ Cụ thể thì sau khi free, các chunk sẽ được đưa vào các bin  (ng�
 
 Fast bin là một mảng gồm 7 danh sách liên kết đơn. Mỗi danh sách truy cập qua idx từ 0->6 tương ứng với kích thước chunk từ 0x20->0x80. 
 
+Vì là danh sách liên kết đơn nên các chunk nằm trong fast bins sẽ có forward pointer trỏ đến chunk tiếp theo.
+
+Trong mỗi danh sách liên kết không giới hạn số chunk chứa được.
+
+
     Fastbins[idx=0, size=0x10]  ←  Chunk(addr=0x602010, size=0x20, flags=PREV_INUSE)  ←  Chunk(addr=0x602030, size=0x20, flags=PREV_INUSE)
     Fastbins[idx=1, size=0x20]  ←  Chunk(addr=0x602050, size=0x30, flags=PREV_INUSE)
     Fastbins[idx=2, size=0x30]  ←  Chunk(addr=0x602080, size=0x40, flags=PREV_INUSE)
@@ -109,4 +114,10 @@ Fast bin là một mảng gồm 7 danh sách liên kết đơn. Mỗi danh sách
     Fastbins[idx=5, size=0x60]  ←  Chunk(addr=0x602170, size=0x70, flags=PREV_INUSE)
     Fastbins[idx=6, size=0x70]  ←  Chunk(addr=0x6021e0, size=0x80, flags=PREV_INUSE)
 
-*Lưu ý*: đối với libc dưới 2.27 thì chỉ có fastbins, không có tcache
+*Lưu ý*: đối với libc dưới 2.26 thì chỉ có fastbins, không có tcache bin
+
+## Tcache bins
+
+Tcache là cơ chế quản lí bộ nhớ được giới thiệu vào libc 2.26. Tcache gắn liền với thread tức mỗi thread có một tcache riêng. 
+
+
