@@ -84,7 +84,7 @@ Cụ thể thì sau khi free, các chunk sẽ được đưa vào các bin  (ng�
 - 62 small bin (bin nhỏ)
 - 63 large bin (bin lớn)
 - 1 unsorted bin (bin chưa phân loại)
-- 10 fast bin (bin nhanh)
+- 7 fast bin (bin nhanh)
 - 64 tcache bin (bin lưu trữ tạm thời - tcache)
 
 <img width="1012" height="202" alt="image" src="https://github.com/user-attachments/assets/019151b9-925b-4f2a-9b61-feec50a4cdfd" />
@@ -99,12 +99,11 @@ Cụ thể thì sau khi free, các chunk sẽ được đưa vào các bin  (ng�
 
 ## Fast bins
 
-Fast bin là một mảng gồm 7 danh sách liên kết đơn. Mỗi danh sách truy cập qua idx từ 0->6 tương ứng với kích thước chunk từ 0x20->0x80. 
+- Fast bins là một mảng gồm 7 danh sách liên kết đơn. Mỗi danh sách truy cập qua idx từ 0->6 tương ứng với kích thước chunk từ 0x20->0x80.
+- Trong mỗi danh sách liên kết không giới hạn số chunk chứa được.
+- Vì là danh sách liên kết đơn nên các chunk nằm trong fast bins sẽ có forward pointer trỏ đến chunk tiếp theo.
 
-Vì là danh sách liên kết đơn nên các chunk nằm trong fast bins sẽ có forward pointer trỏ đến chunk tiếp theo.
-
-Trong mỗi danh sách liên kết không giới hạn số chunk chứa được.
-
+<br>
 
     Fastbins[idx=0, size=0x10]  ←  Chunk(addr=0x602010, size=0x20, flags=PREV_INUSE)  ←  Chunk(addr=0x602030, size=0x20, flags=PREV_INUSE)
     Fastbins[idx=1, size=0x20]  ←  Chunk(addr=0x602050, size=0x30, flags=PREV_INUSE)
@@ -118,6 +117,11 @@ Trong mỗi danh sách liên kết không giới hạn số chunk chứa đượ
 
 ## Tcache bins
 
-Tcache là cơ chế quản lí bộ nhớ được giới thiệu vào libc 2.26. Tcache gắn liền với thread tức mỗi thread có một tcache riêng. 
+- Tcache bins là cơ chế quản lí bộ nhớ được giới thiệu vào libc 2.26. Tcache gắn liền với thread tức mỗi thread có một tcache riêng. 
+- Tcache bins là một mảng gồm 64 danh sách liên kết đơn mỗi thread. Mỗi danh sách liên kết chứa tối đa 7 chunks.
+- Các chunks sẽ được đẩy vào tcache bins đầu tiên. Và nếu đầy các chunks sau sẽ bị đẩy vào bins khác.
+
+<img width="945" height="333" alt="image" src="https://github.com/user-attachments/assets/68a023a1-152d-4eea-b746-baf2ab93a657" />
+
 
 
