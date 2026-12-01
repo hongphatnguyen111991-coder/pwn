@@ -1,10 +1,28 @@
 # Phân tích code
 
+### main
 <img width="756" height="446" alt="image" src="https://github.com/user-attachments/assets/25b51552-293d-42ed-8077-3c74183dc8f3" />
 
-Chương trình cho phép nhập vào biến `name` và `passwd`. Sau đó `passwd` được so sánh với `backup_passwd`, nếu đúng thì nhảy vào `write_passwd`.
+Chương trình cho phép nhập vào biến name và passwd. Sau đó passwd được so sánh với backup_passwd, nếu đúng thì nhảy vào `write_passwd`.
 
-Có lỗ hổng *format string* ở hàm `printf` nhận tham số đầu là `name`.
+- Có lỗ hổng *format string* ở lệnh `printf` nhận tham số đầu là name.
+
+### write_passwd
+<img width="777" height="432" alt="image" src="https://github.com/user-attachments/assets/8ad2469c-c2e4-4a4a-9292-81d445da9ad0" />
+
+- Có lỗ hổng *format string* ở lệnh `printf` nhận tham số đầu là passwd.
+
+- Bên cạnh đó còn có lệnh đưa chuỗi kí tự trong backup_passwd vào câu lệnh trong cmd. Sau đó `system` thực thi câu lệnh trong `cmd`. Nếu ghi đè dữ liệu trong backup_passwd để ngắt chuỗi echo gọi /bin/sh được thì có thể tạo shell.
+
+
+## Mitigation
+
+<img width="770" height="276" alt="image" src="https://github.com/user-attachments/assets/4436d439-f2e8-4c35-adf8-e593e72543a4" />
+
+## Khai thác
+
+<img width="1172" height="617" alt="image" src="https://github.com/user-attachments/assets/222d10ee-ec45-4986-80e0-88a7ba9c1e38" />
+
 
 
 
