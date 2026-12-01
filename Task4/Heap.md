@@ -97,3 +97,7 @@ Cụ thể thì sau khi free, các chunk sẽ được đưa vào các bin  (ng�
 3. Tương tự, nếu chunk nằm ngay sau chunk hiện tại đang ở trạng thái tự do, thì chunk hiện tại sẽ được gộp xuôi về phía sau để tạo thành một chunk tự do lớn hơn.
 4. Nếu chunk (sau khi đã gộp) tiếp giáp với phần "đỉnh" (top) của heap, toàn bộ chunk đó sẽ được sáp nhập vào phần cuối của heap thay vì được lưu trữ trong một "bin".
 5. Trong các trường hợp còn lại, chunk sẽ được đánh dấu là tự do và đưa vào một "bin" phù hợp.
+
+## Fast bin
+
+Fast bin là một mảng gồm 7 danh sách liên kết tương ứng với các kích thước chunk từ 0x20->0x80
