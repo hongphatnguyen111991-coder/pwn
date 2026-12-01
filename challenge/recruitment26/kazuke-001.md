@@ -40,13 +40,13 @@ Sau khi đã kiểm tra passwd thì chương trình sẽ nhảy vào hàm `write
 
 - Bên cạnh đó còn có lệnh đưa chuỗi kí tự trong backup_passwd vào câu lệnh trong cmd. Sau đó `system` thực thi câu lệnh trong cmd. Có thể ngắt lệnh echo để gọi lệnh tiếp theo tạo shell.
 
-Nhập *format string* để ghi đè backup_passwd `";sh;"` thì ta sẽ được chuỗi trong cmd như sau:
+Nhập *format string* để ghi đè backup_passwd `";sh;"aa` thì ta sẽ được chuỗi trong cmd như sau:
 
-    echo "";sh;"" > admin
+    echo "";sh;"aa" > admin
 
     lệnh 1: echo ""
     lệnh 2: sh        //tạo shell
-    lệnh 3: "" > admin
+    lệnh 3: "aa" > admin
 
 Format string lần 2 :
 
