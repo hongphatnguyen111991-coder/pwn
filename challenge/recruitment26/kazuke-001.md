@@ -1,3 +1,9 @@
+# Phân tích code
+
+<img width="756" height="446" alt="image" src="https://github.com/user-attachments/assets/25b51552-293d-42ed-8077-3c74183dc8f3" />
+
+Chương trình này có lỗ hổng *format string* 
+
 # Script python
 
     #!/usr/bin/env python3
