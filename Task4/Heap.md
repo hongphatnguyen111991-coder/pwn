@@ -48,14 +48,14 @@ Mỗi chunk có 1 vùng gọi là `metadata` nằm trước `user data` 0x10 BTY
     void main(void)
     {
       char *ptr;
-      ptr = malloc(0x10);
-      strcpy(ptr, "panda");
+      ptr = malloc(0x20);
+      strcpy(ptr, "this_is_my_heap");
     }
 
 ### Allocated chunk:
 
-    0x555555559250:    0x0    0x21
-    0x555555559260:    0x61646e6170    0x0
+<img width="877" height="277" alt="image" src="https://github.com/user-attachments/assets/b91ff92d-90fe-4517-87c9-e7e610eef816" />
+
 
 Kích thước chunk trước bằng 0x0.  Kích thước chunk hiện tại là 0x21, khác với câu lệnh yêu cầu (0x10).
 
@@ -76,7 +76,7 @@ Cấu trúc cụ thể của Allocated chunk:
 
 <img width="600" height="452" alt="upload_d0c3cde29e2757dbdecc2ace098a9c8d" src="https://github.com/user-attachments/assets/85a3f166-7554-4610-b4ea-bb778fb52610" />
 
-# Bin
+# Bins
 
 Khi các chunk được free thì chúng sẽ được quản lí để tái sử dụng lúc dùng `malloc`.
 
@@ -98,6 +98,16 @@ Cụ thể thì sau khi free, các chunk sẽ được đưa vào các bin  (ng�
 4. Nếu chunk (sau khi đã gộp) tiếp giáp với phần "đỉnh" (top) của heap, toàn bộ chunk đó sẽ được sáp nhập vào phần cuối của heap thay vì được lưu trữ trong một "bin".
 5. Trong các trường hợp còn lại, chunk sẽ được đánh dấu là tự do và đưa vào một "bin" phù hợp.
 
-## Fast bin
+## Fast bins
 
-Fast bin là một mảng gồm 7 danh sách liên kết tương ứng với các kích thước chunk từ 0x20->0x80
+Fast bin là một mảng gồm 7 danh sách liên kết đơn. Mỗi danh sách truy cập qua index từ 0->6 tương ứng với các kích thước chunk từ 0x20->0x80. 
+
+    Fastbins[idx=0, size=0x10]  ←  Chunk(addr=0x602010, size=0x20, flags=PREV_INUSE)  ←  Chunk(addr=0x602030, size=0x20, flags=PREV_INUSE)
+    Fastbins[idx=1, size=0x20]  ←  Chunk(addr=0x602050, size=0x30, flags=PREV_INUSE)
+    Fastbins[idx=2, size=0x30]  ←  Chunk(addr=0x602080, size=0x40, flags=PREV_INUSE)
+    Fastbins[idx=3, size=0x40]  ←  Chunk(addr=0x6020c0, size=0x50, flags=PREV_INUSE)
+    Fastbins[idx=4, size=0x50]  ←  Chunk(addr=0x602110, size=0x60, flags=PREV_INUSE)
+    Fastbins[idx=5, size=0x60]  ←  Chunk(addr=0x602170, size=0x70, flags=PREV_INUSE)
+    Fastbins[idx=6, size=0x70]  ←  Chunk(addr=0x6021e0, size=0x80, flags=PREV_INUSE)
+
+*Lưu ý*: đối với libc dưới 2.27 thì chỉ có fastbins, không có tcache
