@@ -31,7 +31,7 @@ Format string lần 1 :
     exe.address=exe_leak-exe.sym['backup_passwd']
     print(hex(exe_leak))
 
-Sau khi đã kiểm tra passwd thì chương trình sẽ nhảy vào hàm write_passwd.
+Sau khi đã kiểm tra passwd thì chương trình sẽ nhảy vào hàm `write_passwd`.
 
 ## write_passwd
 <img width="777" height="432" alt="image" src="https://github.com/user-attachments/assets/8ad2469c-c2e4-4a4a-9292-81d445da9ad0" />
