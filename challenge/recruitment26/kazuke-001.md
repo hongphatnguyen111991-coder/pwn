@@ -1,18 +1,11 @@
 # Phân tích code
 
-### main
+## main
 <img width="756" height="446" alt="image" src="https://github.com/user-attachments/assets/25b51552-293d-42ed-8077-3c74183dc8f3" />
 
 Chương trình cho phép nhập vào biến name và passwd. Sau đó passwd được so sánh với backup_passwd, nếu đúng thì nhảy vào `write_passwd`.
 
 - Có lỗ hổng *format string* ở lệnh `printf` nhận tham số đầu là name.
-
-### write_passwd
-<img width="777" height="432" alt="image" src="https://github.com/user-attachments/assets/8ad2469c-c2e4-4a4a-9292-81d445da9ad0" />
-
-- Có lỗ hổng *format string* ở lệnh `printf` nhận tham số đầu là passwd.
-
-- Bên cạnh đó còn có lệnh đưa chuỗi kí tự trong backup_passwd vào câu lệnh trong cmd. Sau đó `system` thực thi câu lệnh trong `cmd`. Nếu ghi đè dữ liệu trong backup_passwd thành `";sh;"` thì sẽ ngắt lệnh echo và tạo shell.
 
 ## Mitigation
 
@@ -38,7 +31,20 @@ Format string lần 1 :
     exe.address=exe_leak-exe.sym['backup_passwd']
     print(hex(exe_leak))
 
-Khi đã vào được hàm `write_passwd` thì lấy địa chỉ backup_passwd rồi ghi đè chuỗi `";sh;"` tạo shell.
+## write_passwd
+<img width="777" height="432" alt="image" src="https://github.com/user-attachments/assets/8ad2469c-c2e4-4a4a-9292-81d445da9ad0" />
+
+- Có lỗ hổng *format string* ở lệnh `printf` nhận tham số đầu là passwd.
+
+- Bên cạnh đó còn có lệnh đưa chuỗi kí tự trong backup_passwd vào câu lệnh trong cmd. Sau đó `system` thực thi câu lệnh trong `cmd`.
+
+Nhập *format string* để ghi đè backup_passwd `";sh;"` thì ta sẽ được chuỗi trong cmd như sau:
+
+    echo "";sh;"" > admin
+
+    lệnh 1: echo ""
+    lệnh 2: sh        //tạo shell
+    lệnh 3: "" > admin
 
 Format string lần 2 :
 
