@@ -145,4 +145,14 @@ Có 1 danh sách cho Unsorted Bin, 62 danh sách cho Small Bin và 63 danh sách
 
 Các chunks không phù hợp lưu vào tcache hay fast bins thì sẽ được đưa vào Unsorted bins. Các chunks này sẽ nằm tại đó cho đến khi được phân loại. Khi có một lệnh gọi `malloc`, hệ thống sẽ kiểm tra Unsorted Bin để tìm các khối phù hợp với yêu cầu cấp phát. Unsorted Bin có thể cắt nhỏ một khối bộ nhớ để đáp ứng yêu cầu (hoặc gộp các khối lại với nhau). Ngoài ra, trong quá trình kiểm tra Unsorted Bin, hệ thống cũng sẽ xác định xem có khối nào chuyển vào Small bins hay Large bins.
 
+Tính sắp xếp khi gọi `malloc`:
+
+Ví dụ như chương trình này có 2 chunk nằm trong usorted bins có size là 0x210 và 0x410:
+<img width="1095" height="516" alt="image" src="https://github.com/user-attachments/assets/f77b8381-eace-4ff9-a65a-3a7064190c74" />
+
+Sau khi gọi `malloc(0x10000)`:
+<img width="961" height="313" alt="image" src="https://github.com/user-attachments/assets/54e3d5d9-adba-433f-b6e9-13a340188b39" />
+
+Lúc này vì `malloc` không tìm thấy chunk nào đủ kích thước đáp ứng nên các chunk đó được đưa vào các bins khác: chunk 0x210 vào small bins và chunk 0x410 vào large bins.
+
 
