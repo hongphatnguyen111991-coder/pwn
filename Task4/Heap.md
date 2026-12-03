@@ -134,10 +134,12 @@ Unsorted, Large và Small Bins cùng nằm trong cùng một mảng và chứa c
 
     0x00:         Not Used
     0x01:         Unsorted Bin
-    0x02 - 0x3f:  Small Bin
-    0x40 - 0x7e:  Large Bin
+    0x02 - 0x3f:  Small Bin    //chunk size: 0x20-0x3f0
+    0x40 - 0x7e:  Large Bin    //chunk size: >=0x400
 
 Có 1 danh sách cho Unsorted Bin, 62 danh sách cho Small Bin và 63 danh sách cho Large Bin.
+
+
 
 ### Unsorted bins:
 
