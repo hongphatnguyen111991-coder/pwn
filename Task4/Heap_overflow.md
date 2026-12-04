@@ -1,7 +1,7 @@
 # Bài 2: Tràn biến
 *Video anh Trí*: [[Heap] Bài 2: Tràn biến](https://youtu.be/Gpgbq-bzgC4)
 
-# Phân tích code
+## Phân tích code
 
 <img width="980" height="440" alt="image" src="https://github.com/user-attachments/assets/36c660f9-2c37-49fd-8e60-290732ed845e" />
 
@@ -36,4 +36,18 @@ Vì có lỗ hổng buffer overflow nên ta có thể nhập tràn xuống is_ad
     
 # Bài 3: Tràn biến thực thi
 *Video anh Trí*: [[Heap] Bài 3: Tràn biến thực thi](https://youtu.be/-F0phvk6ORQ)
+
+## Phân tích code
+
+<img width="866" height="700" alt="image" src="https://github.com/user-attachments/assets/c2ac4992-c6d6-4bd1-a8fc-735c2e7e52fe" />
+
+Chương trình cho nhập các lựa chọn tương ứng với 3 hàm: `add_cat()`, `add_dog()`, `animal_say()`.
+
+`add_cat()`:
+
+<img width="657" height="307" alt="image" src="https://github.com/user-attachments/assets/5382f2de-1ac5-4fed-b979-365a1fdc3e4d" />
+
+Mỗi phần tử trong mảng animal_list chứa 1 con trỏ tới vùng nhớ Heap. Địa chỉ sau vùng nhớ Heap trong animal_list 0x208 BYTES được gán địa chỉ hàm `cat_action()`.
+
+
 
