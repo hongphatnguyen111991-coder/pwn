@@ -122,7 +122,7 @@ Cụ thể thì sau khi free, các chunk sẽ được đưa vào các bin  (ng�
 - Tcache bins là một mảng gồm 64 danh sách liên kết đơn mỗi thread.
 - Mỗi danh sách truy cập qua idx từ 0->63 tương ứng với kích thước chunk từ 0x20-0x410.
 - Mỗi danh sách liên kết chứa tối đa 7 chunks.
-- Các chunks sẽ được đẩy vào tcache bins đầu tiên. Và nếu đầy các chunks sau sẽ bị đẩy vào bins khác.
+- Các chunks sẽ được đẩy vào tcache bins đầu tiên. Và nếu đầy, các chunks sau sẽ bị đẩy vào bins khác.
 
 <img width="945" height="333" alt="image" src="https://github.com/user-attachments/assets/68a023a1-152d-4eea-b746-baf2ab93a657" />
 
