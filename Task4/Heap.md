@@ -145,7 +145,11 @@ Có 1 danh sách cho Unsorted Bin, 62 danh sách cho Small Bin và 63 danh sách
 
 Các chunks không phù hợp lưu vào tcache hay fast bins thì sẽ được đưa vào Unsorted bins. Các chunks này sẽ nằm tại đó cho đến khi được phân loại. Khi có một lệnh gọi `malloc`, hệ thống sẽ kiểm tra Unsorted Bin để tìm các khối phù hợp với yêu cầu cấp phát. Unsorted Bin có thể cắt nhỏ một khối bộ nhớ để đáp ứng yêu cầu (hoặc gộp các khối lại với nhau). Ngoài ra, trong quá trình kiểm tra Unsorted Bin, hệ thống cũng sẽ xác định xem có khối nào chuyển vào Small bins hay Large bins.
 
-### Nếu size khônng thỏa malloc
+### Khả năng gộp chunk
+
+
+
+### Khả năng sắp xếp
 
 Ví dụ như chương trình này có 2 chunk nằm trong usorted bins có size là 0x210 và 0x410:
 <img width="1095" height="516" alt="image" src="https://github.com/user-attachments/assets/f77b8381-eace-4ff9-a65a-3a7064190c74" />
@@ -155,4 +159,11 @@ Sau khi gọi `malloc(0x10000)`:
 
 Lúc này vì `malloc` không tìm thấy chunk nào đủ kích thước đáp ứng nên các chunk đó được đưa vào các bins khác: chunk 0x210 vào small bins và chunk 0x410 vào large bins.
 
-### sắp xếp khi malloc
+### Khả năng tách chunk
+
+Ban đầu `free` một chunk có kích thước 0x410.
+<img width="891" height="286" alt="image" src="https://github.com/user-attachments/assets/34acb4dc-d1ca-44de-a9db-7df5c82bff2c" />
+
+Sau khi gọi `malloc(0x200)`:
+<img width="898" height="282" alt="image" src="https://github.com/user-attachments/assets/b5f6a5f8-fd3b-4135-8be9-169190799f05" />
+Trong Unsorted bins đang có 1 chunk với kích thước 0x410. Khi gọi `malloc(0x200)` thì chương trình đã tách 0x210 BYTES ra khỏi chunk 0x410 để cấp phát.
