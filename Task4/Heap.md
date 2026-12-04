@@ -139,13 +139,11 @@ Unsorted, Large và Small Bins cùng nằm trong cùng một mảng và chứa c
 
 Có 1 danh sách cho Unsorted Bin, 62 danh sách cho Small Bin và 63 danh sách cho Large Bin.
 
-
-
 ## Unsorted bins:
 
 Các chunks không phù hợp lưu vào tcache hay fast bins thì sẽ được đưa vào Unsorted bins. Các chunks này sẽ nằm tại đó cho đến khi được phân loại. Khi có một lệnh gọi `malloc`, hệ thống sẽ kiểm tra Unsorted Bin để tìm các khối phù hợp với yêu cầu cấp phát. Unsorted Bin có thể cắt nhỏ một khối bộ nhớ để đáp ứng yêu cầu (hoặc gộp các khối lại với nhau). Ngoài ra, trong quá trình kiểm tra Unsorted Bin, hệ thống cũng sẽ xác định xem có khối nào chuyển vào Small bins hay Large bins.
 
-### Khả năng gộp chunk
+### Khả năng gộp chunk kề
 
 Ban đầu `free` 1 chunk 0x410
 <img width="893" height="282" alt="image" src="https://github.com/user-attachments/assets/563402e0-ac0b-4d6c-b3c6-f63834ae4fe4" />
@@ -153,7 +151,10 @@ Ban đầu `free` 1 chunk 0x410
 Sau đó `free` 1 chunk 0x410 nữa:
 <img width="890" height="285" alt="image" src="https://github.com/user-attachments/assets/b08266a3-8153-4b18-96b2-d96333c388a7" />
 
-2 chunk trong Unsorted bins đã được gộp lại thành 1 chunk lớn hơn là 0x820.
+2 chunk trong Unsorted bins đã được gộp lại thành 1 chunk lớn hơn là 0x820. 
+
+*Lưu ý*: Chỉ các chunk kề nhau mới có khả năng gộp. Nếu có 1 chunk (đang sử dụng) chèn giữa 2 chunk được free thì chúng sẽ được đẩy vào riêng biệt trong danh
+sách liên kết.
 
 ### Khả năng sắp xếp
 
