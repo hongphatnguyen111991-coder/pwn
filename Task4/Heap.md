@@ -185,7 +185,7 @@ Trong Unsorted bins đang có 1 chunk với kích thước 0x410. Khi gọi `mal
 
 ## Top chunk
 
-- Top chunk là vùng nhớ chưa được cấp phát. Top chunk xin thêm bộ nhớ từ kernel mỗi khi gặp request vùng nhớ lớn hơn chính nó.
-- Top chunk không nằm trong bất kì bin list nào.
+- Top chunk là vùng nhớ chưa được cấp phát, không nằm trong bất kì bin list nào.
+- Top chunk xin thêm bộ nhớ từ kernel mỗi khi gặp request vùng nhớ lớn hơn chính nó.
 - Mỗi khi gọi `malloc` sẽ lấy từ top chunk nếu không có bins nào đáp ứng được.
 - Các vùng nhớ kề với top chunk khi được `free` sẽ được gộp vào top chunk.
