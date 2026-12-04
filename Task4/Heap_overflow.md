@@ -1,3 +1,6 @@
+# Source
+*Video anh Trí: [[Heap] Bài 2: Tràn biến]*(https://youtu.be/Gpgbq-bzgC4)
+
 # Phân tích code
 
 <img width="980" height="440" alt="image" src="https://github.com/user-attachments/assets/36c660f9-2c37-49fd-8e60-290732ed845e" />
