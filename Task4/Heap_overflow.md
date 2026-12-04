@@ -11,6 +11,7 @@ Sau đó có bước kiểm tra nếu is_admin == 1 thì tạo shell.
 
 ## Khai thác 
 Nếu vào kiểm tra gdb thì thấy các biến như username_input thực chất chứa địa chỉ Heap. Tức dữ liệu nhập vào thực chất nằm trong Heap:
+
 <img width="980" height="670" alt="image" src="https://github.com/user-attachments/assets/2c5435e3-9b00-498c-bd7a-b3f43f0f8a04" />
 
 <img width="660" height="257" alt="image" src="https://github.com/user-attachments/assets/94260ab4-dbbd-4b5a-9ad3-68a710248f7e" />
