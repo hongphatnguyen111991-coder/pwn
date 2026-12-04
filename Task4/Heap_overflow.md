@@ -33,3 +33,7 @@ Vì có lỗ hổng buffer overflow nên ta có thể nhập tràn xuống is_ad
     p.sendlineafter(b'Password:',b'A')    //password_input
     
     p.interactive()
+    
+# Bài 3: Tràn biến thực thi
+*Video anh Trí*: [[Heap] Bài 3: Tràn biến thực thi](https://youtu.be/-F0phvk6ORQ)
+
