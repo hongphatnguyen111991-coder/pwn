@@ -17,7 +17,7 @@ Nếu vào kiểm tra gdb thì thấy các biến như username_input thực ch�
 <img width="660" height="257" alt="image" src="https://github.com/user-attachments/assets/94260ab4-dbbd-4b5a-9ad3-68a710248f7e" />
 
 Các địa chỉ trên lần lượt là vùng Heap nằm trong username_input, password_input và is_admin.
-VÌ có lỗ hổng buffer overflow nên ta có thể nhập tràn xuống is_admin và đưa giá trị 1 vào.
+Vì có lỗ hổng buffer overflow nên ta có thể nhập tràn xuống is_admin và đưa giá trị 1 vào.
 
 ## Script python
     
