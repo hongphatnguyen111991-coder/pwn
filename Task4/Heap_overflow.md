@@ -1,4 +1,4 @@
-# Source
+# Bài 2: Tràn biến
 *Video anh Trí*: [[Heap] Bài 2: Tràn biến](https://youtu.be/Gpgbq-bzgC4)
 
 # Phân tích code
