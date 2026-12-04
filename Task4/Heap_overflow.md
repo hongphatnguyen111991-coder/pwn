@@ -47,7 +47,7 @@ Chương trình cho nhập các lựa chọn tương ứng với 3 hàm: `add_ca
 
 <img width="657" height="307" alt="image" src="https://github.com/user-attachments/assets/5382f2de-1ac5-4fed-b979-365a1fdc3e4d" />
 
-Mỗi phần tử trong mảng animal_list[count] được gán địa chỉ tới vùng nhớ Heap. animal_list[count]+0x208 BYTES được gán địa chỉ hàm `cat_action()`.
+Mỗi phần tử trong mảng animal_list[count] được gán địa chỉ tới vùng nhớ Heap. animal_list[count]+0x208 được gán địa chỉ `cat_action()`.
 
 Ngoài ra có lỗ hổng *buffer overflow* cho phép nhập đến khi gặp '\n'. 
 
