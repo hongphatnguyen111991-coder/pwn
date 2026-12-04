@@ -43,11 +43,27 @@ Vì có lỗ hổng buffer overflow nên ta có thể nhập tràn xuống is_ad
 
 Chương trình cho nhập các lựa chọn tương ứng với 3 hàm: `add_cat()`, `add_dog()`, `animal_say()`.
 
-`add_cat()`:
+- `add_cat()`:
 
 <img width="657" height="307" alt="image" src="https://github.com/user-attachments/assets/5382f2de-1ac5-4fed-b979-365a1fdc3e4d" />
 
-Mỗi phần tử trong mảng animal_list chứa 1 con trỏ tới vùng nhớ Heap. Địa chỉ sau vùng nhớ Heap trong animal_list 0x208 BYTES được gán địa chỉ hàm `cat_action()`.
+Mỗi phần tử trong mảng animal_list[count] được gán địa chỉ tới vùng nhớ Heap. animal_list[count]+0x208 BYTES được gán địa chỉ hàm `cat_action()`.
 
+Ngoài ra có lỗ hổng *buffer overflow* cho phép nhập đến khi gặp '\n'. 
+
+- `add_dog()`: tương tự `add_cat()`
+
+- `animal_say()`:
+
+<img width="580" height="121" alt="image" src="https://github.com/user-attachments/assets/7d987b08-13ca-400b-b74e-d8a7f5f4fe5e" />
+
+Tại hàm này return giá trị trả về khi thực thi  *(animal_list[a1]+0x208).
+
+Tức nó sẽ thực thi địa chỉ bên trong chính là hàm `cat_action()` lúc nãy.
+
+- `human_action()`:
+Ta có 1 hàm tạo shell trong chương trình:
+
+<img width="846" height="322" alt="image" src="https://github.com/user-attachments/assets/374f7fff-9034-429e-87b9-b5136f7e9e05" />
 
 
