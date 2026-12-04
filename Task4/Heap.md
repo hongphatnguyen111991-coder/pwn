@@ -166,4 +166,5 @@ Ban đầu `free` một chunk có kích thước 0x410.
 
 Sau khi gọi `malloc(0x200)`:
 <img width="898" height="282" alt="image" src="https://github.com/user-attachments/assets/b5f6a5f8-fd3b-4135-8be9-169190799f05" />
-Trong Unsorted bins đang có 1 chunk với kích thước 0x410. Khi gọi `malloc(0x200)` thì chương trình đã tách 0x210 BYTES ra khỏi chunk 0x410 để cấp phát.
+
+Trong Unsorted bins đang có 1 chunk với kích thước 0x410. Khi gọi `malloc(0x200)` thì chương trình đã tách 1 khối 0x210 BYTES từ chunk 0x410 để cấp phát.
