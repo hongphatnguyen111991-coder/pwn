@@ -146,13 +146,9 @@ Các chunks không phù hợp lưu vào tcache hay fast bins thì sẽ được 
 ### Cấu trúc:
 <img width="595" height="191" alt="image" src="https://github.com/user-attachments/assets/665189b5-e575-41ca-be76-978697339e39" />
 
-Cấu trúc chung:
+- Cấu trúc chung: 2 địa chỉ đầu được lưu trong chunk là fd và bk. forward pointer (fd) trỏ đến chunk nằm sau và backward pointer(bk) trỏ đến chunk nằm trước.
 
-2 địa chỉ đầu được lưu trong chunk là fd và bk tức forward pointer và backward pointer trỏ đến chunk lần lượt nằm sau và trước.
-
-Chỉ với large bins:
-
-2 địa chỉ sau là fd_nextsize và bk_nextsize trỏ đến chunk có kích thước khác chunk hiện tại lần lượt sau và trước. Trong đó fd_nextsize trỏ đến chunk kích thước lớn hơn và bk_nextsize trỏ đến chunk có kích thước nhỏ hơn.
+- Chỉ với large bins: 2 địa chỉ sau là fd_nextsize và bk_nextsize trỏ đến chunk có kích thước khác chunk hiện tại. Trong đó fd_nextsize trỏ đến chunk kích thước lớn hơn (nằm sau) và bk_nextsize trỏ đến chunk có kích thước nhỏ hơn (nằm trước).
 
 ### Khả năng gộp chunk kề
 
