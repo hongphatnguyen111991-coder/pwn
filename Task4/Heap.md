@@ -157,7 +157,7 @@ Sau đó `free` 1 chunk 0x410 nữa:
 
 ### Khả năng sắp xếp
 
-Ví dụ như chương trình này có 2 chunk nằm trong usorted bins có size là 0x210 và 0x410:
+Ví dụ như chương trình này có 2 chunk nằm trong Unsorted bins có size là 0x210 và 0x410:
 <img width="1095" height="516" alt="image" src="https://github.com/user-attachments/assets/f77b8381-eace-4ff9-a65a-3a7064190c74" />
 
 Sau khi gọi `malloc(0x10000)`:
