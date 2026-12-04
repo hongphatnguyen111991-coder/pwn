@@ -150,7 +150,7 @@ Các chunks không phù hợp lưu vào tcache hay fast bins thì sẽ được 
 
 - Chỉ với large bins: 2 địa chỉ sau là fd_nextsize và bk_nextsize trỏ đến chunk có kích thước khác chunk hiện tại. Trong đó fd_nextsize trỏ đến chunk kích thước lớn hơn (nằm sau) và bk_nextsize trỏ đến chunk có kích thước nhỏ hơn (nằm trước).
 
-### Khả năng gộp chunk kề
+### Khả năng gộp chunk kề (Consolidation)
 
 Ban đầu `free` 1 chunk 0x410
 <img width="893" height="282" alt="image" src="https://github.com/user-attachments/assets/563402e0-ac0b-4d6c-b3c6-f63834ae4fe4" />
@@ -185,4 +185,7 @@ Trong Unsorted bins đang có 1 chunk với kích thước 0x410. Khi gọi `mal
 
 ## Top chunk
 
-Top chunk là vùng nhớ chưa được cấp phát
+- Top chunk là vùng nhớ chưa được cấp phát. Top chunk xin thêm bộ nhớ từ kernel mỗi khi gặp request vùng nhớ lớn hơn chính nó.
+- Top chunk không nằm trong bất kì bin list nào.
+- Mỗi khi gọi `malloc` sẽ lấy từ top chunk nếu không có bins nào đáp ứng được.
+- Các vùng nhớ kề với top chunk khi được `free` sẽ được gộp vào top chunk.
