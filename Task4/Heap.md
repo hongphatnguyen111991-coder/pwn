@@ -193,5 +193,5 @@ Trong Unsorted bins đang có 1 chunk với kích thước 0x410. Khi gọi `mal
 Có nhiều thủ thuật tấn công nhắm vào bins. Vì thế vùng nhớ kề với top chunk khi được `free` sẽ được gộp vào top chunk. Vậy nên khi tấn công thì cần tạo một vùng nhớ ngăn cách giữa chunk mục tiêu với top chunk để tránh Consolidation.
 
 ## Main Arena
-
+Main arena là cấu trúc dữ liệu dùng để quản lí bộ nhớ Heap. Đây nơi chứa các con trỏ head pointer dẫn đến các danh sách bins.
 
