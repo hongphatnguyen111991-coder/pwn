@@ -13,4 +13,21 @@ Ví dụ:
 
 Nếu con trỏ đó vẫn được dùng cho các thao tác gọi hàm mà không được dọn dẹp thì người khai thác có thể cài các lệnh chuyển hướng để tạo shell, lấy flag.
 
-# Phân tích code 
+# Phân tích challenge
+
+<img width="877" height="572" alt="image" src="https://github.com/user-attachments/assets/dc0a9dd8-2b94-40f4-990f-08ae03047538" />
+
+Chương trình cho nhập 4 lựa chọn và index(v5): `add_pet(v5)`, `edit_pet(v5)`, `remove_pet(v5)`, `play_sound(v5)`
+
+1. `add_pet(v5)`
+
+<img width="932" height="666" alt="image" src="https://github.com/user-attachments/assets/898382a7-1554-440f-b6dd-3100f3f4a425" />
+
+Trong hàm này sử dụng `pet_list` là mảng các struct có cấu trúc:
+
+    struct pet{
+        char* name;
+        char* sound;
+    };
+
+Người dùng được chọn 1 trong các hàm để đưa vào `pet_list[a1]->sound`. Sau đó nhập size để tạo ra vùng nhớ Heap gán vào con trỏ name.
