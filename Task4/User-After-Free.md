@@ -30,4 +30,4 @@ Trong hàm này sử dụng `pet_list` là mảng các struct có cấu trúc:
         char* sound;
     };
 
-Người dùng được chọn 1 trong các hàm để đưa vào `pet_list[a1]->sound`. Sau đó nhập size để tạo ra vùng nhớ Heap gán vào con trỏ name.
+Người dùng được chọn 1 trong các hàm để đưa vào con trỏ sound. Sau đó nhập size để tạo ra vùng nhớ Heap gán vào con trỏ name.
