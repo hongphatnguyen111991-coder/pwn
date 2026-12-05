@@ -35,3 +35,9 @@ sound sẽ được gán 1 địa chỉ tới một trong các hàm cat_sound(),
 name sẽ được gán địa chỉ tới vùng nhớ kích thước và nội dung nhập từ bàn phím.
 
 2. `edit_pet(v5)`
+
+<img width="707" height="302" alt="image" src="https://github.com/user-attachments/assets/b439f254-b948-41a2-b1ae-b801c4fe3976" />
+
+Hàm cho phép gán lại địa chỉ vùng nhớ Heap mới vào name với kích thước và nội dung nhập từ bàn phím.
+
+
