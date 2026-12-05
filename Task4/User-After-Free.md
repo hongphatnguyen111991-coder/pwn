@@ -44,4 +44,12 @@ Hàm cho phép gán lại địa chỉ vùng nhớ Heap mới vào name với k�
 
 <img width="656" height="137" alt="image" src="https://github.com/user-attachments/assets/fefa3cf8-e60c-4def-8ef7-89004742e9f0" />
 
-Các vùng nhớ của phần tử pet_list[a1] được
+Vùng nhớ Heap trong phần tử pet_list[a1] và pet_list[a1]->name được free. Tuy nhiên, con trỏ pet_list[a1] không được xử lí tạo ra lỗ hổng *Use-After-Free*.
+
+### 4. `play_sound(v5)`
+
+<img width="515" height="127" alt="image" src="https://github.com/user-attachments/assets/c0be75e9-7ac2-43c4-8510-3ee1b641314b" />
+
+Thực thi Hàm được lưu trong pet_list[a1]->sound.
+
+
