@@ -23,7 +23,7 @@ Chương trình cho nhập 4 lựa chọn và index(v5): `add_pet(v5)`, `edit_pe
 
 <img width="932" height="666" alt="image" src="https://github.com/user-attachments/assets/898382a7-1554-440f-b6dd-3100f3f4a425" />
 
-Trong hàm này sử dụng `pet_list` là mảng các struct có cấu trúc:
+Trong hàm này sử dụng pet_list là mảng các struct có cấu trúc:
 
     struct pet{
         char* name;
@@ -34,10 +34,14 @@ sound sẽ được gán 1 địa chỉ tới một trong các hàm cat_sound(),
 
 name sẽ được gán địa chỉ tới vùng nhớ kích thước và nội dung nhập từ bàn phím.
 
-2. `edit_pet(v5)`
+### 2. `edit_pet(v5)`
 
 <img width="707" height="302" alt="image" src="https://github.com/user-attachments/assets/b439f254-b948-41a2-b1ae-b801c4fe3976" />
 
 Hàm cho phép gán lại địa chỉ vùng nhớ Heap mới vào name với kích thước và nội dung nhập từ bàn phím.
 
+### 3. `remove_pet(v5)`
 
+<img width="656" height="137" alt="image" src="https://github.com/user-attachments/assets/fefa3cf8-e60c-4def-8ef7-89004742e9f0" />
+
+Các vùng nhớ của phần tử pet_list[a1] được
