@@ -19,7 +19,7 @@ Nếu con trỏ đó vẫn được dùng cho các thao tác gọi hàm mà khô
 
 Chương trình cho nhập 4 lựa chọn và index(v5): `add_pet(v5)`, `edit_pet(v5)`, `remove_pet(v5)`, `play_sound(v5)`
 
-1. `add_pet(v5)`
+### 1. `add_pet(v5)`
 
 <img width="932" height="666" alt="image" src="https://github.com/user-attachments/assets/898382a7-1554-440f-b6dd-3100f3f4a425" />
 
