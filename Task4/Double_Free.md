@@ -76,6 +76,8 @@ Hàm `human_sound()` gọi system('/bin/sh').
 
 ## Khai thác
 
-Ý tưởng là dùng `Double free` để tạo ra 2 con trỏ cùng chứa 1 địa chỉ chunk. Chọn option feedback ghi đè `human_sound` lên `pet_list->sound`. Bên cạnh đó tạo 1 con trỏ `pet_list` trỏ đến chunk để gọi `player_sound()`.
+Ý tưởng là dùng `Double free` để tạo ra 2 con trỏ cùng chứa 1 địa chỉ chunk. Dùng con trỏ feedback ghi đè `human_sound` lên `pet_list->sound`. Sau đó, con trỏ `pet_list[1]` gọi hàm `play_sound`.
+
+
 
 
