@@ -15,6 +15,7 @@
 Bài này cũng tương tự bài trước là [Use-After-Free](https://github.com/hongphatnguyen111991-coder/pwn/blob/main/Task4/User-After-Free.md) cũng có các hàm tương tác với `pet_list`.
 
 Định dạng của `pet_list`:
+
 <img width="516" height="127" alt="image" src="https://github.com/user-attachments/assets/b70d4d4e-7fae-4527-b746-9496bc2d546f" />
 
 1. `add_pet(v6)`
