@@ -44,7 +44,7 @@ Hàm cho phép gán lại địa chỉ vùng nhớ Heap mới vào name. Kích t
 
 <img width="656" height="137" alt="image" src="https://github.com/user-attachments/assets/fefa3cf8-e60c-4def-8ef7-89004742e9f0" />
 
-Vùng nhớ Heap trong phần tử `pet_list[a1]` và `pet_list[a1]->nam`e được free. Tuy nhiên, con trỏ `pet_list[a1]` không bị xóa tạo ra lỗ hổng *Use-After-Free*.
+Free vùng nhớ Heap trong phần tử `pet_list[a1]` và `pet_list[a1]->name`. Tuy nhiên, con trỏ `pet_list[a1]` không bị xóa tạo ra lỗ hổng *Use-After-Free*.
 
 ### 4. `play_sound(v5)`
 
@@ -58,8 +58,19 @@ Thực thi hàm được lưu trong `pet_list[a1]->sound`.
 
 Trong chương trình có hàm `human_sound()` gọi system('/bin/sh').
 
-Để tạo shell thì cần đưa `human_sound` vào `pet_list[a1]->sound`
+Để tạo shell thì cần đưa `human_sound()` vào `pet_list[a1]->sound`. Sau đó gọi `play_sound(v5)` để thực thi.
+
+## Mitigation
+
+<img width="1003" height="298" alt="image" src="https://github.com/user-attachments/assets/79309bcc-d258-4300-8c2a-2038d0e69977" />
+
+Vì No PIE nên các địa chỉ binary tĩnh.
+
+## Khai thác
 
 
+<img width="753" height="230" alt="image" src="https://github.com/user-attachments/assets/2315e147-9945-4fce-85e5-0d067116f1ec" />
+
+Khi gọi `add_pet(v5)` thì sẽ tạo được 1 vùng nhớ kích thước 0x20. 
 
 
