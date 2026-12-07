@@ -8,6 +8,9 @@
 
 Điều này đồng nghĩa với việc 2 con trỏ cùng truy cập được chunk đó. Nếu 1 con trỏ dùng gọi hàm và 1 con trỏ có thể ghi đè dẫn đến việc bị tấn công.
 
+*Lưu ý*: Trước khi free 1 chunk thì chương trình sẽ kiểm tra xem key có giống của chunk trước không. Nếu có thì chương trình sẽ ngưng thực thi.
+Vậy nên người tấn công thường bypass bằng cách free 1 chunk nằm giữa 2 chunk giống nhau hoặc ghi đè key.
+
 # Phân tích challenge
 
 <img width="1162" height="665" alt="image" src="https://github.com/user-attachments/assets/b5617a9b-0f82-4efe-bd94-a349dfef2e56" />
@@ -45,7 +48,9 @@ Thực thi hàm ở trong `pet_list->sound`.
 ### Mục tiêu khai thác
 <img width="635" height="137" alt="image" src="https://github.com/user-attachments/assets/34a37813-52ea-43f1-b9b2-548f8cd5fad2" />
 
+Hàm `human_sound()` gọi system('/bin/sh').
 
+##
 
 
 
