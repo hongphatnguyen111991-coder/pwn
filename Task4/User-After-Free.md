@@ -17,7 +17,7 @@ Nếu con trỏ đó vẫn được dùng cho các thao tác gọi hàm mà khô
 
 <img width="877" height="572" alt="image" src="https://github.com/user-attachments/assets/dc0a9dd8-2b94-40f4-990f-08ae03047538" />
 
-Chương trình dựa vào đầu vào người dùng nhập để thực thi 1 trong 4 hàm: `add_pet(v5)`, `edit_pet(v5)`, `remove_pet(v5)`, `play_sound(v5)`
+Chương trình lấy đầu vào người dùng nhập để thực thi 1 trong 4 hàm: `add_pet(v5)`, `edit_pet(v5)`, `remove_pet(v5)`, `play_sound(v5)`
 
 ### 1. `add_pet(v5)`
 
