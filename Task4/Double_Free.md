@@ -27,17 +27,22 @@ Người dùng nhập name và age trong `pet_list`.
 ### 2. `change_type(v6)`
 <img width="822" height="528" alt="image" src="https://github.com/user-attachments/assets/991d9525-bb4c-4c8e-93af-f1dfcadaa57f" />
 
-Người dùng chọn dog_sound(), cat_sound(), duck_sound() để đưa vào sound trong `pet_list`.
+Người dùng chọn dog_sound(), cat_sound(), duck_sound() để đưa vào trong `pet_list->sound`.
 <br>
 
 ### 3. `remove_pet(v6)`
 <img width="638" height="142" alt="image" src="https://github.com/user-attachments/assets/38b7095d-0070-4cbf-aa84-e00f20670bdd" />
 
-Free chunk được `pet_list` trỏ đến.
+Free chunk được `pet_list` trỏ đến. Tuy nhiên vì không có bước xóa con trỏ `pet_list` nên có lỗ hổng *Use-After-Free*.
 <br>
 
 ### 4. `play_sound(v6)`
 <img width="612" height="146" alt="image" src="https://github.com/user-attachments/assets/c16c32c9-c41a-4ea6-b2ec-226a75fecbfa" />
+Thực thi hàm ở trong `pet_list->sound`.
+
+### Mục tiêu khai thác
+<img width="635" height="137" alt="image" src="https://github.com/user-attachments/assets/34a37813-52ea-43f1-b9b2-548f8cd5fad2" />
+
 
 
 
