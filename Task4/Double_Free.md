@@ -31,7 +31,7 @@ Lúc này cả *p3 và *p4 đều chứa địa chỉ của cùng 1 chunk.
 
 # Phân tích challenge
 
-<img width="1162" height="665" alt="image" src="https://github.com/user-attachments/assets/b5617a9b-0f82-4efe-bd94-a349dfef2e56" />
+<img width="817" height="583" alt="image" src="https://github.com/user-attachments/assets/1e254fd4-93e7-43e1-a86b-47db2075bce0" />
 
 Bài này cũng tương tự bài trước là [Use-After-Free](https://github.com/hongphatnguyen111991-coder/pwn/blob/main/Task4/User-After-Free.md) cũng chọn các hàm tương tác với `pet_list`.
 
@@ -63,11 +63,11 @@ Free chunk được `pet_list` trỏ đến. Tuy nhiên vì không có bước x
 Thực thi hàm ở trong `pet_list->sound`.
 <br>
 
-### 5.
+### 5.   
 
-<img width="717" height="302" alt="image" src="https://github.com/user-attachments/assets/2f0d2c39-0f80-4f5b-9a22-476d7b78451a" />
+<img width="577" height="322" alt="image" src="https://github.com/user-attachments/assets/f5b2472b-2881-45d1-9ff2-d482a157d6a6" />
 
-Tại hàm main nếu chọn lựa chọn số 5 thì chương trình sẽ tạo 1 con trỏ đến chunk kích thước 0x68. Và vì 0x60 và 0x68 đều được tính chunk size thành 0x70 nên ta hoàn toàn có thể dùng con trỏ này để ghi đè lên chunk trong bins.
+Tại hàm main nếu chọn lựa chọn số 5 thì chương trình sẽ tạo 1 con trỏ đến chunk kích thước 0x68. Và vì 0x60 và 0x68 đều được tính chunk size thành 0x70 nên ta hoàn toàn có thể dùng con trỏ này để ghi đè lên các chunk `pet_list` đã được free.
 
 ### Mục tiêu khai thác
 <img width="635" height="137" alt="image" src="https://github.com/user-attachments/assets/34a37813-52ea-43f1-b9b2-548f8cd5fad2" />
@@ -76,6 +76,6 @@ Hàm `human_sound()` gọi system('/bin/sh').
 
 ## Khai thác
 
-Ý tưởng là dùng `Double free` để tạo ra 2 con trỏ cùng chứa địa chỉ chunk đó. 
+Ý tưởng là dùng `Double free` để tạo ra 2 con trỏ cùng chứa 1 địa chỉ chunk. Chọn option feedback ghi đè `human_sound` lên `pet_list->sound`. Bên cạnh đó tạo 1 con trỏ `pet_list` trỏ đến chunk để gọi `player_sound()`.
 
 
