@@ -63,6 +63,12 @@ Free chunk được `pet_list` trỏ đến. Tuy nhiên vì không có bước x
 Thực thi hàm ở trong `pet_list->sound`.
 <br>
 
+### 5.
+
+<img width="717" height="302" alt="image" src="https://github.com/user-attachments/assets/2f0d2c39-0f80-4f5b-9a22-476d7b78451a" />
+
+Tại hàm main nếu chọn lựa chọn số 5 thì chương trình sẽ tạo 1 con trỏ đến chunk kích thước 0x68. Và vì 0x60 và 0x68 đều được tính chunk size thành 0x70 nên ta hoàn toàn có thể dùng con trỏ này để ghi đè lên chunk trong bins.
+
 ### Mục tiêu khai thác
 <img width="635" height="137" alt="image" src="https://github.com/user-attachments/assets/34a37813-52ea-43f1-b9b2-548f8cd5fad2" />
 
@@ -70,6 +76,6 @@ Hàm `human_sound()` gọi system('/bin/sh').
 
 ## Khai thác
 
-
+Ý tưởng là dùng `Double free` để tạo ra 2 con trỏ cùng chứa địa chỉ chunk đó. 
 
 
