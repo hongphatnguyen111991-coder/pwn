@@ -32,7 +32,7 @@ Trong hàm này sử dụng pet_list là mảng các struct có cấu trúc:
 
 `pet_list[a1]->sound` sẽ được gán 1 địa chỉ tới một trong các hàm cat_sound(), dog_sound(), duck_sound().
 
-`pet_list[a1]->name` được gán một địa chỉ vùng nhớ Heap. Kích thước và nội dung vùng nhớ do người dùng nhập.
+`pet_list[a1]->name` được gán một địa chỉ chunk Heap. Kích thước và nội dung vùng nhớ do người dùng nhập.
 
 ### 2. `edit_pet(v5)`
 
@@ -44,7 +44,7 @@ Hàm cho phép gán lại địa chỉ vùng nhớ Heap mới vào name. Kích t
 
 <img width="656" height="137" alt="image" src="https://github.com/user-attachments/assets/fefa3cf8-e60c-4def-8ef7-89004742e9f0" />
 
-Free vùng nhớ Heap trong phần tử `pet_list[a1]` và `pet_list[a1]->name`. Tuy nhiên, con trỏ `pet_list[a1]` không bị xóa tạo ra lỗ hổng *Use-After-Free*.
+Free chunk trong phần tử `pet_list[a1]` và `pet_list[a1]->name`. Tuy nhiên, con trỏ `pet_list[a1]` không bị xóa tạo ra lỗ hổng *Use-After-Free*.
 
 ### 4. `play_sound(v5)`
 
@@ -71,6 +71,9 @@ Vì No PIE nên các địa chỉ binary tĩnh.
 
 <img width="753" height="230" alt="image" src="https://github.com/user-attachments/assets/2315e147-9945-4fce-85e5-0d067116f1ec" />
 
-Khi gọi `add_pet(v5)` thì sẽ tạo được 1 vùng nhớ kích thước 0x20. 
+Khi gọi `add_pet(v5)` thì sẽ tạo được 1 chunk kích thước 0x20. 
 
+Khi free chunk này thì nó sẽ được đưa vào bins để tái sử dụng.
+
+Nếu ta dùng `edit_pet(v5)` và yêu cầu kích thước 16 BYTES thì sẽ lấy được đúng chunk 0x20 trong bins đưa vào `pet_list[a1]->name` làm buffer.
 
