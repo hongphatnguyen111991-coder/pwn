@@ -105,6 +105,8 @@ Gọi hàm đổi key:
 
 Lúc này key bị đổi thành địa chỉ hàm `cat_sound()` và có thể free lần 2.
 
+Duplicate con trỏ và ghi đè:
+
       p.sendlineafter(b'>',b'3')         //free lần 2
       p.sendlineafter(b'Index:',b'0')
 
