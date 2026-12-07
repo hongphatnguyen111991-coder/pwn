@@ -24,7 +24,7 @@ Ví dụ:
     *p4= malloc(0x10)
 
 
-<img width="1222" height="827" alt="image" src="https://github.com/user-attachments/assets/380ff831-ee1a-4269-95d3-4108ade6f1e0" />
+<img width="980" height="663" alt="image" src="https://github.com/user-attachments/assets/380ff831-ee1a-4269-95d3-4108ade6f1e0" />
 
 
 # Phân tích challenge
