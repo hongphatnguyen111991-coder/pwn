@@ -26,8 +26,7 @@ Ví dụ:
 
 <img width="980" height="663" alt="image" src="https://github.com/user-attachments/assets/380ff831-ee1a-4269-95d3-4108ade6f1e0" />
 
-<br>
-Lúc này cả *p3 và *p4 đều chứa giá trị của cùng 1 chunk.
+Lúc này cả *p3 và *p4 đều chứa địa chỉ của cùng 1 chunk.
 
 # Phân tích challenge
 
