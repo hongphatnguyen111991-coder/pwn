@@ -1,7 +1,7 @@
 # Source
 
 *Video anh Trí*: [[Heap] Bài 5: Double Free](https://youtu.be/OB8q0Fj91kU)
-
+*nightmare*: [Double free](https://guyinatuxedo.github.io/27-edit_free_chunk/double_free_explanation/index.html)
 # Double free
 
 *Double free* xảy ra khi cùng 1 chunk được free 2 lần. Lúc này trong bins sẽ xuất hiện 2 bản sao của cùng 1 chunk và có thể được cấp phát 2 lần.
@@ -10,6 +10,22 @@
 
 *Lưu ý*: Trước khi free 1 chunk thì chương trình sẽ kiểm tra xem key có giống của chunk trước không. Nếu có thì chương trình sẽ ngưng thực thi.
 Vậy nên người tấn công thường bypass bằng cách free 1 chunk nằm giữa 2 chunk giống nhau hoặc ghi đè key.
+
+Ví dụ:
+
+    *p1= malloc(0x10)
+    *p2= malloc(0x20)
+    
+    free(p1)
+    free(p2)
+    free(p1)
+    
+    *p3= malloc(0x10)
+    *p4= malloc(0x10)
+
+
+<img width="1222" height="827" alt="image" src="https://github.com/user-attachments/assets/380ff831-ee1a-4269-95d3-4108ade6f1e0" />
+
 
 # Phân tích challenge
 
@@ -50,8 +66,7 @@ Thực thi hàm ở trong `pet_list->sound`.
 
 Hàm `human_sound()` gọi system('/bin/sh').
 
-##
-
+## Khai thác
 
 
 
