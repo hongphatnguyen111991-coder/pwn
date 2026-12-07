@@ -13,7 +13,7 @@ Ví dụ:
 
 Nếu con trỏ đó vẫn được dùng cho các thao tác gọi hàm mà không được dọn dẹp thì người khai thác có thể cài các lệnh chuyển hướng để tạo shell, lấy flag.
 
-# Phân tích challenge
+# Phân tích challenge anh Trí
 
 <img width="877" height="572" alt="image" src="https://github.com/user-attachments/assets/dc0a9dd8-2b94-40f4-990f-08ae03047538" />
 
