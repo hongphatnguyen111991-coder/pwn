@@ -30,26 +30,34 @@ Trong hàm này sử dụng pet_list là mảng các struct có cấu trúc:
         char* sound;
     };
 
-sound sẽ được gán 1 địa chỉ tới một trong các hàm cat_sound(), dog_sound(), duck_sound().
+`pet_list[a1]->sound` sẽ được gán 1 địa chỉ tới một trong các hàm cat_sound(), dog_sound(), duck_sound().
 
-name sẽ được gán địa chỉ tới vùng nhớ kích thước và nội dung nhập từ bàn phím.
+`pet_list[a1]->name` được gán một địa chỉ vùng nhớ Heap. Kích thước và nội dung vùng nhớ do người dùng nhập.
 
 ### 2. `edit_pet(v5)`
 
 <img width="707" height="302" alt="image" src="https://github.com/user-attachments/assets/b439f254-b948-41a2-b1ae-b801c4fe3976" />
 
-Hàm cho phép gán lại địa chỉ vùng nhớ Heap mới vào name với kích thước và nội dung nhập từ bàn phím.
+Hàm cho phép gán lại địa chỉ vùng nhớ Heap mới vào name. Kích thước và nội dung vùng nhớ do người dùng nhập.
 
 ### 3. `remove_pet(v5)`
 
 <img width="656" height="137" alt="image" src="https://github.com/user-attachments/assets/fefa3cf8-e60c-4def-8ef7-89004742e9f0" />
 
-Vùng nhớ Heap trong phần tử pet_list[a1] và pet_list[a1]->name được free. Tuy nhiên, con trỏ pet_list[a1] không được xử lí tạo ra lỗ hổng *Use-After-Free*.
+Vùng nhớ Heap trong phần tử `pet_list[a1]` và `pet_list[a1]->nam`e được free. Tuy nhiên, con trỏ `pet_list[a1]` không bị xóa tạo ra lỗ hổng *Use-After-Free*.
 
 ### 4. `play_sound(v5)`
 
 <img width="515" height="127" alt="image" src="https://github.com/user-attachments/assets/c0be75e9-7ac2-43c4-8510-3ee1b641314b" />
 
-Thực thi Hàm được lưu trong pet_list[a1]->sound.
+Thực thi hàm được lưu trong `pet_list[a1]->sound`.
+
+### Mục tiêu khai thác
+
+<img width="418" height="165" alt="image" src="https://github.com/user-attachments/assets/31a77e4d-4eba-44b1-9811-c77c7c333ea5" />
+
+Trong chương trình có hàm `human_sound` gọi system('/bin/sh'). Nếu ghi đè được hàm này vào 
+
+
 
 
