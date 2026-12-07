@@ -29,7 +29,7 @@ Ví dụ:
 
 Lúc này cả *p3 và *p4 đều chứa địa chỉ của cùng 1 chunk.
 
-# Phân tích challenge
+# Phân tích challenge anh Trí
 
 <img width="817" height="583" alt="image" src="https://github.com/user-attachments/assets/1e254fd4-93e7-43e1-a86b-47db2075bce0" />
 
