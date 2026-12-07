@@ -12,26 +12,26 @@
 
 <img width="1162" height="665" alt="image" src="https://github.com/user-attachments/assets/b5617a9b-0f82-4efe-bd94-a349dfef2e56" />
 
-Bài này cũng tương tự bài trước là [Use-After-Free](https://github.com/hongphatnguyen111991-coder/pwn/blob/main/Task4/User-After-Free.md) cũng có các hàm tương tác với `pet_list`.
+Bài này cũng tương tự bài trước là [Use-After-Free](https://github.com/hongphatnguyen111991-coder/pwn/blob/main/Task4/User-After-Free.md) cũng chọn các hàm tương tác với `pet_list`.
 
 Định dạng của `pet_list`:
 
 <img width="516" height="127" alt="image" src="https://github.com/user-attachments/assets/b70d4d4e-7fae-4527-b746-9496bc2d546f" />
 
-1. `add_pet(v6)`
+### 1. `add_pet(v6)`
 <img width="630" height="205" alt="image" src="https://github.com/user-attachments/assets/4aa778a2-6d58-45e4-8d61-4f602876145c" />
 
 Người dùng nhập name và age trong `pet_list`.
 
-2. `change_type(v6)`
+### 2. `change_type(v6)`
 <img width="822" height="528" alt="image" src="https://github.com/user-attachments/assets/991d9525-bb4c-4c8e-93af-f1dfcadaa57f" />
 
 Người dùng chọn dog_sound(), cat_sound(), duck_sound() để đưa vào sound trong `pet_list`.
 
-3. `remove_pet(v6)`
+### 3. `remove_pet(v6)`
 <img width="638" height="142" alt="image" src="https://github.com/user-attachments/assets/38b7095d-0070-4cbf-aa84-e00f20670bdd" />
 
-4. `play_sound(v6)`
+### 4. `play_sound(v6)`
 <img width="612" height="146" alt="image" src="https://github.com/user-attachments/assets/c16c32c9-c41a-4ea6-b2ec-226a75fecbfa" />
 
 
