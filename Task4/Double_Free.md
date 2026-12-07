@@ -38,7 +38,9 @@ Free chunk được `pet_list` trỏ đến. Tuy nhiên vì không có bước x
 
 ### 4. `play_sound(v6)`
 <img width="612" height="146" alt="image" src="https://github.com/user-attachments/assets/c16c32c9-c41a-4ea6-b2ec-226a75fecbfa" />
+
 Thực thi hàm ở trong `pet_list->sound`.
+<br>
 
 ### Mục tiêu khai thác
 <img width="635" height="137" alt="image" src="https://github.com/user-attachments/assets/34a37813-52ea-43f1-b9b2-548f8cd5fad2" />
