@@ -91,7 +91,11 @@ Hàm `human_sound()` gọi system('/bin/sh').
 
 <img width="660" height="187" alt="image" src="https://github.com/user-attachments/assets/9832312a-57a9-47e4-9aa2-6844b4787311" />
 
-Lúc này sau khi free lần 1 thì có thể thấy trong chunk đã ghi 1 key vào để kiểm tra Double free. Key này lại nằm ngày vị trí của `pet_list->sound` mà chúng ta có thể thay đổi bằng `change_type(v6)`
+Lúc này sau khi free lần 1 thì có thể thấy trong chunk đã ghi 1 key vào để kiểm tra Double free. Key này lại nằm ngày vị trí của `pet_list->sound` mà chúng ta có thể thay đổi bằng `change_type(v6)`. 
+
+<br>
+
+Gọi hàm đổi key:
 
       p.sendlineafter(b'>',b'2')         //đổi key
       p.sendlineafter(b'Index:',b'0')
