@@ -77,7 +77,7 @@ Nếu ta dùng `edit_pet(v5)` và yêu cầu kích thước 0x10 thì sẽ lấy
 Lúc này ta có thể ghi đè lên `pet_list[a1]->sound`.
 
 
-- Đầu tiên gọi `add_pet(0)`, name size phải nhập kích thước sao cho khác 0x20 để khi free lưu vào bins khác.
+- Đầu tiên gọi `add_pet(0)`, name size phải nhập kích thước sao cho không vào bin 0x20 khi free.
 
 <br>
 
