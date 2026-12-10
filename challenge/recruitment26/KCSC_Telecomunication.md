@@ -31,3 +31,16 @@ Khi nhập `username` và `password` thì vòng lặp sẽ quét từ đầu con
 
 Vì trước đó ta đã có thể ghi đè lên con trỏ `*next` nên có thể đưa địa chỉ 1 vùng nhớ Heap đã free vào. Sau đó nhập `username` và `password` tương ứng để truy cập vùng nhớ đó. từ đó có thêm lỗ hổng *Use-After-Free*.
 
+## Mitigation
+<img width="852" height="261" alt="image" src="https://github.com/user-attachments/assets/fcae3151-a73b-4346-83b3-8da963e7c294" />
+
+# Khai thác
+Trước khi ghi đè con trỏ `*next` thì ta cần leak Heap trước. 
+
+## Leak Heap
+Trong hàm `show_account_info()` sẽ in dữ liệu trong tài khoản bao gồm `rating`
+<img width="677" height="285" alt="Screenshot 2026-12-10 152825" src="https://github.com/user-attachments/assets/d7536ff7-1645-4fa8-af96-3b0b5a375c14" />
+
+Địa chỉ Heap nằm ngay trong `*next` Và `rating` nằm ngay trên.
+
+Format là `%s` nên có thể in đến khi gặp NULL BYTE.  Nếu nhập 0x8 BYTES vào `rating` thì có thể nối chuỗi tới địa chỉ bên dưới.
