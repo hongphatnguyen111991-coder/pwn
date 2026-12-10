@@ -87,3 +87,10 @@ Ghi đè `rating` và nối chuỗi leak Heap:
     heap_leak=u64(p.recv(6)+b'\x00\x00')
     main_arena=heap_leak+0x360
 
+## Leak libc
+
+<img width="392" height="95" alt="image" src="https://github.com/user-attachments/assets/970f4dc7-d7d3-433d-bfd6-c78599797554" />
+
+Các vùng nhớ Heap với cấu trúc users có kích thước 0x90. Khi free thì chúng sẽ được đưa vào tcache bins. Và khi đủ 7 chunk thì đẩy xuống Usorted bins do fast bins chứa tối đa chunk 0x80.
+
+Usorted bins là danh sách liên kết đôi, con trỏ của chunk cuối sẽ trỏ về `main_arena`. Vì `main_arena` nằm trong phân vùng libc nên có thể tính được libc base nếu leak được.
