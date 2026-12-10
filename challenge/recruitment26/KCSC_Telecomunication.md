@@ -9,6 +9,7 @@ Con trỏ current_user để xác định phần tử ta đang truy cập hiện
 
 <br><br>
 
+Hàm main:
 <img width="1013" height="881" alt="image" src="https://github.com/user-attachments/assets/647c0cdd-0e53-49ff-a890-ff5bb5101e69" />
 
 Chương trình cho nhập các lựa chọn để thực thi các hàm khác nhau.
