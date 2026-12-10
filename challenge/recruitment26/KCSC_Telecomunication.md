@@ -3,9 +3,9 @@
 
 Trong chương trình chủ yếu ta sẽ tương tác với các danh sách liên kết có kiểu dữ liệu `struct User`. 
 
-Con trỏ *head để xác định điểm bắt đầu của danh sách.
+Con trỏ `*head` để xác định điểm bắt đầu của danh sách.
 
-Con trỏ *current_user để xác định phần tử ta đang truy cập hiện tại.
+Con trỏ `*current_user` để xác định phần tử ta đang truy cập hiện tại.
 
 <br>
 
@@ -30,3 +30,4 @@ Vì có khả năng ghi đè *next nên có thể thay đổi phần tử tiếp
 Khi nhập `username` và `password` thì vòng lặp sẽ quét từ đầu con trỏ `*head` đến khi gặp tài khoản có cùng dữ liệu hoặc kết thúc danh sách.
 
 Vì trước đó ta đã có thể ghi đè lên con trỏ `*next` nên có thể đưa địa chỉ 1 vùng nhớ Heap đã free vào. Sau đó nhập `username` và `password` tương ứng để truy cập vùng nhớ đó. từ đó có thêm lỗ hổng *Use-After-Free*.
+
