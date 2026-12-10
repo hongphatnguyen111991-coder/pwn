@@ -94,7 +94,9 @@ Với một số bins bins (small, large, unsorted), con trỏ của chunk cuố
 
 Các vùng nhớ Heap với cấu trúc users có kích thước 0x90. 
 
-Khi free thì chúng sẽ được đưa vào tcache bins. Và khi đủ 7 chunk thì đẩy xuống Usorted bins. 
+<img width="937" height="306" alt="image" src="https://github.com/user-attachments/assets/fcebe122-e2c0-47f8-b1fb-35042e85131c" />
+
+Khi free 7 chunk đầu thì chúng sẽ được đưa vào tcache bins. Và từ chunk thứ 8 thì đẩy xuống Usorted bins. 
 
 
 
