@@ -231,7 +231,7 @@ Truy cập Stack và ghi đè ROPchain system['/bin/sh'] vào saved_rip:
 
 Sau khi chọn exit thì chương trình sẽ ret vào chuỗi ROPchain và tạo shell.
 
-## Script python:
+# Script python:
 
     #!/usr/bin/env python3
     from pwn import *
