@@ -46,9 +46,9 @@ Trong hàm `show_account_info()` sẽ in dữ liệu trong tài khoản bao gồ
 
 Format `%s` sẽ in đến khi gặp NULL BYTE.  Nếu nhập 0x8 BYTES vào `rating` thì có thể nối chuỗi tới địa chỉ bên dưới.
 
-Script:
+- Script:
 
-Tạo tài khoản đầu tiên làm nới chứa con trỏ `*next` để leak:
+Tạo tài khoản đầu tiên làm nơi chứa con trỏ `*next` để leak:
 
     p.sendlineafter(b'choice:',b'1')    
     p.sendlineafter(b'username:',b'0')
