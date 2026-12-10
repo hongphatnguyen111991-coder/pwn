@@ -98,6 +98,13 @@ Các vùng nhớ Heap với cấu trúc users có kích thước 0x90.
 
 Khi free 7 chunk đầu thì chúng sẽ được đưa vào tcache bins. Và từ chunk thứ 8 thì đẩy xuống Usorted bins. 
 
+Để leak được `main_arena` thì cần:
+
+- Free 8 chunk để đưa vào Usorted bins.
+- Đưa địa chỉ chunk chứa `main_arena` vào *next của 1 chunk khác.
+- login_user()
+- show_account_info()
+
 
 
 
