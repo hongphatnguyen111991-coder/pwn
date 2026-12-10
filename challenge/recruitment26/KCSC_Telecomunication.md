@@ -88,12 +88,14 @@ Ghi đè `rating` và nối chuỗi leak Heap:
     main_arena=heap_leak+0x360
 
 ## Leak libc
-Với các bins danh sách liên kết đôi vòng, con trỏ của chunk cuối sẽ trỏ về `main_arena`. Mà `main_arena` nằm trong phân vùng libc.
+Với một số bins bins (small, large, unsorted), con trỏ của chunk cuối sẽ trỏ về `main_arena`. Mà `main_arena` nằm trong phân vùng libc.
 
 <img width="392" height="95" alt="image" src="https://github.com/user-attachments/assets/970f4dc7-d7d3-433d-bfd6-c78599797554" />
 
 Các vùng nhớ Heap với cấu trúc users có kích thước 0x90. 
 
 Khi free thì chúng sẽ được đưa vào tcache bins. Và khi đủ 7 chunk thì đẩy xuống Usorted bins. 
+
+
 
 
