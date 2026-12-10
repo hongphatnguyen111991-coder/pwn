@@ -88,7 +88,7 @@ Ghi đè `rating` và nối chuỗi leak Heap:
     main_arena=heap_leak+0x360
 
 ## Leak libc
-Usorted bins là danh sách liên kết đôi, con trỏ của chunk cuối sẽ trỏ về `main_arena`. Vì `main_arena` nằm trong phân vùng libc nên có thể tính được libc base nếu leak được.
+Với các bins danh sách liên kết đôi vòng, con trỏ của chunk cuối sẽ trỏ về `main_arena`. Mà `main_arena` nằm trong phân vùng libc.
 
 <img width="392" height="95" alt="image" src="https://github.com/user-attachments/assets/970f4dc7-d7d3-433d-bfd6-c78599797554" />
 
