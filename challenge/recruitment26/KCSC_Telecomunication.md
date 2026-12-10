@@ -44,6 +44,10 @@ Trong hàm `show_account_info()` sẽ in dữ liệu trong tài khoản bao gồ
 
 Địa chỉ Heap nằm ngay trong `*next` Và `rating` nằm ngay trên.
 
+<br>
+
+<img width="777" height="262" alt="image" src="https://github.com/user-attachments/assets/43c60e05-d852-4b6e-9a68-7f56b138b4fc" />
+
 Format `%s` sẽ in đến khi gặp NULL BYTE.  Nếu nhập 0x8 BYTES vào `rating` thì có thể nối chuỗi tới địa chỉ bên dưới.
 
 - Script:
