@@ -58,7 +58,7 @@ Tạo tài khoản đầu tiên làm nơi chứa con trỏ `*next` để leak:
     p.sendlineafter(b'(MB):',b'1')
     p.sendlineafter(b'minutes:',b'1')
 
-Tạo tài khoản nữa thì `*next` ở tài khoản đầu mới có nơi để trỏ đến:
+Tạo tài khoản thứ hai để `*next` ở tài khoản đầu có nơi để trỏ đến:
     
     p.sendlineafter(b'choice:',b'1')      
     p.sendlineafter(b'username:',b'1')
