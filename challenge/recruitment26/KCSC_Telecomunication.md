@@ -100,10 +100,12 @@ Khi free 7 chunk đầu thì chúng sẽ được đưa vào tcache bins. Và t�
 
 Để leak được `main_arena` thì cần:
 
-- Free 8 chunk để đưa vào Usorted bins.
-- Đưa địa chỉ chunk chứa `main_arena` vào *next.
-- login_user()
-- show_account_info()
+1. Free 8 chunk để đưa vào Usorted bins.
+2. Đưa địa chỉ chunk chứa `main_arena` vào *next.
+3. login_user()
+4. show_account_info()
+
+<br>
 
 - Script:
 
