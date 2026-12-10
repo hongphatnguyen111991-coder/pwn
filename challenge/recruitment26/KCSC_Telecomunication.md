@@ -7,7 +7,7 @@ Con trỏ head để xác định điểm bắt đầu của danh sách.
 
 Con trỏ current_user để xác định phần tử ta đang truy cập hiện tại.
 
-<br><br>
+<br>
 
 Hàm main:
 
