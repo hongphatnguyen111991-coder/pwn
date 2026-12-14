@@ -1,4 +1,4 @@
-# TỔNG QUAN
+# GENARAL
 
 - Binary file : KCSC_Telecomunicaton_Revenge
 
@@ -10,8 +10,7 @@
 
 <img width="802" height="242" alt="image" src="https://github.com/user-attachments/assets/e1ee7503-5d7c-43aa-94d3-9f62b54406e4" />
 
-# Source Code
-
+# SOURCE CODE
 
 <img width="560" height="317" alt="image" src="https://github.com/user-attachments/assets/4eb43f15-432b-4fcb-8ba3-3e42bed99d37" />
 
@@ -33,3 +32,6 @@ Ngoài ra có các dữ liệu được khởi tạo khác:
 <img width="1240" height="876" alt="image" src="https://github.com/user-attachments/assets/6dab4627-f778-459d-95f5-3341e870ef65" />
 
 Chương trình khởi tạo một vòng lặp while, hiển thị menu và cho người dùng nhập lựa chọn qua biến choice. Dựa trên biến choice mà chương trình sẽ chuyển hướng đến các hàm khác.
+
+# BUG DETECTION
+
