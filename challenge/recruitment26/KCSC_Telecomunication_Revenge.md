@@ -25,7 +25,7 @@ Ngoài ra có các dữ liệu được khởi tạo khác:
 
 - `chatbox` và con trỏ `*msg` sẽ được dùng một hàm của chương trình.
 
-<br><br>
+<br>
 
 ### Hàm main:
 
