@@ -16,7 +16,7 @@ Cấu trúc dữ liệu mà người dùng tương tác xuyên suốt chương t
 
 <img width="517" height="222" alt="image" src="https://github.com/user-attachments/assets/446a3299-e3bb-429f-8b3e-537879b7902e" />
 
-<br>
+<br><br>
 
 - Hàm main:
 
