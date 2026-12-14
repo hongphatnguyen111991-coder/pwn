@@ -18,6 +18,8 @@
 
 - Cấu trúc dữ liệu mà người dùng tương tác xuyên suốt chương trình là `User`. Tổng nội dung là 0x78 BYTES. Cấu trúc dữ liệu này phục vụ cho việc tạo danh sách liên kết các phần tử nối với nhau qua con trỏ `*next` và `*prev`.
 
+Ngoài ra có các dữ liệu được khởi tạo khác:
+
 - Con trỏ `*head` để đánh dấu vị trí bắt đầu danh sách.
 
 - Con trỏ `*curent_user` cho biết phần tử đang dùng là phàn tử nào.
