@@ -20,9 +20,9 @@
 
 Ngoài ra có các dữ liệu được khởi tạo khác:
 
-- Con trỏ `*head` để đánh dấu vị trí bắt đầu danh sách.
+- Con trỏ `*head` là con trỏ đầu đến danh sách.
 
-- Con trỏ `*curent_user` cho biết phần tử đang dùng là phàn tử nào.
+- Con trỏ `*curent_user` là con trỏ đến phần tử hiện tại.
 
 <br><br>
 
