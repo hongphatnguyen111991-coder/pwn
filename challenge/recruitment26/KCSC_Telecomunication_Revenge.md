@@ -1,6 +1,6 @@
 # TỔNG QUAN
 
-- Binary file : KCSC_Telecomunicaton_patched
+- Binary file : KCSC_Telecomunicaton_Revenge
 
 - Architechture: x86-64
 
