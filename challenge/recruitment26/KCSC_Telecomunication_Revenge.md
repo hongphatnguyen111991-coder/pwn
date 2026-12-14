@@ -38,7 +38,7 @@ Vòng lặp chỉ kết thúc khi người dùng nhập 11.
 ### `delete_account()`
 <img width="690" height="422" alt="image1" src="https://github.com/user-attachments/assets/ee96a2f1-353c-4411-8aa5-e13976bdcd2f" />
 
-Đầu tiên trong hàm `delete_account()`, có một điểm bất thường là khi phần tử hiện tại được free thì chỉ có con trỏ *next trước đó bị ghi đè.
+Đầu tiên trong hàm `delete_account()`, có một điểm bất thường là khi phần tử hiện tại được free thì chỉ có con trỏ `*next` của phần tử trước bị ghi đè.
 
 Trong khi cấu trúc của danh sách có dạng: 
 
