@@ -61,7 +61,9 @@ Nếu có lệnh nào truy cập `*prev` thì cũng sẽ có khả năng truy c�
 # Khai thác
 Khi đã có lỗ hổng Use-After-Free thì có thể khai thác bins. Nhưng trước tiên cần có địa chỉ Heap: 
 
-<img width="1050" height="632" alt="image" src="https://github.com/user-attachments/assets/3ab75e71-005b-4d28-99a6-50747ea80e3f" />
+<img width="552" height="222" alt="image2" src="https://github.com/user-attachments/assets/339624d8-d02b-48f9-9cbc-1731e18f1987" />
 
-Tạo 1 tài khoản nhập full BYTE không có NULL rồi dùng show_account_info() để leak nối chuỗi leak Heap ở con trỏ `*next` 
+Tạo 1 tài khoản nhập full BYTE không có NULL rồi dùng show_account_info() để leak nối chuỗi leak Heap ở con trỏ `*next` .
+
+
 
