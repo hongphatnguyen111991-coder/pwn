@@ -122,7 +122,9 @@ thành hơn 0x411 để vượt quá sức chứa tcache bins và fast bins.
 
 Khi free chunk mà đã bị ta đổi size thì nó sẽ được đẩy vào unsorted bins. Lúc này mới xuất hiện `main_arena` là địa chỉ libc mà ta cần.
 
-<img width="927" height="252" alt="image5" src="https://github.com/user-attachments/assets/fd0576b8-386d-46d1-8049-63166f6d6755" />
+<br>
+
+<img width="997" height="505" alt="image6" src="https://github.com/user-attachments/assets/eea8ea47-de6c-4d13-9058-338ddbbc0c71" />
 
 Để leak được libc thì gọi `contact_admin()` để nhập full BYTE không NULL đến `main_arena`.
 
