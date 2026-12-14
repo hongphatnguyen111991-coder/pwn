@@ -33,5 +33,3 @@ Ngoài ra có các dữ liệu được khởi tạo khác:
 <img width="1240" height="876" alt="image" src="https://github.com/user-attachments/assets/6dab4627-f778-459d-95f5-3341e870ef65" />
 
 Chương trình khởi tạo một vòng lặp while, hiển thị menu và cho người dùng nhập lựa chọn qua biến choice. Dựa trên biến choice mà chương trình sẽ chuyển hướng đến các hàm khác.
-1. `register_user()`: tạo vùng nhớ kiểu dữ liệu User. 
-2. `login_user()`: đưa con trỏ phần tử hiện 
