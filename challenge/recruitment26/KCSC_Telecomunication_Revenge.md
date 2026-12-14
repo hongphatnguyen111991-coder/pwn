@@ -12,11 +12,16 @@
 
 # Source Code
 
-Cấu trúc dữ liệu mà người dùng tương tác xuyên suốt chương trình là `User`. Tổng nội dung là 0x78 BYTES:
 
-<img width="517" height="222" alt="image" src="https://github.com/user-attachments/assets/446a3299-e3bb-429f-8b3e-537879b7902e" />
+<img width="560" height="317" alt="image" src="https://github.com/user-attachments/assets/4eb43f15-432b-4fcb-8ba3-3e42bed99d37" />
 
+
+Cấu trúc dữ liệu mà người dùng tương tác xuyên suốt chương trình là `User`. Tổng nội dung là 0x78 BYTES.
 Kiểu dữ liệu phục vụ cho việc tạo danh sách liên kết các phần tử nối với nhau qua con trỏ *next và *prev.
+
+Con trỏ *head để đánh dấu vị trí bắt đầu danh sách.
+
+Con trỏ *curent_user cho biết phần tử đang dùng là phàn tử nào.
 
 <br><br>
 
@@ -26,4 +31,4 @@ Kiểu dữ liệu phục vụ cho việc tạo danh sách liên kết các ph�
 
 Chương trình khởi tạo một vòng lặp while, hiển thị menu và cho người dùng nhập lựa chọn qua biến choice. Dựa trên biến choice mà chương trình sẽ chuyển hướng đến các hàm khác.
 1. `register_user()`: tạo vùng nhớ kiểu dữ liệu User. 
-2. `login_user()`: đưa con trỏ phần tử hiện t
+2. `login_user()`: đưa con trỏ phần tử hiện 
