@@ -35,6 +35,7 @@ Chương trình khởi tạo một vòng lặp while, hiển thị menu và cho 
 
 # BUG DETECTION
 
+### `delete_account()`
 <img width="690" height="422" alt="image1" src="https://github.com/user-attachments/assets/ee96a2f1-353c-4411-8aa5-e13976bdcd2f" />
 
 Đầu tiên trong hàm `delete_account()`, có một điểm bất thường là khi phần tử hiện tại được free thì chỉ có con trỏ *next trước đó bị ghi đè.
@@ -50,5 +51,6 @@ Tức nếu `*current_user` là user2 thì có tận 2 con trỏ liên kết t�
 
 Nếu có lệnh nào truy cập `*prev` thì cũng sẽ có khả năng truy cập phần tử đã bị free.
 
+### `show_account_info()`
 <img width="1050" height="632" alt="image" src="https://github.com/user-attachments/assets/ef806b8b-8d77-4fbf-b6f5-0596defe86f2" />
 
