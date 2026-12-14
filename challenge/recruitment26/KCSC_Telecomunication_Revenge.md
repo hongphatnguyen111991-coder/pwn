@@ -24,6 +24,8 @@ Ngoài ra có các dữ liệu được khởi tạo khác:
 
 - Con trỏ `*curent_user` là con trỏ đến phần tử hiện tại.
 
+- `chatbox` và con trỏ `*msg` sẽ được dùng một hàm của chương trình.
+
 <br><br>
 
 ### Hàm main:
