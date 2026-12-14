@@ -60,7 +60,7 @@ Nếu có lệnh nào truy cập `*prev` thì cũng sẽ có khả năng truy c�
 
 # EXPLOIT
 
-### HEAP LEAK
+## HEAP LEAK
 Khi đã có lỗ hổng Use-After-Free thì có thể khai thác bins. Nhưng trước tiên cần có địa chỉ Heap: 
 
 <img width="577" height="262" alt="image" src="https://github.com/user-attachments/assets/0ed5058f-0ff9-4ca2-8c06-b52e2d36c3bf" />
@@ -93,5 +93,17 @@ log.info('Heap Leak:'+hex(heap_leak))
 
 <img width="1046" height="650" alt="image" src="https://github.com/user-attachments/assets/d5d2380b-35d6-4650-a8fd-709affc1de56" />
 
-### LIBC LEAK
+## LIBC LEAK
+
+Bây giờ ta có thể nhắm vào các dữ liệu đã free để khai thác.
+
+<img width="806" height="445" alt="image3" src="https://github.com/user-attachments/assets/805b6291-e89c-4fe4-9d9e-b65b9e76deff" />
+
+Trong mỗi chunk của tcache bins sẽ được gán một con trỏ đến chunk sau. Con trỏ này được mã hóa để tránh bị tấn công.
+
+    result = destination ^ ( current_address >> 12 )
+
+- result: giá trị mã hóa
+- destination: địa chỉ chunk được trỏ đến
+- current_address: địa chỉ tại đó chứa giá trị mã hóa
 
