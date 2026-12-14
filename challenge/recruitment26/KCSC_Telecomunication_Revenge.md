@@ -32,7 +32,7 @@ Ngoài ra có các dữ liệu được khởi tạo khác:
 <img width="1240" height="876" alt="image" src="https://github.com/user-attachments/assets/6dab4627-f778-459d-95f5-3341e870ef65" />
 
 Chương trình khởi tạo một vòng lặp while, hiển thị menu và cho người dùng nhập lựa chọn qua biến choice. Dựa trên biến choice mà chương trình sẽ chuyển hướng đến các hàm khác.
-
+Vòng lặp chỉ kết thúc khi người dùng nhập 11.
 # BUG DETECTION
 
 ### `delete_account()`
@@ -51,6 +51,11 @@ Tức nếu `*current_user` là user2 thì có tận 2 con trỏ liên kết t�
 
 Nếu có lệnh nào truy cập `*prev` thì cũng sẽ có khả năng truy cập phần tử đã bị free.
 
-### `show_account_info()`
+### `switch_account()`
 <img width="1050" height="632" alt="image" src="https://github.com/user-attachments/assets/ef806b8b-8d77-4fbf-b6f5-0596defe86f2" />
 
+ Chú ý cách mà chương trình duyệt danh sách. Mỗi khi kiểm tra xong 1 phần tử thì sẽ chuyển đến con trỏ `*prev`.
+
+ Nếu các phần tử trước đó đã bị free thì thông qua `*prev` vẫn có thể truy cập ngược lại, tạo ra lỗ hổng Use-After-Free.
+
+ 
