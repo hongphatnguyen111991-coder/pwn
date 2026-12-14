@@ -59,6 +59,7 @@ Nếu có lệnh nào truy cập `*prev` thì cũng sẽ có khả năng truy c�
  Nếu các phần tử trước đó đã bị free thì thông qua `*prev` vẫn có thể truy cập ngược lại, tạo ra lỗ hổng Use-After-Free.
 
 # Khai thác
+
 Khi đã có lỗ hổng Use-After-Free thì có thể khai thác bins. Nhưng trước tiên cần có địa chỉ Heap: 
 
 <img width="577" height="262" alt="image" src="https://github.com/user-attachments/assets/0ed5058f-0ff9-4ca2-8c06-b52e2d36c3bf" />
