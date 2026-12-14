@@ -109,7 +109,7 @@ Trong mỗi chunk của tcache bins sẽ được gán một con trỏ đến ch
 
 Vì đã có địa chỉ Heap nên có thể ngụy tạo giá trị mã hóa trên để tạo con trỏ đến fake chunk.
 
-Với khả năng hijack này trong heap thì ta có thể điều khiển, ghi đè những giá trị chứa dữ liệu quan trọng.
+Với khả năng hijack này trong heap thì ta có thể điều khiển, ghi đè những dữ liệu quan trọng.
 
 Đối tượng được nhắm vào là chunk size:
 
