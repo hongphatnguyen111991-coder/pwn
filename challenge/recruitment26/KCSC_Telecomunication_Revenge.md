@@ -47,3 +47,8 @@ Tức nếu `*current_user` là user2 thì có tận 2 con trỏ liên kết t�
 
 - user1->next
 - user3->prev
+
+Nếu có lệnh nào truy cập `*prev` thì cũng sẽ có khả năng truy cập phần tử đã bị free.
+
+<img width="1050" height="632" alt="image" src="https://github.com/user-attachments/assets/ef806b8b-8d77-4fbf-b6f5-0596defe86f2" />
+
