@@ -145,4 +145,15 @@ for i in range(20):
     p.sendlineafter(b'minutes:',f'{i}'.encode())
 ```
 
-Free 2 tài khoản để lúc sau thực hiện fake chunk
+Free 2 tài khoản để lúc sau thực hiện fake chunk:
+
+```py
+for i in range(2):
+    p.sendlineafter(b'choice:',b'2')
+    p.sendafter(b'username',f'{i}'.encode())
+    p.sendafter(b'password',f'{i}'.encode())
+    p.sendlineafter(b'choice:',b'8')
+```
+
+
+
