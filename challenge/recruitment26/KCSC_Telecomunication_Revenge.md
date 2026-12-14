@@ -42,3 +42,8 @@ Chương trình khởi tạo một vòng lặp while, hiển thị menu và cho 
 Trong khi cấu trúc của danh sách có dạng: 
 
 <img width="1740" height="467" alt="image" src="https://github.com/user-attachments/assets/c0b2bdd2-26da-4bf1-ad17-c2e9d6dce531" />
+
+Tức nếu `*current_user` là user2 thì có tận 2 con trỏ liên kết tới nó:
+
+- user1->next
+- user3->prev
