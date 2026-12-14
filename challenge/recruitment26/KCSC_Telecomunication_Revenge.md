@@ -126,5 +126,9 @@ Khi free chunk mà đã bị ta đổi size thì nó sẽ được đẩy vào u
 
 <img width="997" height="505" alt="image6" src="https://github.com/user-attachments/assets/eea8ea47-de6c-4d13-9058-338ddbbc0c71" />
 
-Để leak được libc thì gọi `contact_admin()` để nhập full BYTE không NULL đến `main_arena`.
+Hàm `contact_admin()` có gọi `malloc(0x200)`, chương trình sẽ tìm trong các bins một chunk >= 0x210. Mà ta đã free chunk vào unsorted bins có sức chứa đủ đáp ứng.
+Chương trình sẽ cắt một phần chunk trong đó để cấp phát. 
+
+Chunk được cấp phát xong vẫn giữ nguyên `main_arena` bên trong. Chỉ cần nhập 8 BYTE không NULL thì có thể chạy print leak địa chỉ đằng sau.
+
 
