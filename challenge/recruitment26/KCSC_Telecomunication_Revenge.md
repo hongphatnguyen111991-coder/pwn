@@ -16,8 +16,7 @@
 <img width="560" height="317" alt="image" src="https://github.com/user-attachments/assets/4eb43f15-432b-4fcb-8ba3-3e42bed99d37" />
 
 
-- Cấu trúc dữ liệu mà người dùng tương tác xuyên suốt chương trình là `User`. Tổng nội dung là 0x78 BYTES.
-Kiểu dữ liệu phục vụ cho việc tạo danh sách liên kết các phần tử nối với nhau qua con trỏ `*next` và `*prev`.
+- Cấu trúc dữ liệu mà người dùng tương tác xuyên suốt chương trình là `User`. Tổng nội dung là 0x78 BYTES. Cấu trúc dữ liệu này phục vụ cho việc tạo danh sách liên kết các phần tử nối với nhau qua con trỏ `*next` và `*prev`.
 
 - Con trỏ `*head` để đánh dấu vị trí bắt đầu danh sách.
 
