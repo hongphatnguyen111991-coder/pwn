@@ -23,8 +23,6 @@ Ngoài ra có các dữ liệu được khởi tạo khác:
 
 - Con trỏ `*curent_user` là con trỏ đến phần tử hiện tại.
 
-- `chatbox` và con trỏ `*msg` sẽ được dùng một hàm của chương trình.
-
 <br>
 
 ### Hàm main:
@@ -122,7 +120,7 @@ thành hơn 0x411 để vượt quá sức chứa tcache bins và fast bins.
 
 Khi free chunk mà đã bị ta đổi size thì nó sẽ được đẩy vào unsorted bins. Lúc này mới xuất hiện `main_arena` là địa chỉ libc mà ta cần.
 
+<img width="927" height="252" alt="image5" src="https://github.com/user-attachments/assets/fd0576b8-386d-46d1-8049-63166f6d6755" />
 
-
-
+Để leak được libc thì gọi `contact_admin()` để nhập full BYTE không NULL đến `main_arena`.
 
