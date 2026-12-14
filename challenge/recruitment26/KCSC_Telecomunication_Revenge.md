@@ -129,6 +129,6 @@ Khi free chunk mà đã bị ta đổi size thì nó sẽ được đẩy vào u
 Hàm `contact_admin()` có gọi `malloc(0x200)`, chương trình sẽ tìm trong các bins một chunk >= 0x210. Mà ta đã free chunk vào unsorted bins có sức chứa đủ đáp ứng.
 Chương trình sẽ cắt một phần chunk trong đó để cấp phát. 
 
-Chunk được cấp phát xong vẫn giữ nguyên `main_arena` bên trong. Chỉ cần nhập 8 BYTE không NULL thì có thể chạy print leak địa chỉ đằng sau.
+Chunk được cấp phát xong vẫn giữ nguyên `main_arena` bên trong. Chỉ cần nhập 8 BYTE không NULL thì có thể chạy print với format `%s` leak địa chỉ đằng sau.
 
 
