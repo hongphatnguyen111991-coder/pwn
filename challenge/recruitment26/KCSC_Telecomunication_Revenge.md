@@ -16,16 +16,16 @@
 <img width="560" height="317" alt="image" src="https://github.com/user-attachments/assets/4eb43f15-432b-4fcb-8ba3-3e42bed99d37" />
 
 
-Cấu trúc dữ liệu mà người dùng tương tác xuyên suốt chương trình là `User`. Tổng nội dung là 0x78 BYTES.
-Kiểu dữ liệu phục vụ cho việc tạo danh sách liên kết các phần tử nối với nhau qua con trỏ *next và *prev.
+- Cấu trúc dữ liệu mà người dùng tương tác xuyên suốt chương trình là `User`. Tổng nội dung là 0x78 BYTES.
+Kiểu dữ liệu phục vụ cho việc tạo danh sách liên kết các phần tử nối với nhau qua con trỏ `*next` và `*prev`.
 
-Con trỏ *head để đánh dấu vị trí bắt đầu danh sách.
+- Con trỏ `*head` để đánh dấu vị trí bắt đầu danh sách.
 
-Con trỏ *curent_user cho biết phần tử đang dùng là phàn tử nào.
+- Con trỏ `*curent_user` cho biết phần tử đang dùng là phàn tử nào.
 
 <br><br>
 
-- Hàm main:
+### Hàm main:
 
 <img width="1240" height="876" alt="image" src="https://github.com/user-attachments/assets/6dab4627-f778-459d-95f5-3341e870ef65" />
 
