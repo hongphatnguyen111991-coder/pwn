@@ -58,4 +58,9 @@ Nếu có lệnh nào truy cập `*prev` thì cũng sẽ có khả năng truy c�
 
  Nếu các phần tử trước đó đã bị free thì thông qua `*prev` vẫn có thể truy cập ngược lại, tạo ra lỗ hổng Use-After-Free.
 
- 
+# Khai thác
+Khi đã có lỗ hổng Use-After-Free thì có thể khai thác bins. Những trước tiên cần có địa chỉ Heap: 
+
+<img width="1050" height="632" alt="image" src="https://github.com/user-attachments/assets/3ab75e71-005b-4d28-99a6-50747ea80e3f" />
+
+Tạo 1 tài khoản nhập full BYTE không có NULL rồi dùng show_account_info() để leak nối chuỗi leak Heap ở con trỏ `*next` 
