@@ -35,3 +35,10 @@ Chương trình khởi tạo một vòng lặp while, hiển thị menu và cho 
 
 # BUG DETECTION
 
+<img width="690" height="422" alt="image1" src="https://github.com/user-attachments/assets/ee96a2f1-353c-4411-8aa5-e13976bdcd2f" />
+
+Đầu tiên trong hàm `delete_account()`, có một điểm bất thường là khi phần tử hiện tại được free thì chỉ có con trỏ *next trước đó bị ghi đè.
+
+Trong khi cấu trúc của danh sách có dạng: 
+
+<img width="1740" height="467" alt="image" src="https://github.com/user-attachments/assets/c0b2bdd2-26da-4bf1-ad17-c2e9d6dce531" />
