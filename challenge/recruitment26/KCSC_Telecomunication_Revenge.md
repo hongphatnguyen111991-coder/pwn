@@ -95,7 +95,7 @@ log.info('Heap Leak:'+hex(heap_leak))
 
 ## LIBC LEAK
 
-Bây giờ ta có thể nhắm vào các dữ liệu đã free để khai thác.
+Bây giờ ta có thể nhắm vào các dữ liệu đã free để khai thác. Mục tiêu tiếp theo cần có là địa chỉ libc.
 
 <img width="806" height="445" alt="image3" src="https://github.com/user-attachments/assets/805b6291-e89c-4fe4-9d9e-b65b9e76deff" />
 
@@ -107,3 +107,13 @@ Trong mỗi chunk của tcache bins sẽ được gán một con trỏ đến ch
 - destination: địa chỉ chunk được trỏ đến
 - next_pointer: địa chỉ tại đó chứa giá trị mã hóa
 
+Vì đã có địa chỉ Heap nên có thể ngụy tạo giá trị mã hóa trên để tạo con trỏ đến fake chunk.
+
+Với khả năng hijack này trong heap thì ta có thể điều khiển, ghi đè những giá trị chứa dữ liệu quan trọng.
+
+Đối tượng được nhắm vào là chunk size:
+
+<img width="702" height="442" alt="image4" src="https://github.com/user-attachments/assets/08274f9d-9616-48b8-831b-6400a66b1c50" />
+
+Đưa địa chỉ 0x57894ee70340 vào con trỏ chunk sau của tcache bins. Từ đó ghi đè được chunk size của chunk nằm sau đó
+thành tầm hơn 0x411 để vượt quá sức chứa tcache bin và fast bins 
