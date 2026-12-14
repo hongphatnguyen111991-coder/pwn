@@ -133,7 +133,7 @@ Chunk được cấp phát xong vẫn giữ nguyên `main_arena` bên trong. Ch�
 
 Script:
 
-Đầu tiên tạo 20 tài khoản để lúc sau tạo chunk size overlap.
+1. Đầu tiên tạo 20 tài khoản để lúc sau tạo chunk size overlap.
 ```py
 for i in range(20):
     p.sendlineafter(b'choice:',b'1')
@@ -145,7 +145,7 @@ for i in range(20):
     p.sendlineafter(b'minutes:',f'{i}'.encode())
 ```
 
-Free 2 tài khoản để lúc sau thực hiện fake chunk:
+2. Free 2 tài khoản để lúc sau thực hiện fake chunk.
 
 ```py
 for i in range(2):
