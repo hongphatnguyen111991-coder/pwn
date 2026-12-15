@@ -221,7 +221,7 @@ Chunk mà ta thay đổi chunk size đã được đẩy vào unsorted bins. Lú
 
 Hàm `contact_admin()` có gọi `malloc(0x200)`.
 
-`malloc()` sẽ tìm các chunk trong bins để lấy chunk có size đáp ứng được 0x200. Mà trong unsorted có sẵn chunk 0x701 lúc này sẽ bị cắt đi 0x200 đầu để cấp phát.
+`malloc()` sẽ tìm các chunk trong bins để lấy chunk có size đáp ứng được 0x210. Mà trong unsorted có sẵn chunk 0x701 lúc này sẽ bị cắt đi 0x200 đầu để cấp phát.
 
 Chunk được cấp phát xong vẫn giữ nguyên `main_arena` bên trong. Chỉ cần nhập 8 BYTE không NULL thì có thể chạy print với format `%s` leak địa chỉ đằng sau.
 
@@ -246,9 +246,15 @@ Lúc này đã có được địa chỉ libc:
 <img width="950" height="701" alt="image" src="https://github.com/user-attachments/assets/bc5fa8dc-c083-4894-90ea-cff4c429afee" />
 
 ## 3. Stack leak
-Khi đã có libc base thì có thể gọi system nhưng trước tiên cần có nơi để ghi đè chuyển hướng. 
+Khi đã có libc base thì có thể gọi system nhưng trước tiên cần có nơi để ghi đè chuyển hướng. Vì đã có libc nên có thể tìm libc.sym['environ'] để leak stack.
+Khi đã có stack thì tính offset đến saved rip để ghi đè.
 
-Hướng khai thác bây giờ:
+Ta có thể ghi đè libc.sym['environ'] vào 1 con trỏ `*next` để đăng nhập và in dữ liệu tài khoản ra. nãy ta đã overlap 0x701 lên các chunk nhỏ phía sau.
+Nếu gọi `contact_admin()` thì có thể ghi đè các chunk chunk nhỏ trong phạm vi 0x200.
 
-fake chunk -> lib.sym['environ'] -> stack leak -> saved rip overwrite
+<img width="617" height="907" alt="image" src="https://github.com/user-attachments/assets/4c05d690-7139-4217-b4e1-70b853af34e3" />
+
+
+
+
 
