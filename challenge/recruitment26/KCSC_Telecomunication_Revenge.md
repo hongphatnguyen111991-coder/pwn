@@ -178,6 +178,7 @@ Trong tcache bins lúc này:
 Bây giờ tạo tài khoản để ghi đè chunk size.
 
 - Script:
+- 
 Malloc lần 1 đẩy chunk đầu trong tcache bins ra :
 ```py
 p.sendlineafter(b'choice:',b'1')     
