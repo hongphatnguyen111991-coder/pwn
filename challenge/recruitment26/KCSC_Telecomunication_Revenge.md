@@ -99,6 +99,7 @@ Hướng để leak địa chỉ libc:
 
 Safe-Linking → Fake chunk → Thay đổi chunk size → Unsorted Bin → main_arena → Libc Leak.
 
+### Safe-Linking
 <img width="806" height="445" alt="image3" src="https://github.com/user-attachments/assets/805b6291-e89c-4fe4-9d9e-b65b9e76deff" />
 
 Trong mỗi chunk của tcache bins sẽ được gán một con trỏ đến chunk sau. Con trỏ này được mã hóa để tránh bị tấn công.
@@ -113,7 +114,7 @@ Vì đã có địa chỉ Heap nên có thể ngụy tạo giá trị mã hóa t
 
 Với khả năng hijack này trong heap thì ta có thể điều khiển, ghi đè những dữ liệu quan trọng.
 
-Đối tượng được nhắm vào là chunk size:
+### Fake chunk
 
 <img width="702" height="442" alt="image4" src="https://github.com/user-attachments/assets/08274f9d-9616-48b8-831b-6400a66b1c50" />
 
@@ -122,7 +123,7 @@ Như hình trên là 2 tài khoản đầu vừa tạo và free được đưa v
 Đưa địa chỉ `0x57894ee70340` vào làm fake chunk trong tcache bins. Từ đó ghi đè được chunk size của chunk nằm sau đó
 thành hơn 0x411 để vượt quá sức chứa tcache bins và fast bins. Mục đích là đẩy chunk đó xuống unsorted bins.
 
-### Script fake chunk:
+- Script:
 
 Tạo 20 tài khoản để tí nữa thực hiện chunk overlap.
 ```py
