@@ -7,7 +7,7 @@
 <img width="831" height="640" alt="image" src="https://github.com/user-attachments/assets/3a89e63a-8d3b-407d-b837-4f11ccdb791a" />
 <img width="766" height="206" alt="image" src="https://github.com/user-attachments/assets/a23e72e2-449d-4b60-99d2-4210b94a700a" />
 
-Chương trình đưa sẵn system vào bảng PLT tức ta có thể gọi `exe.sym['system']` để lấy địa chỉ hàm system. Đồng thời chương trình cũng tạo sẵn
+Chương trình đưa sẵn system vào bảng PLT tức ta có thể gọi `exe.sym['system']`. Đồng thời chương trình cũng tạo sẵn
 biến chứa chuỗi `/bin/sh` chỉ cần tìm địa chỉ rồi đưa vào làm tham số thứ nhất khi gọi system.
 
 Mitigation:
