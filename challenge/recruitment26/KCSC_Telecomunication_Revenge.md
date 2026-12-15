@@ -58,7 +58,7 @@ Nếu có lệnh nào truy cập `*prev` thì cũng sẽ có khả năng truy c�
 
 # EXPLOIT
 
-## HEAP LEAK
+## 1. HEAP LEAK
 Khi đã có lỗ hổng Use-After-Free thì có thể khai thác bins. Nhưng trước tiên cần có địa chỉ Heap: 
 
 <img width="577" height="262" alt="image" src="https://github.com/user-attachments/assets/0ed5058f-0ff9-4ca2-8c06-b52e2d36c3bf" />
@@ -91,7 +91,7 @@ log.info('Heap Leak:'+hex(heap_leak))
 
 <img width="1046" height="650" alt="image" src="https://github.com/user-attachments/assets/d5d2380b-35d6-4650-a8fd-709affc1de56" />
 
-## LIBC LEAK
+## 2. LIBC LEAK
 
 Bây giờ ta có thể nhắm vào các dữ liệu đã free để khai thác. Mục tiêu tiếp theo cần có là địa chỉ libc.
 
@@ -245,6 +245,10 @@ Lúc này đã có được địa chỉ libc:
 
 <img width="950" height="701" alt="image" src="https://github.com/user-attachments/assets/bc5fa8dc-c083-4894-90ea-cff4c429afee" />
 
-## Stack leak
-Khi đã có libc base thì có thể gọi system nhưng trước tiên cần có nơi để ghi đè chuyển hướng.
+## 3. Stack leak
+Khi đã có libc base thì có thể gọi system nhưng trước tiên cần có nơi để ghi đè chuyển hướng. 
+
+Hướng khai thác bây giờ:
+
+fake chunk -> lib.sym['environ'] -> stack leak -> saved rip overwrite
 
