@@ -144,7 +144,7 @@ for i in range(2):
     p.sendafter(b'password',f'{i}'.encode())
     p.sendlineafter(b'choice:',b'8')
 ```
-Tìm lại name và password của các chunk đã giải phóng bằng `show_list_of_accounts()`:
+Tìm lại username và password của các chunk đã giải phóng bằng `show_list_of_accounts()`:
 ```py
 p.sendlineafter(b'choice:',b'2')
 p.sendafter(b'username',b'2')
@@ -174,7 +174,7 @@ Trong tcache bins lúc này:
 
 <img width="907" height="641" alt="image" src="https://github.com/user-attachments/assets/7e62fc1d-758e-4489-88b2-af4546b62f4c" />
 
-Địa chỉ mà ta muốn ghi đè đã được đưa vào danh sách. Khoảng màu đỏ là vùng mà ta có thể ghi đè, bao gồm cả chunk size của chunk sau.
+Địa chỉ mà ta muốn ghi đè đã được đưa vào danh sách. Nếu địa chỉ này được đưa malloc dùng tạo tài khoản thì ta có khả năng chi phối toàn bộ vùng màu đỏ (username->call_minnutes).
 
 <br>
 
