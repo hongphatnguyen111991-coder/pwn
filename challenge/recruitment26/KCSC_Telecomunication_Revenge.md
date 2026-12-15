@@ -118,6 +118,7 @@ Như hình trên là 2 tài khoản đầu vừa tạo và free được đưa v
 Đưa địa chỉ `0x57894ee70340` vào làm fake chunk trong tcache bins. Từ đó ghi đè được chunk size của chunk nằm sau đó
 thành hơn 0x411 để vượt quá sức chứa tcache bins và fast bins. 
 
+Script fake chunk:
 Tạo 20 tài khoản để tí nữa thực hiện chunk overlap.
 ```py
 for i in range(20):
@@ -152,7 +153,7 @@ Chương trình sẽ cắt một phần chunk trong đó để cấp phát.
 
 Chunk được cấp phát xong vẫn giữ nguyên `main_arena` bên trong. Chỉ cần nhập 8 BYTE không NULL thì có thể chạy print với format `%s` leak địa chỉ đằng sau.
 
-Script:
+
 
 ```py
 for i in range(20):
