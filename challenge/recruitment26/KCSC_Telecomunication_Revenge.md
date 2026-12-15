@@ -99,11 +99,11 @@ Bây giờ ta có thể nhắm vào các dữ liệu đã free để khai thác.
 
 Trong mỗi chunk của tcache bins sẽ được gán một con trỏ đến chunk sau. Con trỏ này được mã hóa để tránh bị tấn công.
 
-    result = destination ^ ( next_pointer >> 12 )
+    result = destination ^ ( pos >> 12 )
 
 - result: giá trị mã hóa
 - destination: địa chỉ chunk được trỏ đến
-- next_pointer: địa chỉ tại đó chứa giá trị mã hóa
+- pos: địa chỉ tại đó chứa giá trị mã hóa
 
 Vì đã có địa chỉ Heap nên có thể ngụy tạo giá trị mã hóa trên để tạo con trỏ đến fake chunk.
 
