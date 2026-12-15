@@ -116,9 +116,10 @@ Với khả năng hijack này trong heap thì ta có thể điều khiển, ghi 
 Như hình trên là 2 tài khoản đầu vừa tạo và free được đưa vào tcache bins. Nội dung của chunk đầu là ở địa chi `0x57894ee70320`, giới hạn nhập không thể ghi đè đến chunk size của chunk sau được.
 
 Đưa địa chỉ `0x57894ee70340` vào làm fake chunk trong tcache bins. Từ đó ghi đè được chunk size của chunk nằm sau đó
-thành hơn 0x411 để vượt quá sức chứa tcache bins và fast bins. 
+thành hơn 0x411 để vượt quá sức chứa tcache bins và fast bins. Mục đích là đẩy chunk đó xuống unsorted bins.
 
-Script fake chunk:
+### Script fake chunk:
+
 Tạo 20 tài khoản để tí nữa thực hiện chunk overlap.
 ```py
 for i in range(20):
