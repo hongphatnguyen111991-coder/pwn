@@ -175,7 +175,10 @@ Trong tcache bins lúc này:
 <img width="907" height="641" alt="image" src="https://github.com/user-attachments/assets/7e62fc1d-758e-4489-88b2-af4546b62f4c" />
 
 Địa chỉ mà ta muốn ghi đè đã được đưa vào danh sách. Nếu địa chỉ này được đưa malloc dùng tạo tài khoản thì ta có khả năng chi phối toàn bộ vùng màu đỏ (username->call_minnutes).
+Bây giờ tạo tài khoản để ghi đè chunk size.
 
+- Script:
+- 
 Malloc lần 1 đẩy chunk đầu trong tcache bins ra :
 ```py
 p.sendlineafter(b'choice:',b'1')     
