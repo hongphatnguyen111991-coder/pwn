@@ -113,7 +113,7 @@ Với khả năng hijack này trong heap thì ta có thể điều khiển, ghi 
 
 <img width="702" height="442" alt="image4" src="https://github.com/user-attachments/assets/08274f9d-9616-48b8-831b-6400a66b1c50" />
 
-Như hình trên là 2 tài khoản đầu vừa tạo và free được đưa vào tcache bins. Nội dung của chunk đầu là ở địa chi 0x57894ee70370
+Như hình trên là 2 tài khoản đầu vừa tạo và free được đưa vào tcache bins. Nội dung của chunk đầu là ở địa chi `0x57894ee70320`, giới hạn nhập không thể ghi đè đến chunk size của chunk sau được.
 
 Đưa địa chỉ `0x57894ee70340` vào làm fake chunk trong tcache bins. Từ đó ghi đè được chunk size của chunk nằm sau đó
 thành hơn 0x411 để vượt quá sức chứa tcache bins và fast bins. 
