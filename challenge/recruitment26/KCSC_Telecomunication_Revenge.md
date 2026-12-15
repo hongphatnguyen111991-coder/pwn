@@ -170,6 +170,12 @@ p.sendafter(b'password:',b'1')
 p.sendafter(b'number:',b'1')
 ```
 
+Trong tcache bins lúc này:
+
+<img width="907" height="641" alt="image" src="https://github.com/user-attachments/assets/7e62fc1d-758e-4489-88b2-af4546b62f4c" />
+
+Địa chỉ mà ta muốn ghi đè đã được đưa vào danh sách. Khoảng màu đỏ là vùng mà ta có thể ghi đè, bao gồm cả chunk size của chunk sau.
+
 <br>
 
 <img width="927" height="252" alt="image5" src="https://github.com/user-attachments/assets/fd0576b8-386d-46d1-8049-63166f6d6755" />
