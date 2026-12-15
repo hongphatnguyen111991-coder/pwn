@@ -210,7 +210,7 @@ p.sendlineafter(b'choice:',b'8')
 ```
 <br>
 
-### 
+### Leak main_arena - libc
 <img width="927" height="252" alt="image5" src="https://github.com/user-attachments/assets/fd0576b8-386d-46d1-8049-63166f6d6755" />
 
 Chunk mà ta thay đổi chunk size đã được đẩy vào unsorted bins. Lúc này mới xuất hiện `main_arena` là địa chỉ libc mà ta cần.
