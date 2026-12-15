@@ -249,9 +249,7 @@ Lúc này đã có được địa chỉ libc:
 Đã có libc base để gọi system nhưng trước tiên cần có nơi để thực thi. Có thể tìm libc.sym['environ'] để leak stack rồi tính offset đến saved rip để ghi đè.
 
 Nãy ta đã overlap 0x701 lên các chunk nhỏ phía sau.
-Nếu gọi `contact_admin()` thì có thể ghi đè tới 0x200 BYTES. Tương ứng với 4 chunk User 0x80.
-
-<img width="662" height="871" alt="image" src="https://github.com/user-attachments/assets/24fbaaed-3efb-4878-966d-e90bd9d46c6f" />
+Nếu gọi `contact_admin()` thì có thể ghi đè tới 0x200 BYTES.
 
 Tức ta hoàn toàn có khả năng ghi đè các con trỏ `*next` và `*prev`. Sau đó gọi lệnh đăng nhập rồi in dữ liệu ra.
 
