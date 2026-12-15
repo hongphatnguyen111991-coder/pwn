@@ -1,8 +1,8 @@
-# GENARAL
+# GENERAL
 
 - Binary file : KCSC_Telecomunicaton_Revenge
 
-- Architechture: x86-64
+- Architecture: x86-64
 
 - Vulnerable: Use-After-Free
 
@@ -10,7 +10,7 @@
 
 <img width="802" height="242" alt="image" src="https://github.com/user-attachments/assets/e1ee7503-5d7c-43aa-94d3-9f62b54406e4" />
 
-# SOURCE CODE
+# IDA
 
 <img width="560" height="317" alt="image" src="https://github.com/user-attachments/assets/4eb43f15-432b-4fcb-8ba3-3e42bed99d37" />
 
@@ -249,11 +249,15 @@ Lúc này đã có được địa chỉ libc:
 Đã có libc base để gọi system nhưng trước tiên cần có nơi để thực thi. Có thể tìm libc.sym['environ'] để leak stack rồi tính offset đến saved rip để ghi đè.
 
 Nãy ta đã overlap 0x701 lên các chunk nhỏ phía sau.
-Nếu gọi `contact_admin()` thì có thể ghi đè các chunk chunk nhỏ trong phạm vi 0x200.
+Nếu gọi `contact_admin()` thì có thể ghi đè tới 0x200 BYTES. Tương ứng với 4 chunk User 0x80.
 
 <img width="662" height="871" alt="image" src="https://github.com/user-attachments/assets/24fbaaed-3efb-4878-966d-e90bd9d46c6f" />
 
 Tức ta hoàn toàn có khả năng ghi đè các con trỏ `*next` và `*prev`. Sau đó gọi lệnh đăng nhập rồi in dữ liệu ra.
+
+<img width="941" height="367" alt="image" src="https://github.com/user-attachments/assets/f7f79a82-2424-4dba-902e-bcd565a1014b" />
+
+Khi ghi đè con trỏ thì lấy cách trước biến environ 0x40 BYTES để username và password giá trị NULL để đăng nhập dễ dàng. 
 
 - Script:
 ```py
@@ -274,6 +278,12 @@ saved_rbp=stack_leak-0x128
 log.info('stack leak:'+hex(stack_leak))
 ```
 
+<img width="962" height="930" alt="image" src="https://github.com/user-attachments/assets/dee974d3-882a-4b4c-95bd-0e5db8e52b83" />
 
+## 4. SAVED RIP OVERWRITE
+
+<img width="957" height="942" alt="image" src="https://github.com/user-attachments/assets/5497c6b7-68ae-4d6d-9308-6a1f750cce85" />
+
+Bây giờ đã có 
 
 
