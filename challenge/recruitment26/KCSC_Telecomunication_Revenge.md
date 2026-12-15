@@ -1,3 +1,7 @@
+# Nguồn tham khảo ý tưởng khai thác
+
+HackTricks: [Tcache Bin Attack](https://hacktricks.wiki/en/binary-exploitation/libc-heap/tcache-bin-attack.html)
+
 # GENERAL
 
 - Binary file : KCSC_Telecomunicaton_Revenge
