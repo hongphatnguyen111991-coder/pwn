@@ -114,7 +114,7 @@ Vì đã có địa chỉ Heap nên có thể ngụy tạo giá trị mã hóa t
 
 Với khả năng hijack này trong heap thì ta có thể điều khiển, ghi đè những dữ liệu quan trọng.
 
-### Fake chunk
+### Fake chunk - chunk size overwrite
 
 <img width="702" height="442" alt="image4" src="https://github.com/user-attachments/assets/08274f9d-9616-48b8-831b-6400a66b1c50" />
 
@@ -125,7 +125,7 @@ thành hơn 0x411 để vượt quá sức chứa tcache bins và fast bins. M�
 
 - Script:
 
-Tạo 20 tài khoản để tí nữa thực hiện chunk overlap.
+Tạo 20 tài khoản để khi thay đổi chunk size nso sẽ overlap xuống các chunk sau.
 ```py
 for i in range(20):
     p.sendlineafter(b'choice:',b'1')
