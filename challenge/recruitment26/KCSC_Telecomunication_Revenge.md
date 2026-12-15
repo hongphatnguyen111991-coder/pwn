@@ -95,6 +95,10 @@ log.info('Heap Leak:'+hex(heap_leak))
 
 Bây giờ ta có thể nhắm vào các dữ liệu đã free để khai thác. Mục tiêu tiếp theo cần có là địa chỉ libc.
 
+Hướng để leak địa chỉ libc:
+
+Safe-Linking → Fake chunk → Thay đổi chunk size → Unsorted Bin → main_arena → Libc Leak.
+
 <img width="806" height="445" alt="image3" src="https://github.com/user-attachments/assets/805b6291-e89c-4fe4-9d9e-b65b9e76deff" />
 
 Trong mỗi chunk của tcache bins sẽ được gán một con trỏ đến chunk sau. Con trỏ này được mã hóa để tránh bị tấn công.
