@@ -125,7 +125,7 @@ thành hơn 0x411 để vượt quá sức chứa tcache bins và fast bins. M�
 
 - Script:
 
-Tạo 20 tài khoản để khi thay đổi chunk size nso sẽ overlap xuống các chunk sau.
+Tạo 20 tài khoản để khi thay đổi chunk size nó sẽ overlap xuống các chunk sau.
 ```py
 for i in range(20):
     p.sendlineafter(b'choice:',b'1')
