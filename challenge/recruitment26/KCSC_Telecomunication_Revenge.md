@@ -325,7 +325,7 @@ p.sendlineafter(b'choice:',b'11')
 
 <img width="1123" height="792" alt="image" src="https://github.com/user-attachments/assets/3473a5a6-c1d2-4ebb-a526-138eb0fa7ef9" />
 
-- Scipt python:
+# Scipt python:
 
 ```py
 #!/usr/bin/env python3
