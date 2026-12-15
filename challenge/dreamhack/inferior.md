@@ -42,7 +42,7 @@ Lúc DEBUG động bằng gdb.attach thì cần dùng chuỗi lệnh để đợ
     p.recvuntil(b'Canary')   
     GDB()
 
-` p.recvuntil(b'Canary')` là để đợi tín hiệu cho biết chương trình đã quay lại và sẵn sàng đẻ attach.
+` p.recvuntil(b'Canary')` là để đợi tín hiệu cho biết chương trình đã quay lại và sẵn sàng để attach.
 
 ## Gadget
 
