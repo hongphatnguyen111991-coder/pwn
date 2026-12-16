@@ -79,12 +79,18 @@ log.info('heap_leak: '+hex(heap_leak))
 
 <img width="700" height="642" alt="Screenshot 2026-12-16 183253" src="https://github.com/user-attachments/assets/74c2344d-14a7-4c03-aeaf-a6bd4d4aee9f" />
 
-
 Vì ta có lỗ hổng Heap overflow ghi đè được chunk size của `description`.
 
 Bây giờ đổi chunk size từ 0x111 thành 0x161 để chunk `description` (0x110) overlap xuống chunk `product` (0x50). 
 
 <img width="706" height="650" alt="Screenshot 2026-12-16 183211" src="https://github.com/user-attachments/assets/c086ab0c-5391-4950-bab3-5e429b3283dd" />
+
+Chunk `description` bây giờ là 0x161 và bao hàm cả chunk `product` sau.
+
+Bức tranh toàn cảnh sẽ như thế này:
+
+<img width="625" height="841" alt="image" src="https://github.com/user-attachments/assets/93cdfcf3-76dc-4783-a404-a12222308e11" />
+
 
 
 
