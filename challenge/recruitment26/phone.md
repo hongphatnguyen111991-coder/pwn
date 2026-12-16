@@ -19,7 +19,7 @@
 
 ### add()
 
-<img width="1022" height="702" alt="image" src="https://github.com/user-attachments/assets/5f1ae515-3752-4d99-ae68-4c85a60cf6a3" />
+<img width="845" height="726" alt="image" src="https://github.com/user-attachments/assets/36d325f4-8493-4f72-81ac-2b7d29d9a444" />
 
 Tại hàm `add()` sử dụng một mảng products[48] để lưu các con trỏ đến vùng heap có kiểu dữ liệu product.
 
@@ -27,3 +27,4 @@ Người dùng nhập v1 và phần tử tương ứng khởi tạo một con tr
 
 <img width="490" height="181" alt="image" src="https://github.com/user-attachments/assets/80bfe228-4170-43b7-8587-af9a23cb4ac4" />
 
+# Vulnerable
