@@ -40,5 +40,5 @@ Vấn đề của đoạn mã lệnh này là nếu như ở cuối `buf->manufa
 
 Vốn `manufacture` chỉ có kích thước 0x18 nhưng có thêm 2 BYTES chunk size đằng sau nên `strlen()` sẽ trả về 0x1a.
 
-
+Lúc này lệnh `read()` sẽ cho phép ghi đè vượt khỏi `manufacture` tạo ra lỗ hổng Heap overflow. 2 BYTES ghi đè tràn xuống, thay đổi được chunk size.
 
