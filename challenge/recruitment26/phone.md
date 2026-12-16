@@ -21,9 +21,9 @@
 
 <img width="1022" height="702" alt="image" src="https://github.com/user-attachments/assets/5f1ae515-3752-4d99-ae68-4c85a60cf6a3" />
 
-Hàm add khởi tạo một phần tử trong mảng gồm 47 con trỏ, tùy theo index nhập vào.
+Tại hàm `add()` sử dụng một mảng products[48] để lưu các con trỏ đến vùng heap có kiểu dữ liệu product.
 
-Mỗi con trỏ sẽ trỏ đến một vùng trong Heap có struct:
+Người dùng nhập v1 và phần tử tương ứng khởi tạo một con trỏ. Mỗi con trỏ sẽ trỏ đến một vùng trong Heap có struct:
 
 <img width="490" height="181" alt="image" src="https://github.com/user-attachments/assets/80bfe228-4170-43b7-8587-af9a23cb4ac4" />
 
