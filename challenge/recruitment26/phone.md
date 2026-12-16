@@ -15,7 +15,7 @@
 
 <img width="1073" height="702" alt="image" src="https://github.com/user-attachments/assets/edd5a245-019b-4986-b5bf-ba64c122e6ce" />
 
-Ở hàm main khởi chạy vòng lặp while và cho phép nhập v4 để chuyển hướng đến các hàm tương ứng với lựa chọn. Chỉ khi chọn 6 thì chương trình mới kết thúc.
+Ở hàm main khởi chạy vòng lặp while và cho phép người dùng nhập vào `v4`. Từ đó chuyển hướng đến các hàm tương ứng với lựa chọn. Chỉ khi chọn 6 thì chương trình mới kết thúc.
 
 ### add()
 
