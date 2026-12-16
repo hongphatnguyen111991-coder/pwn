@@ -40,13 +40,13 @@ Vấn đề của đoạn mã lệnh này là nếu như ở cuối `buf->manufa
 
 Vốn `manufacture` chỉ có kích thước 0x18 nhưng có thêm 2 BYTES chunk size đằng sau nên `strlen()` sẽ trả về 0x1a.
 
-Lúc này lệnh `read()` sẽ cho phép ghi đè vượt khỏi `manufacture` tạo ra lỗ hổng Heap overflow. 2 BYTES ghi đè tràn xuống, thay đổi được chunk size.
+Lúc này lệnh `read()` sẽ cho phép ghi đè vượt khỏi `manufacture` tạo ra lỗ hổng Heap overflow. 2 BYTES ghi đè tràn xuống, thay đổi được chunk size của chunk sau-`description`.
 
 # EXPLOIT
 
 ## Leak Heap
 
-Đầu tiên leak Heap bằng cách nối chuỗi đến con trỏ `Description`.
+Đầu tiên leak Heap bằng cách nối chuỗi đến con trỏ `description`.
 
 <img width="787" height="505" alt="image" src="https://github.com/user-attachments/assets/b289215a-9974-4d15-bcf4-dd946b11737c" />
 
@@ -71,4 +71,13 @@ p.recvuntil(b'\x10'*8)
 heap_leak=u64(p.recv(6)+b'\x00\x00')
 log.info('heap_leak: '+hex(heap_leak))
 ```
+## Leak libc
+
+Mỗi chunk size của vùng nhớ kiểu product chỉ có 0x50 BYTES. Khi bị `free()` thì các chunk này sẽ bị đưa vào tcache bins và fast bins.
+Mà để leak được libc thì ta cần chunk đi vào unsorted bins và lỗ hổng Use-After-Free.
+
+<img width="700" height="642" alt="image" src="https://github.com/user-attachments/assets/c111c9f2-6ea7-478d-9709-01e2f81e8613" />
+
+Vì ta có lỗ hổng Heap overflow ghi đè được chunk size của Descriptoon, Có thể đổi chunk size từ 0x100
+
 
