@@ -73,11 +73,17 @@ log.info('heap_leak: '+hex(heap_leak))
 ```
 ## Leak libc
 
-Mỗi chunk size của vùng nhớ kiểu product chỉ có 0x50 BYTES. Khi bị `free()` thì các chunk này sẽ bị đưa vào tcache bins và fast bins.
-Mà để leak được libc thì ta cần chunk đi vào unsorted bins và lỗ hổng Use-After-Free.
+Để leak được libc thì ta cần chunk nằm trong unsorted bins và lỗ hổng Use-After-Free.
 
 <img width="700" height="642" alt="image" src="https://github.com/user-attachments/assets/c111c9f2-6ea7-478d-9709-01e2f81e8613" />
 
-Vì ta có lỗ hổng Heap overflow ghi đè được chunk size của Descriptoon, Có thể đổi chunk size từ 0x100
+Vì ta có lỗ hổng Heap overflow ghi đè được chunk size của `description`, có thể đổi chunk size từ 0x111 thành 0x161. 
+
+Lý do ta ghi đè 0x161 là để chunk `description` (0x110) overlap xuống chunk `product` (0x50). 
+
+<img width="706" height="650" alt="Screenshot 2026-12-16 183211" src="https://github.com/user-attachments/assets/c086ab0c-5391-4950-bab3-5e429b3283dd" />
+
+
+
 
 
