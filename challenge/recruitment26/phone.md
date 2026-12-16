@@ -4,7 +4,7 @@
 
 - Architecture: x86-64
 
-- Vulnerable: Use-After-Free, Double Free
+- Vulnerable: Heap overflow
 
 ## Mitigation
 
