@@ -36,5 +36,7 @@ Tại đây ta có thể thấy hàm `strlen()` được sử dụng để lấy
 
 Vấn đề của đoạn mã lệnh này là nếu như ở cuối `buf->manufacture` không có BYTE NULL và đằng sau còn có dữ liệu khác thì `strlen()` sẽ trả về giá trị hơn độ dài thực tế.
 
-![Uploading Screenshot 2026-12-16 161541.png…]()
+<img width="911" height="336" alt="Screenshot 2026-12-16 162118" src="https://github.com/user-attachments/assets/e8dd9028-7835-430e-a835-dbecd2822b29" />
+
+
 
