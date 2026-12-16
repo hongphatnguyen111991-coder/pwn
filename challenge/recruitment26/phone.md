@@ -75,7 +75,10 @@ log.info('heap_leak: '+hex(heap_leak))
 
 Để leak được libc thì ta cần chunk nằm trong unsorted bins và lỗ hổng Use-After-Free.
 
-<img width="700" height="642" alt="image" src="https://github.com/user-attachments/assets/c111c9f2-6ea7-478d-9709-01e2f81e8613" />
+Đầu tiên hãy xem ta khai thác được gì từ Heap overflow:
+
+<img width="700" height="642" alt="Screenshot 2026-12-16 183253" src="https://github.com/user-attachments/assets/74c2344d-14a7-4c03-aeaf-a6bd4d4aee9f" />
+
 
 Vì ta có lỗ hổng Heap overflow ghi đè được chunk size của `description`, có thể đổi chunk size từ 0x111 thành 0x161. 
 
