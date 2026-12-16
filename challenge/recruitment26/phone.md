@@ -38,5 +38,7 @@ Vấn đề của đoạn mã lệnh này là nếu như ở cuối `buf->manufa
 
 <img width="911" height="336" alt="Screenshot 2026-12-16 162118" src="https://github.com/user-attachments/assets/e8dd9028-7835-430e-a835-dbecd2822b29" />
 
+Vốn `manufacture` chỉ có kích thước 0x18 nhưng có thêm 2 BYTES chunk size đằng sau nên `strlen()` sẽ trả về 0x1a.
+
 
 
