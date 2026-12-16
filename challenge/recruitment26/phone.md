@@ -32,6 +32,9 @@ Người dùng nhập v1 và phần tử tương ứng khởi tạo một con tr
 
 <img width="777" height="621" alt="image" src="https://github.com/user-attachments/assets/4b896564-183c-4c21-a54f-634749703648" />
 
-Tại đây ta có thể thấy hàm sử dụng `strlen()` để lấy độ dài `buf->manufacture`. Sau đó lấy độ dài đó cho người dùng nhập vào.
+Tại đây ta có thể thấy hàm `strlen()` được sử dụng để lấy độ dài `buf->manufacture`. Sau đó lấy độ dài đó cho người dùng nhập vào.
 
-Vấn đề của đoạn mã lệnh này là nếu như ở cuối `buf->manufacture` không có BYTE NULL và đằng sau còn có dữ liệu khác thì `strlen()` sẽ trả về giá trị hơn đọ dài thực tế.
+Vấn đề của đoạn mã lệnh này là nếu như ở cuối `buf->manufacture` không có BYTE NULL và đằng sau còn có dữ liệu khác thì `strlen()` sẽ trả về giá trị hơn độ dài thực tế.
+
+![Uploading Screenshot 2026-12-16 161541.png…]()
+
