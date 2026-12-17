@@ -124,7 +124,6 @@ for i in range(8):
     p.sendlineafter(b'Index:',str(i).encode())
 ```
 
-<img width="1052" height="392" alt="image" src="https://github.com/user-attachments/assets/c1a12233-3f05-41f4-9193-2e1f2fb2b4df" />
 
 
 
