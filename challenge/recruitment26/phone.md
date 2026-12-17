@@ -172,5 +172,5 @@ log.info('libc.address: '+hex(libc.address))
 
 Để leak được stack qua tcache bins thì có thể thực hiện theo các bước:
 
-Fake chunk -> 
+Safe-Linking → Fake chunk → Thay đổi con trỏ description → environ → Libc Stack.
 
