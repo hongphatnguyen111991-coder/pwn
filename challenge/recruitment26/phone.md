@@ -219,6 +219,12 @@ Ta đã tiết lập được fake chunk cho tcache bins 0x50 đến nơi ta có
 
 Và cũng tạo được 1 fake chunk cho bins 0x100 để tránh bị lỗi khi `malloc()`.
 
-Bây giờ tạo chunk đầu để đẩy fake chunk lên. Sau đó tạo chunk sau để tới fake chunk và ghi đè `environ` lên `description` của `product[8]`.
+Bây giờ tạo chunk đầu để đẩy fake chunk lên. Sau đó tạo chunk sau để tới fake chunk.
+
+<img width="1526" height="528" alt="image" src="https://github.com/user-attachments/assets/dfff9a5c-6613-44bb-8681-0f9fe123415d" />
+
+`product[9]` bây giờ có thể ghi đè lên nội dung sau của `product[8]` gồm cả `description`.
+
+
 
 
