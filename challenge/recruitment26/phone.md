@@ -75,6 +75,7 @@ log.info('heap_leak: '+hex(heap_leak))
 
 Để leak được libc thì ta cần chunk nằm trong unsorted bins và lỗ hổng Use-After-Free.
 
+### Chunk overlap
 Đầu tiên hãy xem ta khai thác được gì từ Heap overflow:
 
 <img width="700" height="642" alt="Screenshot 2026-12-16 183253" src="https://github.com/user-attachments/assets/74c2344d-14a7-4c03-aeaf-a6bd4d4aee9f" />
@@ -91,6 +92,15 @@ Bức tranh toàn cảnh sẽ như thế này:
 
 <img width="625" height="841" alt="image" src="https://github.com/user-attachments/assets/93cdfcf3-76dc-4783-a404-a12222308e11" />
 
+Bây giờ `free()` các chunk này 8 lần để lấp đầy tcache bins và tràn xuống unsorted bins
+
+### Double Free
+
+Lý do thực tế của việc ghi đè chunk size thành 0x161 là để thực hiện double free.
+
+<img width="717" height="446" alt="image" src="https://github.com/user-attachments/assets/4afaed97-4ce1-4e3a-91de-83cc24188cc6" />
+
+Hãy để ý hàm `remove_product()` sẽ `free()` 2 con trỏ là 
 
 
 
