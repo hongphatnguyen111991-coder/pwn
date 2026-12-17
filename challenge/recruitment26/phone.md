@@ -219,4 +219,6 @@ Ta đã tiết lập được fake chunk cho tcache bins 0x50 đến nơi ta có
 
 Và cũng tạo được 1 fake chunk cho bins 0x100 để tránh bị lỗi khi `malloc()`.
 
+Bây giờ tạo chunk đầu để đẩy fake chunk lên. Sau đó tạo chunk sau để tới fake chunk và ghi đè `environ` lên `description` của `product[8]`.
+
 
