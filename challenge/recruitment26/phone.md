@@ -100,7 +100,9 @@ Lý do thực tế của việc ghi đè chunk size thành 0x161 là để thự
 
 <img width="717" height="446" alt="image" src="https://github.com/user-attachments/assets/4afaed97-4ce1-4e3a-91de-83cc24188cc6" />
 
-Hãy để ý hàm `remove_product()` sẽ `free()` 2 con trỏ là 
+Hãy để ý hàm `remove_product()` sẽ `free()` 2 con trỏ là `products[v1]->description` và `products[v1]`.
+
+Mà nãy ta đã gộp `description` overlap lên chunk sau nên nó đã free cả `products[v1]` của index sau.
 
 
 
