@@ -134,7 +134,7 @@ Sau khi free xong 8 chunk thì ta có:
 - 1 chunk 0x50 trong fast bins
 - 1 chunk 0x160 trong unsorted bins
 
-Trong các chunk 0x160 lại gồm cả `description` và `product` overlap lên nhau. Vì thế có nhiều chunk trùng với các chunk 0x50.
+Trong các chunk 0x160 lại gồm cả `description` và `product` overlap lên nhau. Vì thế các chunk 0x160 trùng với các chunk 0x50.
 
 Đồng thời thì ta có 1 chunk `0x160` nằm ở dưới unsorted bins. Bây giờ cần truy được lên chunk đó.
 
