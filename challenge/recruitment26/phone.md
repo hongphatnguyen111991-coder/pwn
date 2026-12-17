@@ -32,15 +32,15 @@ Người dùng nhập v1 và phần tử tương ứng khởi tạo một con tr
 
 <img width="777" height="621" alt="image" src="https://github.com/user-attachments/assets/4b896564-183c-4c21-a54f-634749703648" />
 
-Tại đây ta có thể thấy hàm `strlen()` được sử dụng để lấy độ dài `buf->manufacture`. Sau đó lấy độ dài đó cho người dùng nhập vào.
+Tại đây ta có thể thấy hàm `strlen()` được sử dụng để lấy độ dài `buf->manufacturer`. Sau đó lấy độ dài đó cho người dùng nhập vào.
 
-Vấn đề của đoạn mã lệnh này là nếu như ở cuối `buf->manufacture` không có BYTE NULL và đằng sau còn có dữ liệu khác thì `strlen()` sẽ trả về giá trị hơn độ dài thực tế.
+Vấn đề của đoạn mã lệnh này là nếu như ở cuối `buf->manufacturer` không có BYTE NULL và đằng sau còn có dữ liệu khác thì `strlen()` sẽ trả về giá trị hơn độ dài thực tế.
 
 <img width="911" height="336" alt="Screenshot 2026-12-16 162118" src="https://github.com/user-attachments/assets/e8dd9028-7835-430e-a835-dbecd2822b29" />
 
-Vốn `manufacture` chỉ có kích thước 0x18 nhưng có thêm 2 BYTES chunk size đằng sau nên `strlen()` sẽ trả về 0x1a.
+Vốn `manufacturer` chỉ có kích thước 0x18 nhưng có thêm 2 BYTES chunk size đằng sau nên `strlen()` sẽ trả về 0x1a.
 
-Lúc này lệnh `read()` sẽ cho phép ghi đè vượt khỏi `manufacture` tạo ra lỗ hổng Heap overflow. 2 BYTES ghi đè tràn xuống, thay đổi được chunk size của chunk sau-`description`.
+Lúc này lệnh `read()` sẽ cho phép ghi đè vượt khỏi `manufacturer` tạo ra lỗ hổng Heap overflow. 2 BYTES ghi đè tràn xuống, thay đổi được chunk size của chunk sau-`description`.
 
 # EXPLOIT
 
