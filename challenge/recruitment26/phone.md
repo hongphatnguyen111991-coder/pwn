@@ -116,15 +116,21 @@ Lý do thực tế của việc ghi đè chunk size thành 0x161 là để thự
 
 Hãy để ý hàm `remove_product()` sẽ `free()` 2 con trỏ là `products[v1]->description` và `products[v1]`.
 
-Mà nãy ta đã gộp `description` overlap lên chunk sau nên nó đã free cả `products[v1]` của index sau. Lúc này khi chọn index tiếp thao tiếp tục free thì sẽ tạo ra lỗ hổng Double free.
+Mà nãy ta đã gộp `description` overlap lên chunk sau nên nó đã free cả `products[v1]` của index sau. Lúc này khi chọn index tiếp theo tiếp tục free thì sẽ tạo ra lỗ hổng Double free.
 
+- Script:
 ```py
 for i in range(8):
     p.sendlineafter(b'choice:',b'3')
     p.sendlineafter(b'Index:',str(i).encode())
 ```
 
+<img width="945" height="330" alt="Screenshot 2026-12-17 144544" src="https://github.com/user-attachments/assets/7c069f58-9288-4463-8703-f85a869ec060" />
 
+Sau khi free xong 8 chunk thì ta có:
 
-
+- 7 chunk 0x50 trong tcache bins
+- 7 chunk 0x160 trong tcache bins
+- 1 chunk 0x50 trong fast bins
+- 1 chunk 0x160 trong unsorted bins
 
