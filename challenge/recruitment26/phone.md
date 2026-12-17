@@ -136,7 +136,7 @@ Sau khi free xong 8 chunk thì ta có:
 
 Trong các chunk 0x160 lại gồm cả `description` và `product` overlap lên nhau. Vì thế các chunk 0x160 trùng với các chunk 0x50.
 
-Đồng thời thì ta có 1 chunk `0x160` nằm ở dưới unsorted bins. Bây giờ cần truy được lên chunk đó.
+Đồng thời thì ta có 1 chunk `0x160` nằm ở dưới unsorted bins. Bây giờ cần truy cập lên chunk đó.
 
 Chunk trong unsorted bins đó bao gồm cả chunk `product[8]` vẫn chưa bị `free()`. Vì thế ta có thể leak `main_arena`.
 
