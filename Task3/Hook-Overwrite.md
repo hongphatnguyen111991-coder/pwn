@@ -8,6 +8,8 @@ Khi sử dụng Heap thì ta có các hàm `malloch`, `free`, `realloc`. Tương
 <br><br>
 Hook là các biến được lưu trữ trong phân vùng Libc. Mỗi khi có các hàm tương tác Heap được gọi thì chương trình sẽ kiểm tra xem biến Hook của hàm đó có phải NULL không. Nếu không thì chương trình sẽ call luôn địa chỉ nằm trong biến hook đó.
 
+- *Lưu ý*: chỉ có các phiên bản libc 2.31 trở xuống mới có thể khai thác `__malloc_hook`, `__free_hook`, `__realloc_hook`. Và từ 2.34 trở lên thì các loại hook khác cũng dần bị vô hiệu hóa.
+
 # Challenge Dreamhack
 [*hook*](https://dreamhack.io/wargame/challenges/52/)
 
