@@ -1,4 +1,4 @@
-# Tcache bins
+## Tcache bins
 
 Cấu trúc một chunk trong tcache bins như sau:
 
@@ -35,11 +35,19 @@ Dreamhack: [Tcache Poisoning](https://dreamhack.io/wargame/challenges/358)
 
 ## Tổng quan
 
-File binary: tcache_poison
+- File binary: tcache_poison
+- libc: libc-2.27.so
+- Architecture: x86-64
+- Vulnerable: Use-After-Free
 
-Architecture: x86-64
+### Mitigation
 
-Vulnerable: Use-After-Free
+<img width="685" height="215" alt="image" src="https://github.com/user-attachments/assets/034829a1-eba8-4a6d-9649-d6e5869ac418" />
 
+## IDA
+
+main:
 
 <img width="1006" height="707" alt="image" src="https://github.com/user-attachments/assets/0fc119eb-9670-4f2a-9116-a2290a0000e8" />
+
+Chương trình cho phép nhập 
