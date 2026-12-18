@@ -2,6 +2,8 @@
 
 Xuất hiện tcache bins
 
+<br>
+
 ## glibc 2.29
  
 Bổ sung cơ chế bảo vệ cho tcache bins:
