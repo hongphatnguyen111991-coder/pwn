@@ -11,7 +11,7 @@ Khi free một chunk vào tcache bins thì 0x10 BYTES của content sẽ bị gh
 
 ## Tcache poisoning
 
-Tcache poisoning chỉ thường được dùng khi ta có lỗ hổng Use-After-Free. Tức ghi đè được chunk đã được free.
+Tcache poisoning chỉ thường được dùng khi ta có lỗ hổng Use-After-Free.
 
 Nếu như ta ghi đè được con trỏ `fd` bằng một địa chỉ khác thì sẽ tạo ra một fake chunk trong danh sách.
 
