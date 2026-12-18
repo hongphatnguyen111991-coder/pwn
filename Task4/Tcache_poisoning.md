@@ -4,12 +4,14 @@ Cấu trúc một chunk trong tcache bins như sau:
 
 <img width="1650" height="882" alt="image" src="https://github.com/user-attachments/assets/90cf3bd1-8fed-4f93-8335-dda4a59e8463" />
 
-Khi `free()` một chunk vào tcache bins thì 0x10 BYTES của content sẽ bị ghi đè thành các dữ liệu sau:
+Khi free một chunk vào tcache bins thì 0x10 BYTES của content sẽ bị ghi đè thành các dữ liệu sau:
 
 - `fd`: con trỏ đến chunk tiếp theo trong danh sách
 - `key`: giá trị để kiểm tra double free
 
 ## Tcache poisoning
+
+Tcache poisoning chỉ thường được dùng khi ta có lỗ hổng Use-After-Free. Tức ghi đè được chunk đã được free.
 
 Nếu như ta ghi đè được con trỏ `fd` bằng một địa chỉ khác thì sẽ tạo ra một fake chunk trong danh sách.
 
