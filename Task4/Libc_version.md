@@ -7,7 +7,6 @@ Xuất hiện tcache bins
 Bổ sung cơ chế bảo vệ cho tcache bins:
 
 - Kiểm tra key: trùng -> Double free
-- Kiểm tra kích thước top chunk không hợp lệ.
 
 ## glibc 2.32
 
