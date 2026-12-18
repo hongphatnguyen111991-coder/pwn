@@ -128,6 +128,8 @@ libc.address=libc_leak-0x3ec760
 log.info('libc.address: '+hex(libc.address))
 ```
 
+<br>
+
 ### 2. __free_hook overwrite
 
 Cũng như lúc leak libc, ta cũng tạo fake chunk đến `__free_hook` và thực hiện malloc để ghi đè vào đó.
@@ -150,6 +152,7 @@ p.sendafter(b'Edit chunk:',p64(libc.sym['__free_hook']))
 
 <img width="768" height="307" alt="image" src="https://github.com/user-attachments/assets/37d52c29-0590-4865-8433-36c86cd00580" />
 
+<br>
 
 Sau đó malloc rồi ghi đè `system()` lên `__free_hook`:
 ```py
