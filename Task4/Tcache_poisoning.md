@@ -29,6 +29,17 @@ Kĩ thuật tcache poisoning này cho phép ta ghi đè hoặc leak bất kì d�
 
 *Lưu ý*: Kĩ thuật trên chỉ minh họa tcache poisoning trên libc-2.27. Tức ở các phiên bản libc khác có thể chứa safe-linking hay các cơ chế bảo mật khác. 
 
-# Phân tích challenge Dreamhack 
+# Challenge Dreamhack 
+
+Dreamhack: [Tcache Poisoning](https://dreamhack.io/wargame/challenges/358)
+
+## Tổng quan
+
+File binary: tcache_poison
+
+Architecture: x86-64
+
+Vulnerable: Use-After-Free
+
 
 <img width="1006" height="707" alt="image" src="https://github.com/user-attachments/assets/0fc119eb-9670-4f2a-9116-a2290a0000e8" />
