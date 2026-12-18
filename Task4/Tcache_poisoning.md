@@ -152,7 +152,7 @@ p.sendafter(b'Edit chunk:',p64(libc.sym['__free_hook']))
 
 <img width="768" height="307" alt="image" src="https://github.com/user-attachments/assets/37d52c29-0590-4865-8433-36c86cd00580" />
 
-<br>
+<br><br>
 
 Sau đó malloc rồi ghi đè `system()` lên `__free_hook`:
 ```py
