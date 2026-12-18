@@ -27,7 +27,7 @@ Lúc này chunk còn lại duy nhất là `data_start` và nếu ta `malloc()` t
 
 Kĩ thuật tcache poisoning này cho phép ta ghi đè hoặc leak bất kì dữ liệu nào, miễn là địa chỉ đưa vào hợp lệ. 
 
-*Lưu ý*: Ảnh trên chỉ minh họa kĩ thuật tcache poisoning trên libc-2.27. Tức ở các phiên bản libc khác có thể chứa safe-linking hay các cơ chế bảo mật khác. 
+*Lưu ý*: Ảnh trên chỉ minh họa kĩ thuật tcache poisoning trên libc-2.27. Tức ở các phiên bản libc mới hơn có thể chứa safe-linking hay các cơ chế bảo mật khác. 
 
 # Challenge Dreamhack 
 
