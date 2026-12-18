@@ -1,1 +1,32 @@
+# Tcache bins
 
+Cấu trúc một chunk trong tcache bins như sau:
+
+<img width="1650" height="882" alt="image" src="https://github.com/user-attachments/assets/90cf3bd1-8fed-4f93-8335-dda4a59e8463" />
+
+Trong mỗi chunk có:
+
+- `fd`: con trỏ đến chunk tiếp theo trong danh sách
+- `key`: giá trị để kiểm tra double free
+
+## Tcache poisoning
+
+Nếu như ta ghi đè được con trỏ `fd` bằng một địa chỉ khác thì sẽ tạo ra một fake chunk trong danh sách.
+
+<img width="705" height="445" alt="Screenshot 2026-12-18 102826" src="https://github.com/user-attachments/assets/7ccc6b8a-f11a-47fa-a5bc-19b8bea95b53" />
+
+Như trong danh sách trên thì con trỏ `fd` đã bị ghi đè bằng một địa chỉ binary.
+
+Bây giờ thì `malloc()` để lấy chunk trên đầu ra:
+
+<img width="650" height="282" alt="image" src="https://github.com/user-attachments/assets/2cb698aa-4197-4893-b41e-b1a8012a423e" />
+
+Lúc này chunk còn lại duy nhất là `data_start` và nếu ta `malloc()` tiếp thì chunk đó sẽ bị lấy ra làm vùng nhớ ta thao tác được.
+
+Kĩ thuật tcache poisoning này cho phép ta ghi đè hoặc leak các dữ liệu, miễn là địa chỉ đưa vào hợp lệ. 
+
+*Lưu ý*: Kĩ thuật trên chỉ minh họa tcache poisoning trên libc-2.27. Tức ở các phiên bản libc khác có thể chứa safe-linking hay các cơ chế bảo mật khác. 
+
+# Phân tích challenge Dreamhack 
+
+<img width="1006" height="707" alt="image" src="https://github.com/user-attachments/assets/0fc119eb-9670-4f2a-9116-a2290a0000e8" />
