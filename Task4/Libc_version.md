@@ -4,7 +4,7 @@ Xuất hiện tcache bins
 
 ## glibc 2.29
  
-Bổ dung cơ chế bảo vệ cho tcache bins:
+Bổ sung cơ chế bảo vệ cho tcache bins:
 
 - Kiểm tra key: trùng -> Double free
 - Kiểm tra kích thước top chunk không hợp lệ.
