@@ -25,7 +25,7 @@ Bây giờ thì `malloc()` để lấy chunk trên đầu ra:
 
 Lúc này chunk còn lại duy nhất là `data_start` và nếu ta `malloc()` tiếp thì chunk đó sẽ bị lấy ra làm vùng nhớ ta thao tác được.
 
-Kĩ thuật tcache poisoning này cho phép ta ghi đè hoặc leak các dữ liệu, miễn là địa chỉ đưa vào hợp lệ. 
+Kĩ thuật tcache poisoning này cho phép ta ghi đè hoặc leak bất kì dữ liệu nào, miễn là địa chỉ đưa vào hợp lệ. 
 
 *Lưu ý*: Kĩ thuật trên chỉ minh họa tcache poisoning trên libc-2.27. Tức ở các phiên bản libc khác có thể chứa safe-linking hay các cơ chế bảo mật khác. 
 
