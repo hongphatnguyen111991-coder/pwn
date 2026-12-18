@@ -10,11 +10,15 @@ Bổ sung cơ chế bảo vệ cho tcache bins:
 
 - Kiểm tra key: trùng -> Double free
 
+<br>
+
 ## glibc 2.32
 
 - Mã hóa con trỏ `fd` trong tcache và fast bins
 
 result = target ^ ( pos >> 12)
+
+<br>
 
 ## glibc 2.34
 
@@ -25,6 +29,8 @@ Các hook cũ như:
 - __realloc_hook
 
 Bị loại bỏ khỏi cơ chê hoạt động trong Heap.
+
+<br>
 
 ## glibc 2.42
 
