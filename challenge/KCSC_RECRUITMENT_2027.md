@@ -280,8 +280,9 @@ Các biến v4, v5, v6, v7 đều là kiểu dữ liệu int. Tức số nguyên
 Còn các lệnh scanf với format được sử dụng:
 <img width="742" height="517" alt="image" src="https://github.com/user-attachments/assets/d2c2127e-57c0-41e6-86f2-d60da3ab40c6" />
 
-Các format được dùng: 'lu', 'lx' lần lượt là số nguyên không dấu 64 bit dạng dec và hex.
+Các format được dùng: `lu`, `lx` lần lượt là số nguyên không dấu 64 bit dạng decimal và hex.
 
-
+Hệ quả là nếu nhập vào 1 số không dấu giá trị rất lớn có thể tràn qua các bit dấu và chuyển thành số âm.
+Điều này dẫn đến lỗ hổng integer overflow, tràn số nguyên có dấu.
 
 
