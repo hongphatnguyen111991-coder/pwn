@@ -1,5 +1,3 @@
-<img width="727" height="195" alt="image" src="https://github.com/user-attachments/assets/56d3b9f7-540c-488d-8d8f-dbf0e88edb5c" />
-
 # General
 
 - Binary file: a_gift_for_AT23
