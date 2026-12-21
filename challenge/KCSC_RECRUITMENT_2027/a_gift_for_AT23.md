@@ -73,9 +73,12 @@ canary=u64(b'\x00'+p.recv(7))
 log.info('canary: '+hex(canary))
 ```
 
-Sau khi đã nối chuỗi đến canary xong thì đã leak được canary.
+Sau khi đã nối chuỗi đến canary xong thì đã leak được canary:
 
 <img width="727" height="195" alt="image" src="https://github.com/user-attachments/assets/547f8981-f89e-4d85-9892-462c994328b9" />
 
-## Leak Libc
+## 2. Leak Libc
 
+Ta cần leak llibc bởi để tiếp tục khai thác thì ta cần gadget và các công cụ trong libc.
+
+Chỉ còn 1 lần nhập thì nếu leak libc thì không còn cơ hội ghi đè return address.
