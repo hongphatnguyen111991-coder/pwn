@@ -79,6 +79,14 @@ Sau khi đã nối chuỗi đến canary xong thì đã leak được canary:
 
 ## 2. Leak Libc
 
-Ta cần leak llibc bởi để tiếp tục khai thác thì ta cần gadget và các công cụ trong libc.
+Ta cần leak libc bởi để tiếp tục khai thác thì ta cần gadget và các công cụ trong libc.
+Tuy nhiên chỉ còn 1 lần nhập thì nếu leak libc thì không còn cơ hội ghi đè return address. 
 
-Chỉ còn 1 lần nhập thì nếu leak libc thì không còn cơ hội ghi đè return address.
+### Return to main
+
+<img width="680" height="210" alt="image" src="https://github.com/user-attachments/assets/d53616bd-8f23-4753-94f3-b601e7c82b89" />
+
+<img width="667" height="197" alt="Screenshot 2026-12-21 154552" src="https://github.com/user-attachments/assets/1eb8e0d1-b50d-437b-8142-9f5a57f9d56a" />
+
+
+
