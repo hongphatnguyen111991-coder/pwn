@@ -110,4 +110,15 @@ payload+=b'\xa2'        #saved rip overwrite
 p.sendafter(b'>',payload)
 ```
 
+<img width="715" height="215" alt="image" src="https://github.com/user-attachments/assets/997987af-6d5a-4e52-8d3d-102fed8214d0" />
+
+Bây giờ chương trình sẽ quay lại hàm `main()` để thực thi và tiếp tục gọi `gift()`. Đây chính là kết quả mà ta cần để có thêm lần nhập Buffer overfow.
+
+### 2.2 Libc leak
+
+<img width="955" height="672" alt="image" src="https://github.com/user-attachments/assets/a084b00f-a6d9-4e26-880d-6955d2f42efc" />
+
+Trước mắt ta đã xác định được 1 địa chỉ libc trong Stack. 
+
+
 
