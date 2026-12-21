@@ -20,13 +20,13 @@
 
 # IDA
 
-- `main()`
+- main()
 
 <img width="632" height="161" alt="image" src="https://github.com/user-attachments/assets/f32a6ed9-cb28-4b23-b19f-3978065b0d7a" />
 
 Tại `main()` gọi `init()` sau đó thực thi hàm `gift()`.
 
-- `gift()`
+- gift()
 
 <img width="810" height="465" alt="image" src="https://github.com/user-attachments/assets/7bbf05dd-b6a0-496e-bb68-4b4f13e72620" />
 
@@ -36,7 +36,7 @@ Sau đó vòng lặp while được thiết lập với điều kiện ` v1 <= 1
 
 # BUG DETECTION
 
-- `gift()`
+- gift()
 
 <img width="887" height="466" alt="Screenshot 2026-12-21 144505" src="https://github.com/user-attachments/assets/3c078e8c-3a47-4755-a8af-1d338fa72eb2" />
 
