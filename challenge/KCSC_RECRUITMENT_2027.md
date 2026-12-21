@@ -290,7 +290,9 @@ Hệ quả là nếu nhập vào 1 số không dấu giá trị rất lớn có 
 
 <img width="627" height="465" alt="image" src="https://github.com/user-attachments/assets/0651dcff-2f70-4179-9b09-275eaf90a3b7" />
 
-Vì lỗ hổng int overflow đã cho phép ta đưa giá trị âm vào biến v6, v4. Mà chương trình chỉ kiểm tra giới hạn dương `>= 31` chứ không đặt giới hạn âm. Vì thế ta có lỗ hổng out of bounds, cho phép truy cập phần tử ngoài phạm vi mảng.
+Lỗ hổng int overflow đã cho phép ta đưa giá trị âm vào biến v6, v4. 
+
+Mà chương trình chỉ kiểm tra giới hạn dương `>= 31` chứ không đặt giới hạn âm. Vì thế ta có lỗ hổng out of bounds, cho phép truy cập phần tử ngoài phạm vi mảng.
 
 # EXPLOIT
 
