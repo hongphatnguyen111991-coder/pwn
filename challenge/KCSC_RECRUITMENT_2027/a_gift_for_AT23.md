@@ -1,7 +1,9 @@
 # General
 
 - Binary file: a_gift_for_AT23
+  
 - Architecture: x86-64
+  
 - Vulnerable: Buffer overflow
 
 ## Mitigation
