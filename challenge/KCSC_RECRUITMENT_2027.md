@@ -224,7 +224,7 @@ p.interactive()
 
 # General
 
-- Binary file: a_gift_for_AT23
+- Binary file: chall
   
 - Architecture: x86-64
   
@@ -245,9 +245,9 @@ p.interactive()
 
 Tại hàm `main()` đầu tiên tạo các biến cục bộ sau đó khởi tạo vòng lặp while lặp vô hạn.
 
-- menu()
+Thực thi menu(): In ra các lựa chọn cho người dùng. 
 <img width="406" height="213" alt="image" src="https://github.com/user-attachments/assets/5a0935da-23be-463e-af65-c34a90af1e4a" />
 
-In ra các lựa chọn cho người dùng.
+Sau đó gọi scanf 
 
 
