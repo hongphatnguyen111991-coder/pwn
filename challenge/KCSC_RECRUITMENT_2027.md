@@ -251,4 +251,4 @@ Sau đó gọi scanf để nhận dữ liệu vào biến v7. Từ đó tùy và
 
 - Case 1:
 
-Gọi scanf vào các biến v6, v5. Sau đó nếu `8*v6 <= 31` thì lấy v6 làm index gán table[v6]=v5.
+Gọi scanf vào các biến v6, v5. Sau đó nếu `8*v6 <= 31` thì lấy v6 làm index thực hiện gán `table[v6] = v5`.
