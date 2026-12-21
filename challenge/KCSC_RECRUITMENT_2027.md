@@ -229,3 +229,11 @@ p.interactive()
 - Architecture: x86-64
   
 - Vulnerable: Integer overflow
+
+### Mitigation
+
+<img width="916" height="215" alt="image" src="https://github.com/user-attachments/assets/04c52a80-c225-4405-9c34-feb961b94341" />
+
+- - Partial RELRO: bảng `GOT` và các dữ liệu quan trọng sẽ được sắp xếp nằm trước các biến toàn cục. Tuy nhiên vẫn nằm trong phân vùng có quyền `rw-`.
+ 
+  - 
