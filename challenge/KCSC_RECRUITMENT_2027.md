@@ -271,6 +271,7 @@ Nếu `has_note = 1` thì gọi puts để in ra chuỗi trong note.
 
 # BUG DETECTION
 
+### - int overflow
 Xem lại các biến cục bộ được khai báo trong main:
 
 <img width="420" height="142" alt="image" src="https://github.com/user-attachments/assets/ed1a81b8-139c-4d75-96d4-61d44ea940d6" />
@@ -285,4 +286,7 @@ Các format được dùng: `lu`, `lx` lần lượt là số nguyên không d�
 Hệ quả là nếu nhập vào 1 số không dấu giá trị rất lớn có thể tràn qua các bit dấu và chuyển thành số âm.
 Điều này dẫn đến lỗ hổng integer overflow, tràn số nguyên có dấu.
 
+### - out of bounds
+# EXPLOIT
 
+Vì
