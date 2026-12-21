@@ -221,3 +221,11 @@ p.interactive()
 ```
 
 <h1 align="center">TIỆM BIMBIM CỦA HNAIW</h1>
+
+# General
+
+- Binary file: a_gift_for_AT23
+  
+- Architecture: x86-64
+  
+- Vulnerable: Integer overflow
