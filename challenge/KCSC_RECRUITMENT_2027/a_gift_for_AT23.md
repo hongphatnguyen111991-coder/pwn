@@ -40,7 +40,10 @@ Sau đó vòng lặp while được thiết lập với điều kiện ` v1 <= 1
 
 <img width="887" height="466" alt="Screenshot 2026-12-21 144505" src="https://github.com/user-attachments/assets/3c078e8c-3a47-4755-a8af-1d338fa72eb2" />
 
-Trong hàm `gift()` cho phép nhập vào 64 bytes trong khi biến `buf` chỉ có kích thước 24 bytes. Điều này tạo ra lỗ hổng Buffer overflow lặp lại 2 lần nhờ vào vòng lặp while.
+Trong hàm `gift()` cho phép nhập vào 64 bytes trong khi biến `buf` chỉ có kích thước 24 bytes. Điều này tạo ra lỗ hổng Buffer overflow. Và nhờ vào vòng lặp while nên ta có thể khai thác lỗ hổng này 2 lần.
+
+
+
 
 
 
