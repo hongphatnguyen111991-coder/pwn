@@ -169,8 +169,13 @@ Tại thời điểm hàm `gift()` kết thúc và chuyển hướng bằng ret 
 
 <img width="946" height="671" alt="image" src="https://github.com/user-attachments/assets/ab51b028-1e3d-4f77-a41b-1bd90265312e" />
 
-# RESULT
+Thời điểm gọi system:
 
 <img width="937" height="466" alt="image" src="https://github.com/user-attachments/assets/e649133f-f360-42e0-9f4d-c79d80979c08" />
 
-<img width="1877" height="791" alt="image" src="https://github.com/user-attachments/assets/6122e4b1-0490-4394-b6eb-d2dd39a6b1e7" />
+# RESULT
+
+<img width="917" height="260" alt="image" src="https://github.com/user-attachments/assets/8b3ac314-78b6-426a-98ee-d24b8f6708e9" />
+
+
+Thành công tạo shell trên server.
