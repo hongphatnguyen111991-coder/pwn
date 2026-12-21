@@ -296,4 +296,16 @@ Mà chương trình chỉ kiểm tra giới hạn dương `>= 31` chứ không �
 
 # EXPLOIT
 
-Vì
+Đầu tiên cần xác định vị trí của mảng `table` để xem có thể khai thác được gì.
+
+<img width="930" height="315" alt="image" src="https://github.com/user-attachments/assets/23952ae1-23ae-4d75-ab23-5de26ac1c8eb" />
+
+`table` nằm ở vùng nhớ DATA nơi chứa các biến toàn cục.
+
+<br>
+
+Bên trên `table` chứa các dữ liệu ta có thể khai thác:
+
+<img width="940" height="535" alt="image" src="https://github.com/user-attachments/assets/5836cbb1-41a5-4852-85df-e4d238ca934b" />
+
+Đi về phía index âm của `table` là bảng `GOT` nơi chứa địa chỉ các hàm thực thi của libc. 
