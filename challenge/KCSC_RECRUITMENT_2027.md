@@ -251,7 +251,7 @@ Sau đó gọi scanf để nhận dữ liệu vào biến v7. Từ đó tùy và
 
 - Case 1:
 
-Gọi scanf vào các biến v6, v5. Sau đó nếu `8*v6 <= 31` thì lấy v6 làm index thực hiện gán `table[v6] = v5`.
+Gọi scanf nhập vào các biến v6, v5. Sau đó nếu `8*v6 <= 31` thì lấy v6 làm index thực hiện gán `table[v6] = v5`.
 
 <br>
 
@@ -259,4 +259,29 @@ Gọi scanf vào các biến v6, v5. Sau đó nếu `8*v6 <= 31` thì lấy v6 l
 
 - Case 2:
 
-Gọi scanf vào biến v4. Sau đó nếu `8*v4 <= 31` thì lấy v4 làm index thực hiện in dữ liệu `table[v4]`.
+Gọi scanf nhập vào biến v4. Sau đó nếu `8*v4 <= 31` thì lấy v4 làm index thực hiện in dữ liệu `table[v4]`.
+
+- case 3:
+
+Gọi scanf nhập vào biến note và gán `has_note = 1`.
+
+- case 4:
+
+Nếu `has_note = 1` thì gọi puts để in ra chuỗi trong note.
+
+# BUG DETECTION
+
+Xem lại các biến cục bộ được khai báo trong main:
+
+<img width="420" height="142" alt="image" src="https://github.com/user-attachments/assets/ed1a81b8-139c-4d75-96d4-61d44ea940d6" />
+
+Các biến v4, v5, v6, v7 đều là kiểu dữ liệu int. Tức số nguyên có dấu dạng 32 bit.
+
+Còn các lệnh scanf với format được sử dụng:
+<img width="742" height="517" alt="image" src="https://github.com/user-attachments/assets/d2c2127e-57c0-41e6-86f2-d60da3ab40c6" />
+
+Các format được dùng: 'lu', 'lx' lần lượt là số nguyên không dấu 64 bit dạng dec và hex.
+
+
+
+
