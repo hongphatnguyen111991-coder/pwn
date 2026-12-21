@@ -46,12 +46,13 @@ Trong hàm `gift()` cho phép nhập vào 64 bytes trong khi biến `buf` chỉ 
 
 ## 1. Leak Canary
 
-<img width="1000" height="592" alt="image" src="https://github.com/user-attachments/assets/deec2450-bfd3-4117-bce0-5d1b74499f8d" />
+<img width="800" height="502" alt="image" src="https://github.com/user-attachments/assets/deec2450-bfd3-4117-bce0-5d1b74499f8d" />
 
 Để nhắm vào các mục tiêu quan trọng phía sau thì cần bypass canary trước.
 
 Đặc điểm của canary là luôn có null byte nằm ở đầu. Vì thể cần phải ghi đè từ `buf` đến hết null byte đó rồi in ra màn hình.
 
+<img width="791" height="497" alt="image" src="https://github.com/user-attachments/assets/6cf99bcc-c446-4270-bfb3-0ec63cccfa7a" />
 
 
 
