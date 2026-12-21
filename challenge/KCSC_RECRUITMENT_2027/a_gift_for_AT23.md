@@ -82,7 +82,7 @@ Sau khi đã nối chuỗi đến canary xong thì đã leak được canary:
 Ta cần leak libc bởi để tiếp tục khai thác thì ta cần gadget và các công cụ trong libc.
 Tuy nhiên chỉ còn 1 lần nhập thì nếu leak libc thì không còn cơ hội ghi đè return address. 
 
-### - Return to main
+### 2.1 Return to main
 
 <img width="667" height="210" alt="image" src="https://github.com/user-attachments/assets/d53616bd-8f23-4753-94f3-b601e7c82b89" />
 
@@ -98,7 +98,9 @@ Phân tích ret address:
 
 Tại saved rip chứa địa chỉ tiếp theo thực thi tại `main+14`. Chương trình sau khi chạy xong `gift()` thì sẽ quay lại `main+14` thực thi tiếp.
 
-Nếu thay đổi byte cuối thành lại a2 thì có thể cho chương trình quay lại đầu hàm `main`.
+`main` và `main+14` chỉ khác nhau byte cuối. Nếu thay đổi byte cuối thành lại a2 thì có thể cho chương trình quay lại đầu hàm `main`.
+
+
 
 
 
