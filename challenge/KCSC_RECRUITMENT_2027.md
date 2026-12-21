@@ -246,8 +246,7 @@ p.interactive()
 Tại hàm `main()` đầu tiên tạo các biến cục bộ sau đó khởi tạo vòng lặp while lặp vô hạn.
 
 Thực thi menu(): In ra các lựa chọn cho người dùng. 
-<img width="406" height="213" alt="image" src="https://github.com/user-attachments/assets/5a0935da-23be-463e-af65-c34a90af1e4a" />
 
-Sau đó gọi scanf 
+Sau đó gọi scanf để nhận dữ liệu vào biến v7. Từ đó tùy vào giá trị mà chuyển đến thực thi các đoạn mã lệnh khác nhau.
 
 
