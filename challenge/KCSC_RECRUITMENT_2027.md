@@ -258,4 +258,5 @@ Gọi scanf vào các biến v6, v5. Sau đó nếu `8*v6 <= 31` thì lấy v6 l
 <img width="886" height="642" alt="image" src="https://github.com/user-attachments/assets/486eb58e-d5ff-42d7-94f6-7adcb23344fc" />
 
 - Case 2:
-- 
+
+Gọi scanf vào biến v4. Sau đó nếu `8*v4 <= 31` thì lấy v4 làm index thực hiện in dữ liệu `table[v4]`.
