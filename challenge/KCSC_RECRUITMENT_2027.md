@@ -267,7 +267,7 @@ Gọi scanf nhập vào biến note và gán `has_note = 1`.
 
 - case 4:
 
-Nếu `has_note = 1` thì gọi puts để in ra chuỗi trong note.
+Nếu `has_note == 1` thì gọi puts để in ra chuỗi trong note.
 
 # BUG DETECTION
 
