@@ -82,7 +82,7 @@ Sau khi đã nối chuỗi đến canary xong thì đã leak được canary:
 ## 2. Leak Libc
 
 Ta cần leak libc bởi để tiếp tục khai thác thì ta cần gadget và các công cụ trong libc.
-Tuy nhiên chỉ còn 1 lần nhập thì nếu leak libc thì không còn cơ hội ghi đè return address. 
+Tuy nhiên chỉ còn 1 lần nhập thì nếu leak libc thì không còn cơ hội ghi đè return address chuyển hướng tạo shell. 
 
 ### 2.1 Return to main
 
@@ -118,9 +118,26 @@ Bây giờ chương trình sẽ quay lại hàm `main()` để thực thi và ti
 
 ### 2.2 Libc leak
 
+Sử dụng lần nhập đầu tiên khi quay lại `gift()` cho việc leak libc.
+
 <img width="955" height="672" alt="image" src="https://github.com/user-attachments/assets/a084b00f-a6d9-4e26-880d-6955d2f42efc" />
 
 Trước mắt ta đã xác định được 1 địa chỉ libc trong Stack. 
 
+Offset từ buf đến địa chỉ libc:
 
+<img width="932" height="556" alt="image" src="https://github.com/user-attachments/assets/3ade61b2-5c09-4b41-81c3-1cfe5f6f287f" />
 
+Khi đã tính được offset là 0x40, tạo 1 payload chứa kí tự giống nhau nối chuỗi đến leak libc.
+
+```py
+p.sendafter(b'>',b'A'*0x40)  #payload 0x40 kí tự 'A'
+p.recvuntil(b'A'*0x40)
+libc_leak=u64(p.recv(6)+b'\x00\x00')
+libc.address=libc_leak-0x2a641  #tính địa chỉ ngược về libc base
+log.info('libc leak '+hex(libc_leak))
+```
+
+<img width="728" height="175" alt="image" src="https://github.com/user-attachments/assets/927204b7-24b7-4535-a52f-ab7420c95ee7" />
+
+## 3. Return address overwrite
