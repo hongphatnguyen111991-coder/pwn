@@ -30,5 +30,15 @@ Tại `main()` gọi `init()` sau đó thực thi hàm `gift()`.
 
 Đầu tiên các biến cục bộ được khởi tạo.
 
-Sau đó vòng lặp while được thiết lập với điều kiện `v1` <= 1  
+Sau đó vòng lặp while được thiết lập với điều kiện ` v1 <= 1  `. Trong mỗi vòng lặp sẽ cho phép nhập vào 1 biến `buf` và in ra màn hình nội dung vừa nhập, sau đó `v1` tăng lên 1.
+
+# BUG DETECTION
+
+- `gift()`
+
+<img width="887" height="466" alt="Screenshot 2026-12-21 144505" src="https://github.com/user-attachments/assets/3c078e8c-3a47-4755-a8af-1d338fa72eb2" />
+
+Trong hàm `gift()` cho phép nhập vào 64 bytes trong khi biến `buf` chỉ có kích thước 24 bytes. Điều này tạo ra lỗ hổng Buffer overflow lặp lại 2 lần nhờ vào vòng lặp while.
+
+
 
