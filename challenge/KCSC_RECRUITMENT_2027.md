@@ -140,4 +140,13 @@ log.info('libc leak '+hex(libc_leak))
 
 <img width="728" height="175" alt="image" src="https://github.com/user-attachments/assets/927204b7-24b7-4535-a52f-ab7420c95ee7" />
 
-## 3. Return address overwrite
+## 3. ROPchain (gọi system)
+
+Khi đã có được địa chỉ libc base thì có thể thu thập các gadget để tạo chuỗi gọi system với tham số '/bin/sh'.  
+
+Đầu tiên cần gadget "pop rdi" để lấy tham số '/bin/sh'.
+
+Dùng lệnh ` ROPgadget --binary libc.so.6 | grep "pop rdi"`
+<img width="560" height="160" alt="image" src="https://github.com/user-attachments/assets/dac32a6b-654d-44a3-bc23-ca1dc8c74cc2" />
+
+
