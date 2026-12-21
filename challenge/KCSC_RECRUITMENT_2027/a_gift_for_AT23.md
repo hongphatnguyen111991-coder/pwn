@@ -1,4 +1,4 @@
-# General
+<img width="727" height="195" alt="image" src="https://github.com/user-attachments/assets/56d3b9f7-540c-488d-8d8f-dbf0e88edb5c" /># General
 
 - Binary file: a_gift_for_AT23
   
@@ -70,6 +70,8 @@ log.info('canary: '+hex(canary))
 ```
 
 <img width="926" height="492" alt="image" src="https://github.com/user-attachments/assets/3a691a02-bb3a-40bb-843a-186d2c19e019" />
+
+<img width="727" height="195" alt="image" src="https://github.com/user-attachments/assets/547f8981-f89e-4d85-9892-462c994328b9" />
 
 Sau khi đã nối chuỗi đến canary xong thì đã leak được canary.
 
