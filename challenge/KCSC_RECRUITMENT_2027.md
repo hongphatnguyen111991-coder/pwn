@@ -16,7 +16,7 @@
 
 - Canary: Cơ chế này sẽ chèn một giá trị ngẫu nhiên gọi là canary nằm trước saved rbp nhằm phát hiện các cuộc tấn công ghi đè chiếm quyền điều khiển chương trình.
 
-- NX: Các phân vùng Stack/Heap bị bỏ quyền execute.
+- NX: Các phân vùng Stack/Heap bị chặn quyền execute.
 
 - PIE: Địa chỉ phân vùng binary được tạo ngẫu nhiên.
 
@@ -234,6 +234,20 @@ p.interactive()
 
 <img width="916" height="215" alt="image" src="https://github.com/user-attachments/assets/04c52a80-c225-4405-9c34-feb961b94341" />
 
-- - Partial RELRO: bảng `GOT` và các dữ liệu quan trọng sẽ được sắp xếp nằm trước các biến toàn cục. Tuy nhiên vẫn nằm trong phân vùng có quyền `rw-`.
+- Partial RELRO: bảng `GOT` và các dữ liệu quan trọng sẽ được sắp xếp nằm trước các biến toàn cục. Tuy nhiên vẫn nằm trong phân vùng có quyền `rw-`.
  
-  - 
+- NX: Các phân vùng Stack/Heap bị chặn quyền execute.
+
+# IDA
+
+### main()
+<img width="937" height="666" alt="image" src="https://github.com/user-attachments/assets/13661759-f528-4247-a16f-ee8d195f3e21" />
+
+Tại hàm `main()` đầu tiên tạo các biến cục bộ sau đó khởi tạo vòng lặp while lặp vô hạn.
+
+- menu()
+<img width="406" height="213" alt="image" src="https://github.com/user-attachments/assets/5a0935da-23be-463e-af65-c34a90af1e4a" />
+
+In ra các lựa chọn cho người dùng.
+
+
