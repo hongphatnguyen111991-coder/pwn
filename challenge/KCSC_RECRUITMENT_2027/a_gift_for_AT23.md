@@ -50,7 +50,7 @@ Trong hàm `gift()` cho phép nhập vào 64 bytes trong khi biến `buf` chỉ 
 
 Để nhắm vào các mục tiêu quan trọng phía sau thì cần bypass canary trước.
 
-Đặc điểm của canary là luôn có null byte nằm ở đầu. Vì thể cần phải ghi đè từ buf đến hết null byte đó rồi in ra màn hình.
+Đặc điểm của canary là luôn có null byte nằm ở đầu. Vì thế cần phải ghi đè từ buf đến hết null byte đó rồi in ra màn hình.
 
 <br>
 
