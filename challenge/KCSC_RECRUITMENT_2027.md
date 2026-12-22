@@ -414,6 +414,10 @@ p.interactive()
 
 <img width="765" height="260" alt="image" src="https://github.com/user-attachments/assets/905e40a1-55df-48a2-86ef-3f7e1159bdfe" />
 
+Trong bài này chủ yếu vướng phải mitigation sau:
+
+- PIE: địa chỉ binary trở thành ngẫu nhiên.
+ 
 # IDA 
 
 ### main()
