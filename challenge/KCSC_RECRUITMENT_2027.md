@@ -276,12 +276,11 @@ Xem lại các biến cục bộ được khai báo trong main:
 
 <img width="420" height="142" alt="image" src="https://github.com/user-attachments/assets/ed1a81b8-139c-4d75-96d4-61d44ea940d6" />
 
-Các biến v4, v5, v6, v7 đều là kiểu dữ liệu int. Tức số nguyên có dấu dạng 32 bit.
+Các biến v4, v6 đều là kiểu dữ liệu _int64 (số nguyên có dấu 64 bit). 
 
-Còn các lệnh scanf với format được sử dụng:
-<img width="742" height="517" alt="image" src="https://github.com/user-attachments/assets/d2c2127e-57c0-41e6-86f2-d60da3ab40c6" />
+Xem cách chương trình ép kiểu dữ liệu: 
+<img width="817" height="516" alt="image" src="https://github.com/user-attachments/assets/d6a115a0-ba4a-4b6c-9548-ca0dfd03d051" />
 
-Các format được dùng: `lu`, `lx` lần lượt là số nguyên không dấu 64 bit dạng decimal và hex.
 
 Hệ quả là nếu nhập vào 1 số không dấu giá trị rất lớn có thể tràn qua các bit dấu và chuyển thành số âm.
 Điều này dẫn đến lỗ hổng integer overflow, tràn số nguyên có dấu.
