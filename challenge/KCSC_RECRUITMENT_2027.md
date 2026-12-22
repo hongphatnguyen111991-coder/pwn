@@ -400,5 +400,22 @@ p.sendlineafter(b'lua chon>',b'4')
 p.interactive()
 ```
 
+<h1 align="center">Free fire shop</h1>
+
+# General
+
+- Binary file: freefire
+
+- Architecture: x86-64
+
+- Vulnerable: Buffer overflow
+
+### Mitigation
+
+<img width="765" height="260" alt="image" src="https://github.com/user-attachments/assets/905e40a1-55df-48a2-86ef-3f7e1159bdfe" />
+
+### IDA 
+
+<img width="1057" height="732" alt="image" src="https://github.com/user-attachments/assets/2df4b607-d041-4692-8d56-00f248b91648" />
 
 
