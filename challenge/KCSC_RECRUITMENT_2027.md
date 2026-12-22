@@ -284,7 +284,7 @@ Xem cách chương trình ép kiểu dữ liệu:
 
 Chú ý câu lệnh: `if ( 8 * (int)v6 <= 31 )`
 
-Biến v6 vốn có kiểu dữ liệu __int64 bị ép kiểu về int chỉ 32 bit. Điều này làm dữ liệu bị tràn ngoài phạm vi của kiểu dữ liệu int, cho phép dữ liệu âm.
+Biến v6 vốn có kiểu dữ liệu __int64 bị ép kiểu về int chỉ 32 bit. Điều này làm dữ liệu bị tràn ngoài phạm vi của kiểu dữ liệu int, cho phép dữ liệu âm nếu giá trị đủ lớn.
 
 Nhờ đó, mệnh đề if kiểm tra thỏa điều kiện <= 31. Biến v6 được đưa vào làm index để truy cập mảng `table[v6]` gây ra lỗ hổng out of bounds.
 
