@@ -271,7 +271,7 @@ Nếu `has_note == 1` thì gọi puts để in ra chuỗi trong note.
 
 # BUG DETECTION
 
-### - int overflow
+### int overflow & out of bounds
 Xem lại các biến cục bộ được khai báo trong main:
 
 <img width="420" height="142" alt="image" src="https://github.com/user-attachments/assets/ed1a81b8-139c-4d75-96d4-61d44ea940d6" />
@@ -284,15 +284,9 @@ Xem cách chương trình ép kiểu dữ liệu:
 
 Chú ý câu lệnh: `if ( 8 * (int)v6 <= 31 )`
 
-biến v6 vốn có kiểu dữ liệu __int64 bị ép kiểu về int chỉ 32 bit. 
+Biến v6 vốn có kiểu dữ liệu __int64 bị ép kiểu về int chỉ 32 bit. Điều này làm dữ liệu bị tràn ngoài phạm vi của kiểu dữ liệu int, cho phép dữ liệu âm.
 
-### - out of bounds
-
-<img width="627" height="465" alt="image" src="https://github.com/user-attachments/assets/0651dcff-2f70-4179-9b09-275eaf90a3b7" />
-
-Lỗ hổng int overflow đã cho phép ta đưa giá trị âm vào biến v6, v4. 
-
-Mà chương trình chỉ kiểm tra giới hạn dương `>= 31` chứ không đặt giới hạn âm. Vì thế ta có lỗ hổng out of bounds, cho phép truy cập phần tử ngoài phạm vi mảng.
+Nhờ đó, mệnh đề if kiểm tra thỏa điều kiện <= 31. index v6 được đưa vào để truy cập mảng `table[v6]` gây ra lỗ hổng out of bounds.
 
 # EXPLOIT
 
