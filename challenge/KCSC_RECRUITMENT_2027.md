@@ -401,7 +401,7 @@ p.interactive()
 ```
 <br>
 
-  <h1 align="center">==============GIẢI SAU THI==============</h1>
+  <h1 align="center">===== GIẢI SAU THI =====</h1>
 
 <br>
 
