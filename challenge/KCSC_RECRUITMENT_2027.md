@@ -502,8 +502,7 @@ description chỉ chứa tối đa 80 bytes nhưng hàm read cho nhập 88 bytes
 
 Mục tiêu của ta sẽ là gọi `Meow_power()` để tạo shell nên cần leak binary.
 
-<img width="927" height="364" alt="image" src="https://github.com/user-attachments/assets/09f94786-9aa3-474b-ba49-6fba523ddf32" />
-<img width="797" height="112" alt="image" src="https://github.com/user-attachments/assets/fbf6f1c7-aa72-4148-9bd8-93657b501a28" />
+<img width="682" height="300" alt="image" src="https://github.com/user-attachments/assets/09f94786-9aa3-474b-ba49-6fba523ddf32" />
 
 
 
