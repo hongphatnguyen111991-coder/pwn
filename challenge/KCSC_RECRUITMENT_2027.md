@@ -426,7 +426,7 @@ Chương trình thao thác chủ yếu với các biến toàn cục sau:
 
 - gun_shop:
 
-<img width="870" height="300" alt="Screenshot 2026-12-23 081545" src="https://github.com/user-attachments/assets/de976d9b-e177-4e4c-a74f-bd10dbe22ff3" />
+<img width="870" height="330" alt="Screenshot 2026-12-23 081545" src="https://github.com/user-attachments/assets/de976d9b-e177-4e4c-a74f-bd10dbe22ff3" />
 
 `gun_shop` là danh sách các phần tử với cấu trúc: tên, sát thương, giá tiền, hàm thực thi và mô tả.
 
@@ -454,7 +454,7 @@ Tại `main()` tạo vòng lặp while vô tận và cho phép người dùng nh
 
 ### 1. buy()
 
-Cho người dùng nhập lựa chọn dữ liệu từ `gun_shop` rồi nhập index `inventory` để copy dữ liệu qua.
+Cho người dùng nhập lựa chọn dữ liệu từ `gun_shop` rồi nhập index để copy dữ liệu qua `inventory`.
 
 <img width="915" height="355" alt="image" src="https://github.com/user-attachments/assets/1e066113-465a-42ba-b5e5-5fef8d1fa9e7" />
 
