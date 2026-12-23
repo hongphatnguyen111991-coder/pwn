@@ -426,7 +426,7 @@ Chương trình thao thác chủ yếu với các biến toàn cục sau:
 
 - gun_shop:
 
-<img width="932" height="366" alt="Screenshot 2026-12-23 081545" src="https://github.com/user-attachments/assets/de976d9b-e177-4e4c-a74f-bd10dbe22ff3" />
+<img width="870" height="300" alt="Screenshot 2026-12-23 081545" src="https://github.com/user-attachments/assets/de976d9b-e177-4e4c-a74f-bd10dbe22ff3" />
 
 `gun_shop` là danh sách các phần tử với cấu trúc: tên, sát thương, giá tiền, hàm thực thi và mô tả.
 
