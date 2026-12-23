@@ -457,7 +457,7 @@ Tại `main()` tạo vòng lặp while vô tận và cho phép người dùng nh
 Cho người dùng nhập lựa chọn dữ liệu từ `gun_shop` rồi nhập index để copy dữ liệu qua `inventory`.
 
 <img width="400" height="175" alt="image" src="https://github.com/user-attachments/assets/604728f2-8b18-43db-9214-8ade3f482448" />
-<img width="50" height="175" alt="image" src="https://github.com/user-attachments/assets/1a973b2b-9fc7-471e-b4ae-186786b71a5c" />
+<img width="30" height="175" alt="image" src="https://github.com/user-attachments/assets/1a973b2b-9fc7-471e-b4ae-186786b71a5c" />
 <img width="400" height="175" alt="image" src="https://github.com/user-attachments/assets/ebf763c7-6f74-4988-89fb-49b552ddf8e3" />
 
 ### 2. sell()
@@ -468,8 +468,12 @@ Chọn 1 phần tử trong `inventory` để xóa dữ liệu trong đó.
 
 Chọn 1 phần tử trong `inventory` và đưa địa chỉ đó vào `active_gun`.
 
+<img width="927" height="115" alt="image" src="https://github.com/user-attachments/assets/310ce875-2c9a-4f80-83e1-4b508151213a" />
+
 ### 4. change_desc()
 
+In ra description hiện tại và thay đổi description mới cho một phần tử `inventory`.
 
+### 5. shoot()
 
 
