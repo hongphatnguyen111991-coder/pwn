@@ -630,14 +630,21 @@ p.interactive()
 
 # IDA
 
+### Struct 
+
+Cấu trúc được sử dụng trong chương trình:
+
+<img width="430" height="130" alt="image" src="https://github.com/user-attachments/assets/e2eee3f8-ab3e-4935-bbb5-9f0104a17b67" />
+
 ### main:
 
 <img width="920" height="691" alt="image" src="https://github.com/user-attachments/assets/5b6e5003-db2e-447c-9fa1-8732a35a71c4" />
 
 Chương trình khởi tạo vòng lặp while vô tận và cho người dùng nhập để chọn các hàm thực thi.
 
-- 
+### buy_pet
 
+<img width="902" height="626" alt="image" src="https://github.com/user-attachments/assets/9e3c32b6-bc4e-41a8-b855-bc3f3770de8d" />
 
-
+T
 
