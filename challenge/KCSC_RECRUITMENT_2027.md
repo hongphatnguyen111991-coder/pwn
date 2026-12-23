@@ -420,15 +420,11 @@ Trong bài này chủ yếu vướng phải mitigation sau:
  
 # IDA 
 
-### main()
+### Các biến toàn cục
 
-<img width="1057" height="732" alt="image" src="https://github.com/user-attachments/assets/2df4b607-d041-4692-8d56-00f248b91648" />
+Chương trình thao thác chủ yếu với các biến toàn cục sau:
 
-Tại `main()` tạo vòng lặp while vô tận và cho phép người dùng nhập vào để chuyển hướng các hàm khác nhau. 
-
-Chương trình thao thác chủ yêu với các biến toàn cục:
-
-### gun_shop:
+- gun_shop:
 
 <img width="932" height="366" alt="Screenshot 2026-12-23 081545" src="https://github.com/user-attachments/assets/de976d9b-e177-4e4c-a74f-bd10dbe22ff3" />
 
@@ -438,13 +434,29 @@ Chương trình thao thác chủ yêu với các biến toàn cục:
 
 Danh sách này đã được lưu trữ từ lúc chương trình mới khởi tạo.
 
-<br>
-
-### inventory:
+- inventory:
 
 <img width="870" height="497" alt="image" src="https://github.com/user-attachments/assets/2902ef47-2501-417e-8e07-f6c21a9c7502" />
 
-inventory cũng là danh sách được dùng để lưu 
+`inventory` cũng lưu danh sách có cấu trúc như `gun_shop`. Nhưng dữ liệu chưa được đưa vào.
+
+- active_gun:
+
+<img width="547" height="121" alt="image" src="https://github.com/user-attachments/assets/8cb3c762-187c-45d0-85d8-3390999853af" />
+
+Biến này được dùng làm con trỏ đến phần tử `inventory` bất kì.
+
+### main()
+
+<img width="1057" height="732" alt="image" src="https://github.com/user-attachments/assets/2df4b607-d041-4692-8d56-00f248b91648" />
+
+Tại `main()` tạo vòng lặp while vô tận và cho phép người dùng nhập vào để chuyển hướng các hàm khác nhau. 
+
+### 1. buy()
+
+Cho người dùng nhập lựa chọn dữ liệu từ `gun_shop` rồi nhập index `inventory` để copy dữ liệu qua.
+
+<img width="915" height="355" alt="image" src="https://github.com/user-attachments/assets/1e066113-465a-42ba-b5e5-5fef8d1fa9e7" />
 
 
 
