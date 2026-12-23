@@ -676,7 +676,40 @@ Sau khi free chunk thì chương trình không xóa hay ghi đè con trỏ tới
 
 <img width="832" height="480" alt="image" src="https://github.com/user-attachments/assets/02e15ad4-757d-4492-a490-c03f289a2ec5" />
 
+Tại đây hàm printf lấy name làm tham số thứ nhất (format), mà ta được ghi đè lên name. Từ đó tạo ra lỗ hổng format string.
+
+# EXPLOIT
+
+Với các lỗ hổng hiện tại thì mục tiêu sẽ là ghi đè fd pointer của tcache bins. Từ đó ta mới có khả năng ghi đè vùng nhớ để chuyển hướng chương trình. 
+
+Ta sẽ cần Heap để tạo dữ liệu mã hóa safe-linking giả đưa vào fd pointer. 
+
+Công thức mã hóa:
+
+```py
+xor = target ^ (pos >> 12)
+```
+
+Trong đó:
+
+- xor: kết quả mã hóa
+- target: địa chỉ đích được trỏ tới
+- pos: địa chỉ chứa fd pointer
+
+### 1. Leak Heap
+
+Đầu tiên cần tạo và free 1 chunk để đưa vào tcache bins.
+
+<img width="702" height="445" alt="image" src="https://github.com/user-attachments/assets/88e81dc0-0bba-43ba-92a4-800ca5ae24bf" />
+
+Quan sát chunk ta vừa free thì thấy giá trị nằm đầu tiên đó chính là fd pointer.
+
+Nhưng vì là chunk duy nhất trong danh sách liên kết nên fd pointer này được mã hóa theo
+
+
 # RESULT
+
+<img width="1323" height="583" alt="image" src="https://github.com/user-attachments/assets/5f850930-e258-4d8d-a1a4-36ac1aad35d1" />
 
 # Full script
 ```py
@@ -756,7 +789,3 @@ p.sendlineafter(b'>',b'4')
 
 p.interactive()
 ```
-Tại đây hàm printf lấy name làm tham số thứ nhất (format), mà ta được ghi đè lên name. Từ đó tạo ra lỗ hổng format string.
-
-# EXPLOIT
-
