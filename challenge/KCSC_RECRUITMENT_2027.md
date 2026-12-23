@@ -615,3 +615,29 @@ p.interactive()
 ```
 
 <h1 align="center">Pet shop</h1>
+
+# GENERAL
+
+- Binary file: pet_shop
+
+- Architecture: x86-64
+
+- Vulnerable: Use-After-Free, format string
+
+### Mitigation
+
+<img width="838" height="198" alt="image" src="https://github.com/user-attachments/assets/1a55335e-ff26-4cce-a5cd-e32c064ba451" />
+
+# IDA
+
+### main:
+
+<img width="920" height="691" alt="image" src="https://github.com/user-attachments/assets/5b6e5003-db2e-447c-9fa1-8732a35a71c4" />
+
+Chương trình khởi tạo vòng lặp while vô tận và cho người dùng nhập để chọn các hàm thực thi.
+
+- 
+
+
+
+
