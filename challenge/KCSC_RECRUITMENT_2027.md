@@ -456,7 +456,18 @@ Tại `main()` tạo vòng lặp while vô tận và cho phép người dùng nh
 
 Cho người dùng nhập lựa chọn dữ liệu từ `gun_shop` rồi nhập index để copy dữ liệu qua `inventory`.
 
-<img width="915" height="355" alt="image" src="https://github.com/user-attachments/assets/1e066113-465a-42ba-b5e5-5fef8d1fa9e7" />
+<img width="350" height="155" alt="image" src="https://github.com/user-attachments/assets/604728f2-8b18-43db-9214-8ade3f482448" />
+
+### 2. sell()
+
+Chọn 1 phần tử trong `inventory` để xóa dữ liệu trong đó.
+
+### 3. choose_gun()
+
+Chọn 1 phần tử trong `inventory` và đưa địa chỉ đó vào `active_gun`.
+
+### 4. change_desc()
+
 
 
 
