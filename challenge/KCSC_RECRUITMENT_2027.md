@@ -472,7 +472,9 @@ Chọn 1 phần tử trong `inventory` và đưa địa chỉ đó vào `active_
 
 ### 4. change_desc()
 
-In ra description hiện tại và thay đổi description mới cho một phần tử `inventory`.
+<img width="685" height="285" alt="image" src="https://github.com/user-attachments/assets/0a631239-a67c-4e85-8421-60ecc973090f" />
+
+In ra description hiện tại và thay đổi description mới.
 
 ### 5. shoot()
 
@@ -490,7 +492,10 @@ Nằm ngoài luồng thực thi của chương trình có 1 hàm tạo shell.
 
 - `change_disc`
 
-<img width="698" height="310" alt="image" src="https://github.com/user-attachments/assets/3a4a0660-3976-4329-88fa-fef28ff6a226" />
+<img width="682" height="282" alt="image" src="https://github.com/user-attachments/assets/6ceaf095-6529-4f0e-9d36-d4ac9f86d5a2" />
+
+description chỉ chứa tối đa 80 bytes nhưng hàm read cho nhập 88 bytes gây ra lỗ hổng buffer overflow.
+
 
 
 
