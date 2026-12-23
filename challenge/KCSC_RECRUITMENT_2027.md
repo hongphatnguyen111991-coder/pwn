@@ -430,7 +430,7 @@ Chương trình thao thác chủ yếu với các biến toàn cục sau:
 
 `gun_shop` là danh sách các phần tử với cấu trúc:
 
-<img width="675" height="188" alt="image" src="https://github.com/user-attachments/assets/bb6b9b6a-bd85-4234-b712-fb41705d3803" />
+<img width="457" height="162" alt="image" src="https://github.com/user-attachments/assets/e7f94c02-0771-42a1-8e85-938c8f34e08d" />
 
 Danh sách này đã được lưu trữ từ lúc chương trình mới khởi tạo.
 
@@ -475,5 +475,22 @@ Chọn 1 phần tử trong `inventory` và đưa địa chỉ đó vào `active_
 In ra description hiện tại và thay đổi description mới cho một phần tử `inventory`.
 
 ### 5. shoot()
+
+<img width="457" height="145" alt="image" src="https://github.com/user-attachments/assets/8a4a0a16-f88c-416a-a265-a2affea1af6a" />
+
+Thực thi hàm trong `active_gun->function`.
+
+### Meow_power()
+
+<img width="282" height="120" alt="image" src="https://github.com/user-attachments/assets/f72ee3bf-795d-471f-af8c-512e1ac0d29a" />
+
+Nằm ngoài luồng thực thi của chương trình có 1 hàm tạo shell.
+
+# BUG DETECTION
+
+- `change_disc`
+
+<img width="698" height="310" alt="image" src="https://github.com/user-attachments/assets/3a4a0660-3976-4329-88fa-fef28ff6a226" />
+
 
 
