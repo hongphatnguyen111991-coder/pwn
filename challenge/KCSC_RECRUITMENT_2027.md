@@ -428,7 +428,7 @@ Chương trình thao thác chủ yếu với các biến toàn cục sau:
 
 <img width="870" height="330" alt="Screenshot 2026-12-23 081545" src="https://github.com/user-attachments/assets/de976d9b-e177-4e4c-a74f-bd10dbe22ff3" />
 
-`gun_shop` là danh sách các phần tử với cấu trúc: tên, sát thương, giá tiền, hàm thực thi và mô tả.
+`gun_shop` là danh sách các phần tử với cấu trúc:
 
 <img width="675" height="188" alt="image" src="https://github.com/user-attachments/assets/bb6b9b6a-bd85-4234-b712-fb41705d3803" />
 
@@ -456,7 +456,8 @@ Tại `main()` tạo vòng lặp while vô tận và cho phép người dùng nh
 
 Cho người dùng nhập lựa chọn dữ liệu từ `gun_shop` rồi nhập index để copy dữ liệu qua `inventory`.
 
-<img width="400" height="175" alt="image" src="https://github.com/user-attachments/assets/604728f2-8b18-43db-9214-8ade3f482448" /> ==>
+<img width="400" height="175" alt="image" src="https://github.com/user-attachments/assets/604728f2-8b18-43db-9214-8ade3f482448" />
+<img width="50" height="175" alt="image" src="https://github.com/user-attachments/assets/1a973b2b-9fc7-471e-b4ae-186786b71a5c" />
 <img width="400" height="175" alt="image" src="https://github.com/user-attachments/assets/ebf763c7-6f74-4988-89fb-49b552ddf8e3" />
 
 ### 2. sell()
