@@ -662,7 +662,7 @@ Người dùng nhập vào index v1 để free vùng nhớ nằm trong `pet_inve
 
 <img width="755" height="482" alt="image" src="https://github.com/user-attachments/assets/6152a6f2-2701-4213-8e07-b2b9c2873af3" />
 
-Nhập index v1 để in ra dữ liệu trong name và description `pet_inventory[1]`, sau đó nhập vào lại từ bàn phím.
+Nhập index v1 để in ra dữ liệu trong name và description của `pet_inventory[1]`, sau đó nhập vào lại từ bàn phím.
 
 # BUG DETECTION
 
