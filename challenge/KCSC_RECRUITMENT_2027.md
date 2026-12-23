@@ -677,3 +677,6 @@ Sau khi free chunk thì chương trình không xóa hay ghi đè con trỏ tới
 <img width="832" height="480" alt="image" src="https://github.com/user-attachments/assets/02e15ad4-757d-4492-a490-c03f289a2ec5" />
 
 Tại đây hàm printf lấy name làm tham số thứ nhất (format), mà ta được ghi đè lên name. Từ đó tạo ra lỗ hổng format string.
+
+# EXPLOIT
+
