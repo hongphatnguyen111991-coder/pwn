@@ -687,12 +687,12 @@ Ta sẽ cần Heap để tạo dữ liệu mã hóa safe-linking giả đưa và
 Công thức mã hóa:
 
 ```py
-xor = target ^ (pos >> 12)
+fd = target ^ (pos >> 12)
 ```
 
 Trong đó:
 
-- xor: kết quả mã hóa
+- fd: kết quả mã hóa
 - target: địa chỉ đích được trỏ tới
 - pos: địa chỉ chứa fd pointer
 
@@ -704,8 +704,13 @@ Trong đó:
 
 Quan sát chunk ta vừa free thì thấy giá trị nằm đầu tiên đó chính là fd pointer.
 
-Nhưng vì là chunk duy nhất trong danh sách liên kết nên fd pointer này được mã hóa theo
+Nhưng vì là chunk duy nhất trong danh sách liên kết nên fd pointer này được mã hóa:
 
+```py
+fd = NULL ^ ( pos >> 12 )
+
+=> fd = pos >> 12
+```
 
 # RESULT
 
