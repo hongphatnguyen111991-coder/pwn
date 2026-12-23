@@ -456,7 +456,8 @@ Tại `main()` tạo vòng lặp while vô tận và cho phép người dùng nh
 
 Cho người dùng nhập lựa chọn dữ liệu từ `gun_shop` rồi nhập index để copy dữ liệu qua `inventory`.
 
-<img width="350" height="155" alt="image" src="https://github.com/user-attachments/assets/604728f2-8b18-43db-9214-8ade3f482448" />
+<img width="400" height="175" alt="image" src="https://github.com/user-attachments/assets/604728f2-8b18-43db-9214-8ade3f482448" />
+<img width="400" height="175" alt="image" src="https://github.com/user-attachments/assets/ebf763c7-6f74-4988-89fb-49b552ddf8e3" />
 
 ### 2. sell()
 
