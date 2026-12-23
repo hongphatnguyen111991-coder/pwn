@@ -426,7 +426,7 @@ Chương trình thao thác chủ yếu với các biến toàn cục sau:
 
 - gun_shop:
 
-<img width="870" height="330" alt="Screenshot 2026-12-23 081545" src="https://github.com/user-attachments/assets/de976d9b-e177-4e4c-a74f-bd10dbe22ff3" />
+<img width="750" height="300" alt="Screenshot 2026-12-23 081545" src="https://github.com/user-attachments/assets/de976d9b-e177-4e4c-a74f-bd10dbe22ff3" />
 
 `gun_shop` là danh sách các phần tử với cấu trúc:
 
@@ -436,7 +436,7 @@ Danh sách này đã được lưu trữ từ lúc chương trình mới khởi 
 
 - inventory:
 
-<img width="870" height="497" alt="image" src="https://github.com/user-attachments/assets/2902ef47-2501-417e-8e07-f6c21a9c7502" />
+<img width="750" height="440" alt="image" src="https://github.com/user-attachments/assets/2902ef47-2501-417e-8e07-f6c21a9c7502" />
 
 `inventory` cũng lưu danh sách có cấu trúc như `gun_shop`. Nhưng dữ liệu chưa được đưa vào.
 
