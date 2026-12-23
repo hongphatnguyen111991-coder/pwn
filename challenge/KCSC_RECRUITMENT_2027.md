@@ -448,7 +448,7 @@ Biến này được dùng làm con trỏ đến phần tử `inventory` bất k
 
 ### main()
 
-<img width="857" height="692" alt="image" src="https://github.com/user-attachments/assets/2df4b607-d041-4692-8d56-00f248b91648" />
+<img width="857" height="592" alt="image" src="https://github.com/user-attachments/assets/2df4b607-d041-4692-8d56-00f248b91648" />
 
 Tại `main()` tạo vòng lặp while vô tận và cho phép người dùng nhập vào để chuyển hướng các hàm khác nhau. 
 
