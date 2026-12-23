@@ -640,12 +640,14 @@ Chương trình khởi tạo vòng lặp while vô tận và cho người dùng 
 
 <img width="902" height="626" alt="image" src="https://github.com/user-attachments/assets/9e3c32b6-bc4e-41a8-b855-bc3f3770de8d" />
 
-Con trỏ `dest` được gán địa chỉ chunk heap mới được khởi tạo. Chunk đó là struct:
+Đâu tiên người dùng nhập v2, v3.
+
+Sau đó, on trỏ `dest` được gán địa chỉ chunk heap mới được khởi tạo. Chunk đó là 1 struct:
 
 <img width="430" height="130" alt="image" src="https://github.com/user-attachments/assets/e2eee3f8-ab3e-4935-bbb5-9f0104a17b67" />
 
-Người dùng nhập vào v2, v3 rồi dữ liệu `pet_shop[v2]` được sao chép vào vùng nhớ `dest` trỏ tới.
+<br>
 
-Sau cùng thì `pet_inventory[v3]` được gán địa chỉ vùng nhớ 
+Chương trình sao chép dữ liệu từ `pet_shop[v2]` sang `dest` và cuối cùng gán `pet_inventory[v3] = dest`
 
 ### 1. sell_pet
