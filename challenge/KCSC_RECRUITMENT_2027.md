@@ -630,6 +630,12 @@ p.interactive()
 
 # IDA
 
+### Struct 
+
+<img width="430" height="130" alt="image" src="https://github.com/user-attachments/assets/e2eee3f8-ab3e-4935-bbb5-9f0104a17b67" />
+
+Chương trình sẽ thao tác chủ yếu với cấu trúc này.
+
 ### main:
 
 <img width="920" height="691" alt="image" src="https://github.com/user-attachments/assets/5b6e5003-db2e-447c-9fa1-8732a35a71c4" />
@@ -642,12 +648,25 @@ Chương trình khởi tạo vòng lặp while vô tận và cho người dùng 
 
 Đâu tiên người dùng nhập v2, v3.
 
-Sau đó, on trỏ `dest` được gán địa chỉ chunk heap mới được khởi tạo. Chunk đó là 1 struct:
-
-<img width="430" height="130" alt="image" src="https://github.com/user-attachments/assets/e2eee3f8-ab3e-4935-bbb5-9f0104a17b67" />
-
-<br>
+Sau đó, on trỏ `dest` được gán địa chỉ chunk heap mới được khởi tạo.
 
 Chương trình sao chép dữ liệu từ `pet_shop[v2]` sang `dest` và cuối cùng gán `pet_inventory[v3] = dest`
 
-### 1. sell_pet
+### 2. sell_pet
+
+<img width="628" height="338" alt="image" src="https://github.com/user-attachments/assets/9a45cd5b-41a1-4c80-9578-69654b0ebe40" />
+
+Người dùng nhập vào index v1 để free vùng nhớ nằm trong `pet_inventory[1]`.
+
+### 3. edit_pet
+
+<img width="755" height="482" alt="image" src="https://github.com/user-attachments/assets/6152a6f2-2701-4213-8e07-b2b9c2873af3" />
+
+Nhập index v1 để in ra dữ liệu trong name và description, sau đó nhập vào từ bàn phím.
+
+# BUG DETECTION
+
+<img width="717" height="372" alt="image" src="https://github.com/user-attachments/assets/1479f39d-e168-4eae-b259-dae7fb20b190" />
+
+
+
