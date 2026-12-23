@@ -662,11 +662,18 @@ Người dùng nhập vào index v1 để free vùng nhớ nằm trong `pet_inve
 
 <img width="755" height="482" alt="image" src="https://github.com/user-attachments/assets/6152a6f2-2701-4213-8e07-b2b9c2873af3" />
 
-Nhập index v1 để in ra dữ liệu trong name và description, sau đó nhập vào từ bàn phím.
+Nhập index v1 để in ra dữ liệu trong pet_inventory[1]->name và pet_inventory[1]->description, sau đó nhập vào từ bàn phím.
 
 # BUG DETECTION
 
+### Use-After-Free
+
 <img width="717" height="372" alt="image" src="https://github.com/user-attachments/assets/1479f39d-e168-4eae-b259-dae7fb20b190" />
 
+Sau khi free chunk thì chương trình không xóa hay ghi đè con trỏ tới chunk đó gây ra lỗ hổng Use-After-Free.
 
+### Format string
 
+<img width="832" height="480" alt="image" src="https://github.com/user-attachments/assets/02e15ad4-757d-4492-a490-c03f289a2ec5" />
+
+Tại đây có hàm printf lấy name làm tham số thứ nhất 
