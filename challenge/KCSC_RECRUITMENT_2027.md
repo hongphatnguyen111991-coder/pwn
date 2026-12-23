@@ -428,7 +428,7 @@ Tại `main()` tạo vòng lặp while vô tận và cho phép người dùng nh
 
 Chương trình thao thác chủ yêu với các biến toàn cục:
 
-- gun_shop:
+### gun_shop:
 
 <img width="932" height="366" alt="Screenshot 2026-12-23 081545" src="https://github.com/user-attachments/assets/de976d9b-e177-4e4c-a74f-bd10dbe22ff3" />
 
@@ -436,14 +436,15 @@ Chương trình thao thác chủ yêu với các biến toàn cục:
 
 <img width="675" height="188" alt="image" src="https://github.com/user-attachments/assets/bb6b9b6a-bd85-4234-b712-fb41705d3803" />
 
-Đây là danh sách được lưu trữ từ lúc chương trình mới khởi tạo.
+Danh sách này đã được lưu trữ từ lúc chương trình mới khởi tạo.
 
+<br>
 
-- inventory:
+### inventory:
 
 <img width="870" height="497" alt="image" src="https://github.com/user-attachments/assets/2902ef47-2501-417e-8e07-f6c21a9c7502" />
 
-Đây là danh 
+inventory cũng là danh sách được dùng để lưu 
 
 
 
