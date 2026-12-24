@@ -10,7 +10,7 @@ Lỗi buffer overflow nhưng chỉ giới hạn ghi đè không quá 2 byte ra k
 
 <img width="1437" height="695" alt="Screenshot 2026-09-20 221228" src="https://github.com/user-attachments/assets/d42795b3-2f3f-4466-92ba-bbffea2e12ab" />
 
-Ta có thể ghi đè tối đa 2 byte lên saved rbp vậy chuyển hướng bằng stack pivot sẽ chỉ nằm trong phạm vi từ 0x0x7fffffff0000 -> 0x0x7fffffffffff.
+Ta có thể ghi đè tối đa 2 byte lên saved rbp vậy chuyển hướng bằng stack pivot sẽ chỉ nằm trong phạm vi từ 0x7fffffff0000 -> 0x7fffffffffff.
 
 Chương trình sau lần nhập đầu sẽ print chuỗi vừa nhập và từ đó nối được địa chỉ nằm trong rbp leak ra để chuyển hướng.
 
