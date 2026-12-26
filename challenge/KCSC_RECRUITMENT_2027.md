@@ -963,6 +963,3 @@ Từ buffer overflow đó, ta ghi đè được các biến lân cận trong sta
 
 Vì PIE tắt nên ta hoàn toàn có thể sử dụng trực tiếp địa chỉ binary mà không cần binary base. 
 
-Kiểm tra gadget:
-<img width="1007" height="668" alt="image" src="https://github.com/user-attachments/assets/14cc2717-2a35-4a7e-9ca6-1034a5f57b50" />
-Không đủ gadget để gọi /bin/sh
