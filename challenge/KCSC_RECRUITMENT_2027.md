@@ -947,6 +947,6 @@ Chương trình trình cho phép nhập vào biến buf qua `sys_read` và in d�
 
 Xem mã dạng assembly:
 
-<img width="572" height="522" alt="image" src="https://github.com/user-attachments/assets/aa336dd1-06bf-4580-b382-f64214f68972" />
+<img width="572" height="522" alt="image" src="https://github.com/user-attachments/assets/2a9a0371-0c85-43e6-903d-63f9d1eef869" />
 
 Sau khị gọi `sys_read` và `sys_write` thì tiếp tục đưa dữ liệu từ stack vào các thanh ghi ax, rdi, rsi, rdx rồi gọi syscall nếu ax khác 59.
