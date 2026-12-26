@@ -967,13 +967,28 @@ Tuy nhiên chương trình binary này rất ít gadget và không đủ để g
 
 Thay vào đó ta có sẵn 1 lệnh gọi syscall và địa chỉ binary thì có thể thay đổi quyền vùng binary.
 
-# mprotect
+### 1. mprotect
 
- mprotect là lệnh gọi syscall sẽ thay đổi quyền cho 1 vùng nhớ được truyền vào với các tham số:
+<img width="1047" height="67" alt="image" src="https://github.com/user-attachments/assets/b51c59f8-71a8-43c1-8993-8083c4da6bd4" />
 
- 1. rdi: địa chỉ vùng nhớ (căn theo page - chia hết 0x1000)
+`mprotect` là lệnh gọi syscall sẽ thay đổi quyền cho 1 vùng nhớ được truyền vào với các tham số:
 
- 2. rsi: kích thước
+ - rdi: địa chỉ vùng nhớ (căn theo page - chia hết 0x1000)
 
- 3. rdx: quyền (0 1 2 4)
+ - rsi: kích thước
 
+ - rdx: quyền (0 1 2 4)
+
+Thiết lập thanh ghi và gọi syscall:
+
+<img width="710" height="215" alt="image" src="https://github.com/user-attachments/assets/dbdc2038-10a6-4235-8029-b5b89d969879" />
+
+Đầu tiên cần xác địch vị trí của các biến được đưa vào thanh ghi
+
+<img width="530" height="212" alt="Screenshot 2026-12-26 135345" src="https://github.com/user-attachments/assets/b2894b81-80f2-4a5e-83b8-0c3a7b4fc0cb" />
+
+payload=b'a'*0x34
+payload+=p64(0x0a)	
+
+
+### 2. Ret2shellcode
