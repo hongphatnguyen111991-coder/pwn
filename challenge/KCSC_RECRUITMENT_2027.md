@@ -965,7 +965,7 @@ Vì PIE tắt nên ta hoàn toàn có thể sử dụng trực tiếp địa ch�
 
 Tuy nhiên chương trình binary này rất ít gadget và không đủ để gọi system. Đồng thời cũng không có địa chỉ chứa '/bin/sh' sẵn để gọi execveat.
 
-Thay vào đó ta có sẵn 1 lệnh gọi syscall và địa chỉ binary thì có thể thay đổi quyền vùng binary.
+Thay vào đó ta có sẵn 1 lệnh gọi syscall và địa chỉ binary thì có thể thay đổi quyền vùng binary. Khi đó ta có thể thêm quyền execute vào binary và chạy shellcode trong đó.
 
 ### 1. mprotect
 
@@ -985,8 +985,16 @@ Thay vào đó ta có sẵn 1 lệnh gọi syscall và địa chỉ binary thì 
 
 Lấy một địa chỉ chia hết cho 0x1000. Ở đây ta chọn `0x401000` để làm tham số đưa vào mprotect.
 
+```py
+page=0x401000 
+```
+
+<img width="817" height="282" alt="image" src="https://github.com/user-attachments/assets/b64cf193-b76d-467e-8080-15a94e8c4dad" />
 
 
+```py
+pos=0x401400
+```
 
 Thiết lập thanh ghi và gọi syscall:
 
