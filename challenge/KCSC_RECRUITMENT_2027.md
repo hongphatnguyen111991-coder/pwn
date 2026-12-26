@@ -949,4 +949,6 @@ Xem mã dạng assembly:
 
 <img width="572" height="522" alt="image" src="https://github.com/user-attachments/assets/2a9a0371-0c85-43e6-903d-63f9d1eef869" />
 
+<img width="572" height="522" alt="image" src="https://github.com/user-attachments/assets/eaeb2a43-7877-4c3b-b088-2625c9ef15e6" />
+
 Sau khị gọi `sys_read` và `sys_write` thì tiếp tục đưa dữ liệu từ stack vào các thanh ghi ax, rdi, rsi, rdx rồi gọi syscall nếu ax khác 59.
