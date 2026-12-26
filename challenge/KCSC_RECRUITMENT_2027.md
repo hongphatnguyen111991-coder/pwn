@@ -922,3 +922,24 @@ p.sendlineafter(b'>',b'4')
 
 p.interactive()
 ```
+
+<h1 align="center">A Gift 4 AT22</h1>
+
+# GENERAL
+
+- Binary file: gift
+
+- Architecture: x86-64
+
+- Vulnerable: Buffer overflow
+
+### Mitigation
+
+<img width="811" height="218" alt="image" src="https://github.com/user-attachments/assets/78eccc01-f526-4014-a32d-5314f8fdbcae" />
+
+# IDA 
+
+<img width="748" height="315" alt="image" src="https://github.com/user-attachments/assets/f9bd87fa-a070-4342-8bd8-96317419840e" />
+
+Chuowng trình cho phép nhập vào biến buf qua `sys_read` và in dữ liệu vừa nhập qua `sys_write`.
+
