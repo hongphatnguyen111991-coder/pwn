@@ -950,3 +950,19 @@ Xem mã dạng assembly:
 <img width="567" height="520" alt="image" src="https://github.com/user-attachments/assets/f5811570-f651-4c35-8cf0-05343ed8b594" />
 
 Sau khị gọi `sys_read` và `sys_write` thì tiếp tục đưa dữ liệu từ stack vào các thanh ghi ax, rdi, rsi, rdx rồi gọi syscall nếu ax khác 59.
+
+# BUG DETECTION
+
+<img width="515" height="302" alt="image" src="https://github.com/user-attachments/assets/5b9f3919-7a90-4377-b6c8-6d43ce559a80" />
+
+Biến buf có kích thước 52 bytes trong khi `sys_read` cho phép nhập vào 0x200 bytes gây ra lỗ hổng Buffer overflow.
+
+Từ buffer overflow đó, ta ghi đè được các biến lân cận trong stack và điều khiển được các thanh ghi để gọi syscall sau đó.
+
+# EXPLOIT
+
+Vì PIE tắt nên ta hoàn toàn có thể sử dụng trực tiếp địa chỉ binary mà không cần binary base. 
+
+Kiểm tra gadget:
+<img width="1007" height="668" alt="image" src="https://github.com/user-attachments/assets/14cc2717-2a35-4a7e-9ca6-1034a5f57b50" />
+Không đủ gadget để gọi /bin/sh
