@@ -957,9 +957,23 @@ Sau khị gọi `sys_read` và `sys_write` thì tiếp tục đưa dữ liệu t
 
 Biến buf có kích thước 52 bytes trong khi `sys_read` cho phép nhập vào 0x200 bytes gây ra lỗ hổng Buffer overflow.
 
-Từ buffer overflow đó, ta ghi đè được các biến lân cận trong stack và điều khiển được các thanh ghi để gọi syscall sau đó.
+Từ buffer overflow, ta ghi đè được các biến lân cận trong stack và điều khiển được các thanh ghi để gọi syscall sau đó.
 
 # EXPLOIT
 
 Vì PIE tắt nên ta hoàn toàn có thể sử dụng trực tiếp địa chỉ binary mà không cần binary base. 
+
+Tuy nhiên chương trình binary này rất ít gadget và không đủ để gọi system. Đồng thời cũng không có địa chỉ chứa '/bin/sh' sẵn để gọi execveat.
+
+Thay vào đó ta có sẵn 1 lệnh gọi syscall và địa chỉ binary thì có thể thay đổi quyền vùng binary.
+
+# mprotect
+
+ mprotect là lệnh gọi syscall sẽ thay đổi quyền cho 1 vùng nhớ được truyền vào với các tham số:
+
+ 1. rdi: địa chỉ vùng nhớ (căn theo page - chia hết 0x1000)
+
+ 2. rsi: kích thước
+
+ 3. rdx: quyền (0 1 2 4)
 
