@@ -979,6 +979,15 @@ Thay vào đó ta có sẵn 1 lệnh gọi syscall và địa chỉ binary thì 
 
  - rdx: quyền (0 1 2 4)
 
+Địa chỉ gọi mprotect:
+
+<img width="925" height="257" alt="image" src="https://github.com/user-attachments/assets/22ca0bb7-c57d-4aca-9134-6e4e3f31b54a" />
+
+Lấy một địa chỉ chia hết cho 0x1000. Ở đây ta chọn `0x401000` để làm tham số đưa vào mprotect.
+
+
+
+
 Thiết lập thanh ghi và gọi syscall:
 
 <img width="710" height="215" alt="image" src="https://github.com/user-attachments/assets/dbdc2038-10a6-4235-8029-b5b89d969879" />
