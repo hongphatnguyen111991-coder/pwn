@@ -1177,14 +1177,6 @@ Khác với bài A Gift for AT23 thì bài này chỉ cho phép nhập 42 bytes 
 
 ## 1. Leak Canary
 
-<img width="800" height="502" alt="image" src="https://github.com/user-attachments/assets/deec2450-bfd3-4117-bce0-5d1b74499f8d" />
-
-Để nhắm vào các mục tiêu quan trọng phía sau thì cần bypass canary trước.
-
-Đặc điểm của canary là luôn có null byte nằm ở đầu. Vì thế cần phải ghi đè từ buf đến hết null byte đó rồi in ra màn hình.
-
-<br>
-
 Tính offset từ buf đến canary:
 
 <img width="791" height="497" alt="image" src="https://github.com/user-attachments/assets/6cf99bcc-c446-4270-bfb3-0ec63cccfa7a" />
