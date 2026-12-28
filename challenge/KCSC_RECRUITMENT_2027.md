@@ -1155,7 +1155,7 @@ Tại `main()` gọi `init()` sau đó thực thi hàm `gift()`.
 
 ### gift()
 
-<img width="810" height="465" alt="image" src="https://github.com/user-attachments/assets/7bbf05dd-b6a0-496e-bb68-4b4f13e72620" />
+<img width="720" height="462" alt="image" src="https://github.com/user-attachments/assets/6735675d-75b7-4bdc-9679-ff1d05f552ed" />
 
 Đầu tiên các biến cục bộ được khởi tạo.
 
