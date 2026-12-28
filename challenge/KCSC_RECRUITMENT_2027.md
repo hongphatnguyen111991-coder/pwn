@@ -1202,7 +1202,7 @@ Sau khi đã nối chuỗi đến canary xong thì đã leak được canary:
 
 # Leak Stack
 
-Cũng như bài A Gift for AT23 thì cần phải thay đổi byte cuối của saved rip quay lại thực thi `gift()`.
+Cũng như bài A Gift for AT23 thì cần phải thay đổi byte cuối của saved rip quay lại main thực thi `gift()`.
 
 <img width="937" height="202" alt="Screenshot 2026-12-28 094750" src="https://github.com/user-attachments/assets/579a69dd-e1a0-4b6c-b80e-8f37c0ff1729" />
 
