@@ -1131,5 +1131,75 @@ p.send(payload)
 p.interactive()
 ```
 
+<h1 align="center">A Gift for AT23 Revenge</h1>
 
+# GENERAL
 
+- Binary file: a_gift_for_AT23_revenge
+
+- Architecture: x86-64
+
+- Vulnerable: Buffer overflow
+
+### Mitigation
+
+<img width="951" height="211" alt="image" src="https://github.com/user-attachments/assets/464d5749-1be8-4f50-8b80-e5a9c451632e" />
+
+# IDA
+
+### main()
+
+<img width="632" height="161" alt="image" src="https://github.com/user-attachments/assets/f32a6ed9-cb28-4b23-b19f-3978065b0d7a" />
+
+Tại `main()` gọi `init()` sau đó thực thi hàm `gift()`.
+
+### gift()
+
+<img width="810" height="465" alt="image" src="https://github.com/user-attachments/assets/7bbf05dd-b6a0-496e-bb68-4b4f13e72620" />
+
+Đầu tiên các biến cục bộ được khởi tạo.
+
+Sau đó vòng lặp while được thiết lập với điều kiện ` v1 <= 1  `. Trong mỗi vòng lặp sẽ cho phép nhập vào 1 biến `buf` và in ra màn hình nội dung vừa nhập, sau đó `v1` tăng lên 1.
+
+# BUG DETECTION
+
+### gift()
+
+<img width="797" height="465" alt="image" src="https://github.com/user-attachments/assets/2370f6b1-a5cb-492e-9b00-95e31435a4f6" />
+
+Trong hàm `gift()` cho phép nhập vào 42 bytes trong khi biến `buf` chỉ có kích thước 24 bytes. Điều này tạo ra lỗ hổng Buffer overflow. Và nhờ vào vòng lặp while nên ta có thể khai thác lỗ hổng này 2 lần.
+
+# EXPLOIT
+
+Khác với bài A Gift for AT23 thì bài này chỉ cho phép nhập 42 bytes thay vì 64 bytes. Vì thế cách khai thác sẽ thay đổi 
+
+### Leak Canary
+
+## 1. Leak Canary
+
+<img width="800" height="502" alt="image" src="https://github.com/user-attachments/assets/deec2450-bfd3-4117-bce0-5d1b74499f8d" />
+
+Để nhắm vào các mục tiêu quan trọng phía sau thì cần bypass canary trước.
+
+Đặc điểm của canary là luôn có null byte nằm ở đầu. Vì thế cần phải ghi đè từ buf đến hết null byte đó rồi in ra màn hình.
+
+<br>
+
+Tính offset từ buf đến canary:
+
+<img width="791" height="497" alt="image" src="https://github.com/user-attachments/assets/6cf99bcc-c446-4270-bfb3-0ec63cccfa7a" />
+
+Khoảng cách từ buf đến canary là 24 bytes cộng thêm ghi đè null bytes thì tổng là 25.
+
+Gửi vào payload với 25 kí tự giống nhau để nối chuỗi tới canary.
+
+<img width="926" height="492" alt="image" src="https://github.com/user-attachments/assets/3a691a02-bb3a-40bb-843a-186d2c19e019" />
+
+### Script:
+
+```py
+p.sendafter(b'>',b'A'*0x19)     #payload 25 bytes 'A'
+p.recvuntil(b'A'*0x19)          #lấy giá trị sau 25 bytes 'A'
+canary=u64(b'\x00'+p.recv(7))  
+log.info('canary: '+hex(canary))
+```
