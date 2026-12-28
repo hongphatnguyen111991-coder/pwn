@@ -1205,7 +1205,7 @@ Sau khi đã nối chuỗi đến canary xong thì đã leak được canary:
 ### 2.1 Ret2main
 Cũng như bài A Gift for AT23 thì byte cuối của main luôn là a2. 
 
-Ghi đè byte cuối của saved rip quay lại main thực thi `gift()`.
+Ghi đè byte cuối của saved rip quay lại `main()` thực thi `gift()`.
 
 <img width="937" height="202" alt="Screenshot 2026-12-28 094750" src="https://github.com/user-attachments/assets/579a69dd-e1a0-4b6c-b80e-8f37c0ff1729" />
 
@@ -1225,6 +1225,7 @@ Sau khi ghi đè:
 
 <img width="775" height="177" alt="Screenshot 2026-12-28 094815" src="https://github.com/user-attachments/assets/a7db81db-9a63-476d-904a-e348f2f8bbe4" />
 
+Sau khi ret thì quay lại đầu hàm `main()` thực thi.
 
 <img width="567" height="150" alt="image" src="https://github.com/user-attachments/assets/2716cdd5-a0b7-4867-92da-440517d9a10f" />
 
