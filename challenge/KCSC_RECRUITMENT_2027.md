@@ -1278,10 +1278,12 @@ payload+=b'\x19'
 p.sendafter(b'>',payload)
 ```
 
-Lúc này đã ghi đè được saved rbp của gift bằng địa chỉ mà ta muốn stack pivot đến:
+Lúc này đã ghi đè được saved rbp của gift bằng địa chỉ mà ta muốn stack pivot:
 
 <img width="955" height="462" alt="image" src="https://github.com/user-attachments/assets/2c145b80-6056-46f0-b9d4-00917e344038" />
 
-Sau khi leave: 
+Sau khi leave, ret: 
 
-<img width="921" height="480" alt="image" src="https://github.com/user-attachments/assets/1effcdfb-008a-4f65-b196-11c320362b1f" />
+<img width="822" height="227" alt="image" src="https://github.com/user-attachments/assets/21c04bd5-23c2-44f6-8cf1-d061c3698cd0" />
+
+Lúc này rbp đã được đưa đến địa chỉ đích:
