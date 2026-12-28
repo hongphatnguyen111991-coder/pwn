@@ -1333,13 +1333,13 @@ payload+=b'\xa0'		#leave, ret
 p.sendafter(b'>',payload)
 ```
 
-leave lần 1:
+leave lần 1, rbp tới được trước buffer:
 
 <img width="906" height="241" alt="image" src="https://github.com/user-attachments/assets/2211df10-ac6a-4e73-acad-a0d207836a7b" />
 
-leave lần 2:
+leave lần 2, rsp trỏ thằng vào buffer chứa ROPchain:
 
-<img width="902" height="206" alt="image" src="https://github.com/user-attachments/assets/f6baa1b0-7bff-4af4-b0dc-7a4ffb4e14a5" />
+<img width="902" height="206" alt="Screenshot 2026-12-28 105034(1)" src="https://github.com/user-attachments/assets/0987ecb6-94b8-47ae-b617-4609582ff8aa" />
 
 Bây giờ thì lệnh ret sẽ thực thi ROPchain và gọi system.
 
