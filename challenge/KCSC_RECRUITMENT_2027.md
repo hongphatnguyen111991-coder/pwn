@@ -1254,7 +1254,7 @@ Nối chuỗi đến rồi leak được stack:
 
 ## 3. Leak Libc
 
-Trong vùng stack hiện tại không có địa chỉ libc để leak. Để tiếp tục khai thì cần đổi vùng stack sang chỗ khác.
+Trong vùng stack hiện tại không có địa chỉ libc để leak. Để tiếp tục khai thác thì cần đổi vùng stack sang chỗ khác.
 
 ### 3.1 Stack pivot
 
