@@ -1267,7 +1267,7 @@ Chọn nơi để stack pivot:
 
 <img width="936" height="422" alt="image" src="https://github.com/user-attachments/assets/7162c8eb-91ea-4b1e-96f8-d3cc674de613" />
 
-Chọn địa chỉ này vì nằm ngay dưới là địa chỉ main để làm saved rip. Lúc đó ta mới ghi đè byte cuối để return tiếp được.
+Chọn địa chỉ này vì nằm ngay dưới là địa chỉ `main()` để làm saved rip. Lúc đó ta mới ghi đè byte cuối để return tiếp được.
 
 ### - Script: 
 ```py
