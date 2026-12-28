@@ -1313,7 +1313,7 @@ Leak được libc:
 
 ## 4. Stack pivot thực thi ROPchain
 
-Vì không gian ghi đè hạn hẹp không thể tạo ROPchain ghi đè saved rip được. Vậy nên ta cần tạo sẵn ROPchain trong buffer rồi stack pivot đến đầu buffer để thực thi.
+Vì không gian ghi đè hạn hẹp không thể ghi đè ROPchain vào saved rip được. Vậy nên ta cần tạo sẵn ROPchain trong buffer rồi stack pivot đến đầu buffer để thực thi.
 
 <img width="900" height="236" alt="image" src="https://github.com/user-attachments/assets/d977e006-f761-4802-8784-f82a688ba530" />
 
