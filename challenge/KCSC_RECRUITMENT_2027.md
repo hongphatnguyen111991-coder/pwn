@@ -1195,3 +1195,11 @@ p.recvuntil(b'A'*0x19)          #lấy giá trị sau 25 bytes 'A'
 canary=u64(b'\x00'+p.recv(7))  
 log.info('canary: '+hex(canary))
 ```
+
+Sau khi đã nối chuỗi đến canary xong thì đã leak được canary:
+
+<img width="727" height="195" alt="image" src="https://github.com/user-attachments/assets/547f8981-f89e-4d85-9892-462c994328b9" />
+
+# Leak Stack
+
+Cũng như bài A Gift for AT23 thì cần phải thay đổi byte cuối của saved rip quay lại main để thực thi lại gift
