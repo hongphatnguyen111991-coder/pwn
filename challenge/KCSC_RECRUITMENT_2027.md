@@ -1401,4 +1401,23 @@ p.sendafter(b'>',payload)
 p.interactive()
 ```
 
+<h1 align="center">TRÀN BỘ ĐỆM</h1>
+
+# GENERAL
+
+- Binary file: chall
+
+- Architecture: x86-64
+
+- Vulnerable: Buffer overflow
+
+### Mitigation
+
+<img width="880" height="235" alt="image" src="https://github.com/user-attachments/assets/609237ee-5823-4aa0-b7f8-f3d523991ba3" />
+
+# IDA
+
+### - main()
+
+<img width="1097" height="726" alt="image" src="https://github.com/user-attachments/assets/f15a128b-ea78-42ff-ae81-52333f21c8fb" />
 
