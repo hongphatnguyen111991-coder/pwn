@@ -1417,7 +1417,14 @@ p.interactive()
 
 # IDA
 
-### - main()
+### main()
 
 <img width="1097" height="726" alt="image" src="https://github.com/user-attachments/assets/f15a128b-ea78-42ff-ae81-52333f21c8fb" />
+
+Tại hàm main() có khởi tạo vòng lặp while vô tận và cho người dùng nhập để chuyển hướng đến các hàm tương ứng.
+
+# BUG DETECTION
+
+<img width="740" height="471" alt="image" src="https://github.com/user-attachments/assets/3f5694c4-de79-45d5-a08a-46fce510d349" />
+
 
