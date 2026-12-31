@@ -1,4 +1,4 @@
-<h1 align="center">A gift for AT23</h1>
+<img width="951" height="542" alt="image" src="https://github.com/user-attachments/assets/d7383548-5c49-4f47-af09-e2f9412155ca" /><h1 align="center">A gift for AT23</h1>
 
 # General
 
@@ -1423,8 +1423,31 @@ p.interactive()
 
 Tại hàm main() có khởi tạo vòng lặp while vô tận và cho người dùng nhập để chuyển hướng đến các hàm tương ứng.
 
+Tại đây chỉ có 2 hàm đáng chú ý:
+
+### register_candidate() - 1
+
+<img width="956" height="545" alt="image" src="https://github.com/user-attachments/assets/cc42e8fe-61c6-403f-8b11-366f1b14179b" />
+
+Hàm cho phép nhập vào các biến trong struct `candidate_0`.
+
+Trong đó có `candidate_0.registered` được chỉnh thành 1.
+
+### submit_application() - 4
+
+<img width="707" height="465" alt="image" src="https://github.com/user-attachments/assets/cd47ba84-c9af-4277-8a39-a8f5f3cd662d" />
+
+Hàm tiếp theo ta 
+
+
 # BUG DETECTION
 
-<img width="740" height="471" alt="image" src="https://github.com/user-attachments/assets/3f5694c4-de79-45d5-a08a-46fce510d349" />
+### submit_application()
+
+<img width="837" height="465" alt="image" src="https://github.com/user-attachments/assets/64e78587-5457-40d6-9549-be68138e571c" />
+
+Tại hàm này có lệnh gọi read cho người dùng nhập 128 bytes vào biến note[64] tạo ra lỗ hổng buffer overflow.
+
+
 
 
