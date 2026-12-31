@@ -1425,7 +1425,7 @@ Tại hàm main() có khởi tạo vòng lặp while vô tận và cho người 
 
 Tại đây chỉ có 2 hàm đáng chú ý:
 
-### register_candidate() - 1
+### 1. register_candidate()
 
 <img width="956" height="545" alt="image" src="https://github.com/user-attachments/assets/cc42e8fe-61c6-403f-8b11-366f1b14179b" />
 
@@ -1433,11 +1433,11 @@ Hàm cho phép nhập vào các biến trong struct `candidate_0`.
 
 Trong đó có `candidate_0.registered` được chỉnh thành 1.
 
-### submit_application() - 4
+### 4. submit_application()
 
 <img width="707" height="465" alt="image" src="https://github.com/user-attachments/assets/cd47ba84-c9af-4277-8a39-a8f5f3cd662d" />
 
-Hàm tiếp theo ta 
+Đầu tiên hàm `require_registration()` được kiểm tra bằng if phải trả về giá trị khác 0 để thực thi tiếp . 
 
 
 # BUG DETECTION
