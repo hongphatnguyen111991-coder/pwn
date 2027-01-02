@@ -1,4 +1,4 @@
-<img width="951" height="542" alt="image" src="https://github.com/user-attachments/assets/d7383548-5c49-4f47-af09-e2f9412155ca" /><h1 align="center">A gift for AT23</h1>
+<h1 align="center">A gift for AT23</h1>
 
 # General
 
