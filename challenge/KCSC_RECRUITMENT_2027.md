@@ -1463,6 +1463,20 @@ p.sendlineafter(b'ID>',b'b'*31)
 p.sendlineafter(b'>',str(2).encode())
 ```
 
+Tìm các gadget cần thiết để khai thác:
+
+<img width="567" height="137" alt="image" src="https://github.com/user-attachments/assets/2662f542-4fb9-48b6-8491-965f8631cef4" />
+
+
+
+### 1. Leak Libc
+
+Bây giờ chúng ta có gadget `pop rdi` và PIE tắt nên có thể gọi hàm với tham số đầu điều khiển được.
+
+Nếu muốn leak libc thì ta chỉ cần gọi hàm `printf` với tham số đầu là vùng nhớ chứa địa chỉ libc bất kì.
+
+
+
 
 
 
