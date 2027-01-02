@@ -1431,15 +1431,19 @@ Tại đây chỉ có 2 hàm đáng chú ý:
 
 Hàm cho phép nhập vào các biến trong struct `candidate_0`.
 
-Trong đó có `candidate_0.registered` được chỉnh thành 1.
+Trong đó có `candidate_0.registered` được chỉnh thành 1. Đánh dấu tài khoản đã được tạo.
 
 ### 4. submit_application()
 
 <img width="707" height="465" alt="image" src="https://github.com/user-attachments/assets/cd47ba84-c9af-4277-8a39-a8f5f3cd662d" />
 
-Đầu tiên hàm `require_registration()` được kiểm tra bằng if phải trả về giá trị khác 0 để thực thi tiếp . 
+Đầu tiên hàm `require_registration()` được gọi để kiểm tra xem tài khoản được tạo hay chưa, rồi thì thực thi tiếp.
 
+Sau đó kiểm tra tiếp nếu hàm này đã được gọi lần nào chưa để đảm bảo chỉ gọi được 1 lần.
 
+Cuối cùng là nhập vào biến biến note qua hàm read nếu đây là lần gọi hàm đầu tiên.
+
+Sau ddos
 # BUG DETECTION
 
 ### submit_application()
@@ -1447,6 +1451,18 @@ Trong đó có `candidate_0.registered` được chỉnh thành 1.
 <img width="837" height="465" alt="image" src="https://github.com/user-attachments/assets/64e78587-5457-40d6-9549-be68138e571c" />
 
 Tại hàm này có lệnh gọi read cho người dùng nhập 128 bytes vào biến note[64] tạo ra lỗ hổng buffer overflow.
+
+# EXPLOIT
+
+Đầu tiên tạo script để tạo sẵn tài khoản:
+
+```py
+p.sendlineafter(b'choice>',b'1')
+p.sendlineafter(b'name>',b'a'*63)
+p.sendlineafter(b'ID>',b'b'*31)
+p.sendlineafter(b'>',str(2).encode())
+```
+
 
 
 
